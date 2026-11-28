@@ -56,7 +56,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Calatagan, Batangas | [bettercalatagan.vercel.app](https://bettercalatagan.vercel.app) | [GitHub](https://github.com/marcxxv/bettercalatagan) | - | 🟢 Active | [@marcxxv](https://github.com/marcxxv) |
 | Calauan, Laguna | [bettercalauan.org](https://bettercalauan.org) | [GitHub](https://github.com/bettercalauan/bettercalauan/tree/react-typescript) | [Facebook](https://www.facebook.com/BetterCalauan.org) | 🟢 Active | [@xpall](https://github.com/xpall) |
 | Caloocan City, Metro Manila | [bettercaloocan.org](https://www.bettercaloocan.org/) | [GitHub](https://github.com/angelicatanagras/bettercaloocan) | - | 🟢 Active | [@angelicatanagras](https://github.com/angelicatanagras) |
-| Camaligan, Camarines Sur | - | - | - | 🔵 Planned | [@afrebellonwork-arch](https://github.com/afrebellonwork-arch) |
+| Camaligan, Camarines Sur | - | - | - | 🔵 Planned | [@AFRkrak](https://github.com/AFRkrak) |
 | Candaba, Pampanga | - | [GitHub](https://github.com/bulsu-kpdeguzman/bettercandaba) | - | 🟡 Work in Progress | [@bulsu-kpdeguzman](https://github.com/bulsu-kpdeguzman) |
 | Carigara, Leyte | [bettercarigara.org](https://bettercarigara.org) | [GitHub](https://github.com/severinolorillajr/bettercarigara) | - | 🟡 Work in Progress | [@dauganz09](https://github.com/dauganz09), [@severinolorillajr](https://github.com/severinolorillajr) |
 | Carmona City, Cavite | [bettercarmona.org](https://bettercarmona.org) | [GitHub](https://github.com/carlolim/bettercarmona) | - | 🟢 Active | [@carlolim](https://github.com/carlolim) |
