@@ -37,6 +37,32 @@
     - handle: "marttidumangeng"
       url: "https://github.com/marttidumangeng"
       profile: false
+- name: "Bagac, Bataan"
+  portal: "[budget.betterbagac.org](https://budget.betterbagac.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterbagac.org](https://betterbagac.org)"
+  repo: "[GitHub](https://github.com/betterbagac/transparency-portal)"
+  repo_owner: "betterbagac"
+  repo_name: "transparency-portal"
+  maintainer: "[@jmrec](https://github.com/jmrec)"
+  maintainers:
+    - handle: "jmrec"
+      url: "/maintainers/jmrec/"
+      profile: true
+- name: "Bataan Province"
+  portal: "[budget.betterbataan.workers.dev](https://budget.betterbataan.workers.dev)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/betterbataan/transparency-portal)"
+  repo_owner: "betterbataan"
+  repo_name: "transparency-portal"
+  maintainer: "[@jmrec](https://github.com/jmrec)"
+  maintainers:
+    - handle: "jmrec"
+      url: "/maintainers/jmrec/"
+      profile: true
 - name: "Batangas Province"
   portal: "[betterbatangas.org](https://betterbatangas.org)"
   type: "🏛️ Standalone"
