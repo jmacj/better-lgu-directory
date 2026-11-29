@@ -1498,6 +1498,27 @@
     - handle: "kenhehe"
       url: "https://github.com/kenhehe"
       profile: false
+- name: "Gloria, Oriental Mindoro"
+  place: "Gloria"
+  kind: "municipality"
+  province: "Oriental Mindoro"
+  region: "MIMAROPA Region"
+  region_rank: 6
+  host: "bettergloria.org"
+  domain: "[bettergloria.org](https://bettergloria.org)"
+  funding_url: ""
+  repo: "[Github](https://github.com/bettergloriaorg/bettergloria)"
+  repo_owner: "bettergloriaorg"
+  repo_name: "bettergloria"
+  socials: []
+  status: "🔵 Planned"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@gslwebsolutions](https://github.com/gslwebsolutions)"
+  maintainers:
+    - handle: "gslwebsolutions"
+      url: "https://github.com/gslwebsolutions"
+      profile: false
 - name: "Hermosa, Bataan"
   place: "Hermosa"
   kind: "municipality"
