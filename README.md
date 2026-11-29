@@ -6,6 +6,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 
 ## 📋 Directory
 
+<!-- Keep this table sorted A–Z by place name, and write each LGU cell in the naming format ("Calauan, Laguna", "Bacolod City, Negros Occidental", "Aklan Province"). See CONTRIBUTING.md, Naming Your LGU. The sync rejects a name outside the format. -->
 <!-- SYNC_LGU_TABLE_START -->
 
 | LGU                                 | Domain                                                        | Repository                                                                     | Socials                                                                                                                                                     | Status                 | Maintainer/s                                                                                                                     |
@@ -118,10 +119,12 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Tacloban City, Leyte                | -                                                             | -                                                                              | -                                                                                                                                                           | 🔵 Planned             | [@zenabus](https://github.com/zenabus)                                                                                           |
 | City of Santa Rosa, Laguna          | -                                                             | [GitHub](https://github.com/jericizon/bettersantarosacity)                     | -                                                                                                                                                           | 🔵 Planned             | [@jericizon](https://github.com/jericizon)                                                                                       |
 | Roxas City, Capiz                   | -                                                             | [GitHub](https://github.com/chariz1101/betterroxas)                            | -                                                                                                                                                           | 🔵 Planned             | [@chariz1101](https://github.com/chariz1101)                                                                                     |
-| Municipality of Getafe | [Getafe-supra-intra.org](https://getafe-supra-intra.org) | [GitHub](https://github.com/renjiexpongcol/better-getafe) | [Facebook](https://www.facebook.com/profile.php?id=61594348060455) | 🟢 Active | [@renjiexpongcol](https://github.com/renjiexpongcol)
+| Municipality of Getafe | [https://better-getafe.vercel.app](https://better-getafe.vercel.app) | [GitHub](https://github.com/renjiexpongcol/better-getafe) | [Facebook](https://www.facebook.com/profile.php?id=61594348060455) | 🟢 Active | [@renjiexpongcol](https://github.com/renjiexpongcol)
 <!-- SYNC_LGU_TABLE_END -->
 
-> Want to add your LGU? See the [Contributing Guide](CONTRIBUTING.md).
+> Want to add your LGU? See the [Contributing Guide](CONTRIBUTING.md). Write the LGU name in the [naming format](CONTRIBUTING.md#naming-your-lgu) and insert the row in A–Z order by place name.
+
+> 💰 Looking for budget transparency portals? See the **[Budget Portal Directory](BUDGET.md)** — LGU sites built on the [BetterGov.ph Budget API](https://budget.bettergov.ph/docs), whether part of a Better LGU portal or standalone.
 
 ---
 
@@ -138,12 +141,13 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 
 | Tag                  | Meaning                                                                            |
 |----------------------|------------------------------------------------------------------------------------|
-| ⚠️ Stale             | A `🔵 Planned` entry with no directory activity for over 30 days                   |
-| 🤝 Open for Adoption | Anyone may take the entry on — as a takeover, or alongside the original maintainer |
+| ⚠️ Stale             | A `🔵 Planned` entry with no directory activity for over 30 days, or a `🟡 Work in Progress` entry whose check-ins went unanswered |
+| 🤝 Open for Adoption | Anyone may take the entry on — as a takeover, or alongside the original maintainer. Appears on stale entries and on `🔴 Unmaintained` ones |
+| 🌱 Seeking Funding   | Under the portal link in the Domain column: the portal's Maintainers welcome support, and the tag links to its funding page. See [FUNDING.md](FUNDING.md) |
 
-**Adopting a stale entry?** Open a PR that updates the Maintainer/s column and removes both tags. The status can stay `🔵 Planned` — change it only when the work actually starts. Any discussion happens in that PR.
+**Adopting an entry?** Open a PR that updates the Maintainer/s column and removes the tags. A stale entry keeps its status — a `🔵 Planned` one changes only when the work actually starts. An `🔴 Unmaintained` entry takes the status that matches reality (`🟡 Work in Progress` or `🟢 Active`). Any discussion happens in that PR.
 
-Tags are applied by the repository maintainers during periodic reviews, never automatically — time since the last update is a prompt to look, not the only thing that decides it.
+Tags are applied by Directory Maintainers during periodic reviews, never automatically — time since the last update is a prompt to look, not the only thing that decides it. Work in Progress entries are followed up in [check-ins](CONTRIBUTING.md#check-ins) and go stale only if those go unanswered. Only `🟢 Active` entries become `🔴 Unmaintained`.
 
 ---
 
@@ -166,9 +170,12 @@ These templates are provided by the community to help you get started quickly.
 Ready to build a transparency portal for your LGU? Read the full guide: **[How to Start Your Better LGU Portal](GUIDE.md)**
 
 The short version:
-1. **Register your intent** — open a PR to add your LGU with a `🔵 Planned` status
-2. **Build** — pick a [community template](TEMPLATES.md), set up your `better[lguname]` repo, gather public data, and deploy to a `better[lguname].org` domain
-3. **Launch and maintain** — update your entry to `🟢 Active` once live, and keep the data current
+1. **Search the directory first** — if your LGU is already listed, contribute to that portal instead of starting a new one ([GUIDE.md, Step 1](GUIDE.md#step-1--search-the-directory-first))
+2. **Register your intent** — open a PR to add your LGU with a `🔵 Planned` status
+3. **Build** — pick a [community template](TEMPLATES.md), set up your `better[lguname]` repo, gather public data, and deploy (a free host address works; a custom `better[lguname].org` domain is optional)
+4. **Launch and maintain** — update your entry to `🟢 Active` once live, and keep the data current
+
+> **The directory coordinates; it doesn't own.** Registration earns you first say, not exclusive rights. Shipping and maintaining keep your entry. See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules.
 
 ---
 
