@@ -3177,14 +3177,14 @@
   province: "Pangasinan"
   region: "Ilocos Region"
   region_rank: 2
-  host: ""
-  domain: "-"
+  host: "betterrosales.vercel.app"
+  domain: "[betterrosales.vercel.app](https://betterrosales.vercel.app/)"
   funding_url: ""
   repo: "[GitHub](https://github.com/Xerman09/betterrosales)"
   repo_owner: "Xerman09"
   repo_name: "betterrosales"
   socials: []
-  status: "🔵 Planned"
+  status: "🟢 Active"
   stale: false
   open_for_adoption: false
   maintainer: "[@Xerman09](https://github.com/Xerman09)"

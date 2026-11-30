@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="better-rosales-favicon" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 250 250">
+  <!-- BetterRosales.org Vector Favicon -->
+  <rect fill="#f1f2f2" x="3.9" y="3.9" width="242.3" height="242.3" rx="72.8" ry="72.8"/>
+  <g transform="translate(125, 125) scale(1.42) translate(-82, -79)">
+    <g fill="#f2c91d">
+      <path d="M54.5,62.0 L33.5,46.0 L57.9,56.2 Z"/>
+      <path d="M64.2,49.9 L54.0,25.5 L70.0,46.5 Z"/>
+      <path d="M78.6,44.2 L82.0,18.0 L85.4,44.2 Z"/>
+      <path d="M94.0,46.5 L110.0,25.5 L99.8,49.9 Z"/>
+      <path d="M106.1,56.2 L130.5,46.0 L109.5,62.0 Z"/>
+      <path d="M59,74 A23,23 0 0,1 105,74 C94,70 70,70 59,74 Z"/>
+    </g>
+    <path fill="#0032a0" d="M16,89 C36,70 64,70 86,81 C106,91 128,89 148,76 C140,95 118,107 92,102 C68,97 44,86 16,89 Z"/>
+    <path fill="#0032a0" fill-opacity="0.88" d="M22,108 C46,96 72,104 94,112 C114,119 132,113 144,100 C134,126 110,140 82,140 C54,140 32,127 22,108 Z"/>
+  </g>
+</svg>
