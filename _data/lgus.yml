@@ -1582,6 +1582,27 @@
     - handle: "rolpppp"
       url: "https://github.com/rolpppp"
       profile: false
+- name: "Ibaan, Batangas"
+  place: "Ibaan"
+  kind: "municipality"
+  province: "Batangas"
+  region: "CALABARZON"
+  region_rank: 5
+  host: ""
+  domain: "-"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/blame-zeus/betteribaan)"
+  repo_owner: "blame-zeus"
+  repo_name: "betteribaan"
+  socials: []
+  status: "🟡 Work in Progress"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@blame-zeus](https://github.com/blame-zeus)"
+  maintainers:
+    - handle: "blame-zeus"
+      url: "https://github.com/blame-zeus"
+      profile: false
 - name: "Iligan City, Lanao del Norte"
   place: "Iligan"
   kind: "city"
