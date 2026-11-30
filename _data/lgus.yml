@@ -3581,14 +3581,14 @@
   province: "Cagayan"
   region: "Cagayan Valley"
   region_rank: 3
-  host: ""
-  domain: "-"
+  host: "bettersantonino.org"
+  domain: "[bettersantonino.org](https://bettersantonino.org)"
   funding_url: ""
   repo: "[GitHub](https://github.com/JoScripty/bettersantonino)"
   repo_owner: "JoScripty"
   repo_name: "bettersantonino"
   socials: []
-  status: "🟡 Work in Progress"
+  status: "🟢 Active"
   stale: false
   open_for_adoption: false
   maintainer: "[@JoScripty](https://github.com/JoScripty), [@YuureiN](https://github.com/YuureiN)"
