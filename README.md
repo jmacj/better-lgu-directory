@@ -17,16 +17,19 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Alaminos City, Pangasinan | [betteralaminoscity.org](https://betteralaminoscity.org) | [GitHub](https://github.com/BetterAlaminosCity/betteralaminoscity) | [Facebook](https://www.facebook.com/betteralaminoscity.org) | 🟢 Active | [@ljsalcedo-dev](https://github.com/ljsalcedo-dev) |
 | Alangalang, Leyte | - | [GitHub](https://github.com/severinolorillajr/betteralangalang) | - | 🟡 Work in Progress | [@severinolorillajr](https://github.com/severinolorillajr) |
 | Albay Province | - | [GitHub](https://github.com/jsonrls/better-albay) | - | 🟡 Work in Progress | [@jsonrls](https://github.com/jsonrls) |
+| Alcala, Pangasinan | [betteralcala.org](https://betteralcala.org) | [GitHub](https://github.com/melmarj0nes23/betteralcala) | - | 🟢 Active | [@melmarj0nes23](https://github.com/melmarj0nes23) |
 | Aleosan, Cotabato | - | - | - | 🔵 Planned | [@regzimarx](https://github.com/regzimarx) |
 | Allen, Northern Samar | [betterallen.org](https://betterallen.org) | [GitHub](https://github.com/xandreiAThome/betterallen) | [Facebook](https://www.facebook.com/betterallen.org) | 🟢 Active | [@xandreiAThome](https://github.com/xandreiAThome) |
 | Angeles City, Pampanga | - | [GitHub](https://github.com/ongods/betterangeles) | - | 🟡 Work in Progress | [@ongods](https://github.com/ongods) |
 | Angono, Rizal | - | [GitHub](https://github.com/cj-catacutan/betterangono) | - | 🟡 Work in Progress | [@cj-catacutan](https://github.com/cj-catacutan) |
+| Antipolo City, Rizal | - | [Github](https://github.com/frvfrvr/betterantipolo) | - | 🔵 Planned | [@frvfrvr](https://github.com/frvfrvr) |
 | Aparri, Cagayan | [betteraparri.org](https://betteraparri.org/) | [GitHub](https://github.com/egiebk/betteraparri) | [Facebook](https://www.facebook.com/betteraparri.org) | 🟢 Active | [@egiebk](https://github.com/egiebk) |
 | Atimonan, Quezon | - | [GitHub](https://github.com/EmsiPrds/betteratimonan) | - | 🟡 Work in Progress | [@EmsiPrds](https://github.com/EmsiPrds) |
 | Aurora, Zamboanga del Sur | [betteraurora.org](https://betteraurora.org) | [GitHub](https://github.com/Jayke770/betteraurora) | - | 🟢 Active | [@jayke770](https://github.com/jayke770) |
 | Baao, Camarines Sur | - | [GitHub](https://github.com/alvagenesis/betterbaao/) | - | 🔵 Planned | [@alvagenesis](https://github.com/alvagenesis) |
 | Bacolod City, Negros Occidental | [betterbacolod.org](https://betterbacolod.org) | [GitHub](https://github.com/betterbacolod/betterbacolod) | [Facebook](https://www.facebook.com/betterbacolod.org) | 🟢 Active | [@mattenarle10](https://github.com/mattenarle10) |
 | Bacoor City, Cavite | [betterbacoor.org](https://www.betterbacoor.org/) | [GitHub](https://github.com/0phl/betterbacoor) | [Facebook](https://www.facebook.com/people/BetterBacoororg/61594400221717/) | 🟢 Active | [@0phl](https://github.com/0phl) |
+| Bagabag, Nueva Vizcaya | [betterbagabag.org](https://betterbagabag.org) | [GitHub](https://github.com/marttidumangeng/betterbagabag) | - | 🟢 Active | [@marttidumangeng](https://github.com/marttidumangeng) |
 | Bagac, Bataan | [betterbagac.org](https://betterbagac.org) | [GitHub](https://github.com/betterbagac/betterbagac) | - | 🟢 Active | [@jmrec](https://github.com/jmrec) |
 | Baguio City, Benguet | [betterbaguio.org](https://betterbaguio.org) | [GitHub](https://github.com/ashier/betterbaguio) | - | 🟢 Active | [@ashier](https://github.com/ashier) |
 | Balanga City, Bataan | [betterbalanga.org](https://betterbalanga.org/) | [GitHub](https://github.com/AstroMC98/betterbalanga) | [Facebook](https://www.facebook.com/betterbalanga.org) | 🟡 Work in Progress | [@AstroMC98](https://github.com/AstroMC98) |
@@ -63,6 +66,8 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Cavite City, Cavite | [bettercavitecity.org](https://bettercavitecity.org) | - | [Facebook](https://www.facebook.com/bettercavitecity.org) | 🟢 Active | [@jdsatsatin](https://github.com/jdsatsatin) |
 | Cebu City, Cebu | - | [GitHub](https://github.com/kyrenmearr/bettercebucity) | - | 🟡 Work in Progress | [@kyrenmearr](https://github.com/kyrenmearr) |
 | Claver, Surigao del Norte | - | - | - | 🔵 Planned<br>⚠️ Stale | [@eljohn2001](https://github.com/eljohn2001)<br>🤝 Open for Adoption |
+| Concepcion, Romblon | [betterconcepcion.vercel.app](https://betterconcepcion.vercel.app) | [GitHub](https://github.com/johannfranzero/betterconcepcion) | - | 🟢 Active | [@johannfranzero](https://github.com/johannfranzero) |
+| Concepcion, Tarlac | - | [GitHub](https://github.com/aaronher1030-glitch/bettergovtarlacph) | - | 🔵 Planned | [@aaronher1030-glitch](https://github.com/aaronher1030-glitch) |
 | Corella, Bohol | [bettercorella.vercel.app](https://bettercorella.vercel.app) | [GitHub](https://github.com/ashdroidcmd/bettercorella) | - | 🟢 Active | [@ashdroidcmd](https://github.com/ashdroidcmd) |
 | Dagupan City, Pangasinan | - | [GitHub](https://github.com/jamesjmnz/better-dagupan) | - | 🟡 Work in Progress | [@jamesjmnz](https://github.com/jamesjmnz) |
 | Dasmariñas City, Cavite | [betterdasmarinas.org](https://betterdasmarinas.org) | [GitHub](https://github.com/Shuashuaa/BetterDasmarinas) | [Facebook](https://www.facebook.com/profile.php?id=61570802813363) | 🟢 Active | [@Shuashuaa](https://github.com/Shuashuaa) |
@@ -75,9 +80,10 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | General Mariano Alvarez, Cavite | - | [GitHub](https://github.com/bettergma/bettergma-gov) | - | 🟡 Work in Progress | [@izxclyde](https://github.com/izxclyde) |
 | General Santos City, South Cotabato | [bettergensan.org](https://bettergensan.org) | [GitHub](https://github.com/psalmcatulpos/bettergensan) | - | 🟢 Active | [@psalmcatulpos](https://github.com/psalmcatulpos) |
 | General Trias City, Cavite | [bettergeneraltrias.org](https://www.bettergeneraltrias.org/) | [GitHub](https://github.com/kenhehe/betterGeneraltrias) | [Facebook](https://www.facebook.com/betterGeneralTrias) | 🟢 Active | [@kenhehe](https://github.com/kenhehe) |
+| Gloria, Oriental Mindoro | [bettergloria.org](https://bettergloria.org) | [Github](https://github.com/bettergloriaorg/bettergloria) | - | 🔵 Planned | [@gslwebsolutions](https://github.com/gslwebsolutions) |
 | Hermosa, Bataan | [betterhermosa.org](https://betterhermosa.org) | [GitHub](https://github.com/BetterHermosa/betterhermosa) | - | 🟢 Active | [@ialexies](https://github.com/ialexies) |
 | Hilongos, Leyte | - | [GitHub](https://github.com/rolpppp/betterhilongos) | - | 🟡 Work in Progress | [@rolpppp](https://github.com/rolpppp) |
-| Iligan City, Lanao del Norte | [betteriligancity.org](https://betteriligancity.org/) | [GitHub](https://github.com/KishonShrill/BetterIligan) | [Facebook](https://www.facebook.com/BetterIligan.org/) | 🟢 Active | [@KishonShrill](https://github.com/KishonShrill), [@Vantalim12](https://github.com/Vantalim12) |
+| Iligan City, Lanao del Norte | [betteriligancity.org](https://betteriligancity.org/) | [GitHub](https://github.com/KishonShrill/BetterIligan) | [Facebook](https://www.facebook.com/BetterIliganCity.org) | 🟢 Active | [@KishonShrill](https://github.com/KishonShrill) |
 | Ilocos Norte Province | - | [GitHub](https://github.com/russellraed/betterilocosnorte) | - | 🟡 Work in Progress | [@russellraed](https://github.com/russellraed) |
 | Inabanga, Bohol | [betterinabanga.vercel.app](https://betterinabanga.vercel.app) | [GitHub](https://github.com/gerardosocias29/betterinabanga) | - | 🟡 Work in Progress | [@gerardosocias29](https://github.com/gerardosocias29) |
 | Indang, Cavite | [betterindang.org](https://betterindang.org) | [GitHub](https://github.com/michaustriaqa/betterindang) | [Facebook](https://facebook.com/betterindang) | 🟢 Active | [@michaustriaqa](https://github.com/michaustriaqa) |
@@ -90,15 +96,17 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Lal-lo, Cagayan | [betterlallo.org](https://betterlallo.org) | [GitHub](https://github.com/ianlabicani/betterlallo) | - | 🟢 Active | [@ianlabicani](https://github.com/ianlabicani) |
 | Lapu-Lapu City, Cebu | [betterlapulapu.org](https://betterlapulapu.org) | [GitHub](https://github.com/BetterLapuLapu/betterlapulapu) | [Facebook](https://facebook.com/BetterLapuLapu.org) | 🟢 Active | [@iyanski](https://github.com/iyanski) |
 | Las Piñas City, Metro Manila | [betterlaspinas.org](https://betterlaspinas.org) | [GitHub](https://github.com/betterlaspinas/betterlaspinas) | [Facebook](https://www.facebook.com/betterlaspinas.org) | 🟢 Active | [@jmacj](https://github.com/jmacj), [@Martin-Enghoy](https://github.com/Martin-Enghoy) |
+| Leganes, Iloilo | - | [GitHub](https://github.com/kedalisay/Better-Leganes) | [Facebook](https://www.facebook.com/profile.php?id=61596325847365) | 🟡 Work in Progress | [@kedalisay](https://github.com/kedalisay) |
 | Legazpi City, Albay | [betterlegazpi.org](https://www.betterlegazpi.org/) | [GitHub](https://github.com/bpbelen/betterlegazpi) | [Facebook](https://www.facebook.com/betterlegazpi) | 🟢 Active | [@bpbelen](https://github.com/bpbelen) |
 | Libmanan, Camarines Sur | [betterlibmanan.org](https://betterlibmanan.org) | [GitHub](https://github.com/enzox0/betterlibmanan) | [Facebook](https://www.facebook.com/BetterLibmanan.org) | 🟡 Work in Progress | [@enzox0](https://github.com/enzox0) |
 | Liliw, Laguna | - | [GitHub](https://github.com/BetterLiliw/betterliliw) | - | 🟡 Work in Progress | [@Kiko915](https://github.com/Kiko915), [@johnchristiancoronacion](https://github.com/johnchristiancoronacion) |
 | Limay, Bataan | [betterlimay.org](https://betterlimay.org/) | [GitHub](https://github.com/AstroMC98/BetterLimay-Prod) | [Facebook](https://www.facebook.com/betterlimay.org) | 🟢 Active | [@AstroMC98](https://github.com/AstroMC98) |
 | Lingayen, Pangasinan | - | [GitHub](https://github.com/rimzbravz/betterlingayen) | - | 🔵 Planned | [@rimzbravz](https://github.com/rimzbravz) |
+| Lipa City, Batangas | [betterlipaportal.netlify.app](https://betterlipaportal.netlify.app) | [GitHub](https://github.com/Angelito1986/better-lipa) | [Facebook](https://www.facebook.com/profile.php?id=61596544258403) | 🟡 Work in Progress | [@Angelito1986](https://github.com/Angelito1986) |
 | Llanera, Nueva Ecija | - | [GitHub](https://github.com/heyerikfelipe/BetterLlanera) | - | 🔵 Planned | [@heyerikfelipe](https://github.com/heyerikfelipe) |
 | Lopez, Quezon | - | [GitHub](https://github.com/StanleyPangaruy/betterlopez) | - | 🟡 Work in Progress | [@StanleyPangaruy](https://github.com/StanleyPangaruy) |
 | Los Baños, Laguna | [betterlb.org](https://betterlb.org) | [GitHub](https://github.com/BetterLosBanos/betterlb) | [Facebook](https://www.facebook.com/BetterLB.org) | 🟢 Active | [@miconficker](https://github.com/miconficker) |
-| Lucena City, Quezon | - | [GitHub](https://github.com/RyannKim327/BetterLucenaCity) | - | 🟡 Work in Progress | [@RyannKim327](https://github.com/RyannKim327), [@marrrkkk](https://github.com/marrrkkk) |
+| Lucena City, Quezon | [better-lucena-city.vercel.app](https://better-lucena-city.vercel.app) | [GitHub](https://github.com/RyannKim327/BetterLucenaCity) | [Facebook](https://facebook.com/BetterLucenacity.org) | 🟡 Work in Progress | [@RyannKim327](https://github.com/RyannKim327), [@marrrkkk](https://github.com/marrrkkk) |
 | Lumban, Laguna | - | [GitHub](https://github.com/avoabadier/betterlumban) | - | 🔵 Planned | [@avoabadier](https://github.com/avoabadier) |
 | Maasin City, Southern Leyte | [bettermaasin.netlify.app](https://bettermaasin.netlify.app) | [GitHub](https://github.com/bettermaasin/BetterMaasin) | [Facebook](https://www.facebook.com/bettermaasin.org) | 🟡 Work in Progress | [@derkandre](https://github.com/derkandre) |
 | Maddela, Quirino | [bettermaddela.vercel.app](https://bettermaddela.vercel.app/) | [GitHub](https://github.com/Hendrizzzz/bettermaddela) | - | 🟢 Active | [@Hendrizzzz](https://github.com/Hendrizzzz) |
@@ -107,12 +115,13 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Malaybalay City, Bukidnon | [bettermalaybalay.cloud](https://www.bettermalaybalay.cloud) | [GitHub](https://github.com/lordzxxxx/BetterMC) | [Facebook](https://www.facebook.com/profile.php?id=61596547555480) | 🟢 Active | [@lordzxxxx](https://github.com/lordzxxxx) |
 | Malinao, Albay | - | [GitHub](https://github.com/bettermalinao/bettermalinao) | [Facebook](https://www.facebook.com/bettermalinao.org) | 🟡 Work in Progress | [@rcbalingbing](https://github.com/rcbalingbing) |
 | Malolos City, Bulacan | [bettermalolos.org](https://bettermalolos.org/) | [GitHub](https://github.com/francisdiaz22/bettermalolos) | [Facebook](https://www.facebook.com/bettermalolos.org) | 🟢 Active | [@francisdiaz22](https://github.com/francisdiaz22) |
+| Mandaluyong City, Metro Manila | [bettermandaluyong.org](https://bettermandaluyong.org) | [GitHub](https://github.com/BetterMandaluyong/bettermandaluyong.org) | [Facebook](https://www.facebook.com/BetterMandaluyong/) | 🟡 Work in Progress | [@njncalub](https://github.com/njncalub) |
 | Mandaue City, Cebu | - | - | - | 🔵 Planned | [@jaylothai](https://github.com/jaylothai) |
-| Manila City, Metro Manila | [bettermanila.org](https://bettermanila.org) | [GitHub](https://github.com/grgdlm/bettermanila) | - | 🟡 Work in Progress | [@grgdlm](https://github.com/grgdlm) |
+| Manila City, Metro Manila | [bettermanila.org](https://bettermanila.org) | [GitHub](https://github.com/grgdlm/bettermanila) | [Facebook](https://www.facebook.com/BetterManilaOrg) | 🟢 Active | [@grgdlm](https://github.com/grgdlm) |
 | Mapandan, Pangasinan | [bettermapandan.org](https://www.bettermapandan.org/) | [GitHub](https://github.com/jadolation/bettermapandan) | - | 🟢 Active | [@jadolation](https://github.com/jadolation), [@Gel81](https://github.com/Gel81) |
 | Marawi City, Lanao del Sur | - | [GitHub](https://github.com/mamangcao/bettermarawi) | [Facebook](https://facebook.com/bettermarawi.org) | 🟡 Work in Progress | [@mamangcao](https://github.com/mamangcao) |
 | Marikina City, Metro Manila | [bettermarikina.org](https://www.bettermarikina.org) | [GitHub](https://github.com/BetterMarikina/bettermarikina) | [Facebook](https://www.facebook.com/bettermarikina) | 🟢 Active | [@terddyy](https://github.com/terddyy) |
-| Marinduque Province | [bettermarinduque.vercel.app](https://bettermarinduque.vercel.app) | [GitHub](https://github.com/b0urbonn/bettermarinduque) | - | 🟡 Work in Progress | [@b0urbonn](https://github.com/b0urbonn) |
+| Marinduque Province | [bettermarinduque.vercel.app](https://bettermarinduque.vercel.app) | [GitHub](https://github.com/b0urbonn/bettermarinduque) | [Facebook](https://www.facebook.com/profile.php?id=61596099517298) | 🟢 Active | [@b0urbonn](https://github.com/b0urbonn) |
 | Mati City, Davao Oriental | - | [GitHub](https://github.com/kaarlosasiang/bettermaticity) | [Facebook](https://web.facebook.com/profile.php?id=61595995200616) | 🟡 Work in Progress | [@kaarlosasiang](https://github.com/kaarlosasiang) |
 | Meycauayan City, Bulacan | [bettermeycauayan.org](https://bettermeycauayan.org) | [GitHub](https://github.com/shnflrsc/bettermeycauayan) | - | 🟢 Active | [@shnflrsc](https://github.com/shnflrsc) |
 | Miagao, Iloilo | [bettermiagao.org](https://bettermiagao.org) | [GitHub](https://github.com/joebertj/bettermiagao) | - | 🟢 Active | [@joebertj](https://github.com/joebertj) |
@@ -122,7 +131,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Naguilian, La Union | [betternaguilianlu.vercel.app](https://betternaguilianlu.vercel.app) | [GitHub](https://github.com/baeyacorpuz/betternaguilianlu) | - | 🟡 Work in Progress | [@baeyacorpuz](https://github.com/baeyacorpuz) |
 | Naic, Cavite | [betternaic.vercel.app](https://betternaic.vercel.app) | [GitHub](https://github.com/riecodes/betternaic) | [Facebook](https://facebook.com/betternaic) | 🟢 Active | [@rieCodes](https://github.com/rieCodes) |
 | Obando, Bulacan | [betterobando.vercel.app](https://betterobando.vercel.app) | [GitHub](https://github.com/MigzAndroidz/better-obando) | [Facebook](https://www.facebook.com/BetterObando/) | 🟢 Active | [@MigzAndroidz](https://github.com/MigzAndroidz) |
-| Ocampo, Camarines Sur | - | [GitHub](https://github.com/ejsinfuego/betterocampo) | - | 🟡 Work in Progress | [@ejsinfuego](https://github.com/ejsinfuego) |
+| Ocampo, Camarines Sur | [betterocampo.org](https://www.betterocampo.org) | [GitHub](https://github.com/ejsinfuego/betterocampo) | [Facebook](https://www.facebook.com/profile.php?id=61597112090688) | 🟢 Active | [@ejsinfuego](https://github.com/ejsinfuego) |
 | Olongapo City, Zambales | [betterolongapo.org](https://betterolongapo.org/) | [GitHub](https://github.com/eyronjohn/betterolongapo) | - | 🟢 Active | [@eyronjohn](https://github.com/eyronjohn) |
 | Oriental Mindoro Province | [betterorientalmindoro.org](https://betterorientalmindoro.org) | [GitHub](https://github.com/renthelautomations/betterorientalmindoro) | [Facebook](https://www.facebook.com/betterorientalmindoro) | 🟢 Active | [@renthelautomations](https://github.com/renthelautomations) |
 | Ormoc City, Leyte | [betterormoc.org](https://www.betterormoc.org/en) | - | [Facebook](https://www.facebook.com/profile.php?id=61587167813676) | 🟢 Active | - |
@@ -141,6 +150,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Quezon City, Metro Manila | - | [GitHub](https://github.com/brixavengoza/betterquezoncity) | - | 🔵 Planned<br>⚠️ Stale | [@brixavengoza](https://github.com/brixavengoza)<br>🤝 Open for Adoption |
 | Ramon, Isabela | [betterramon.pages.dev](https://betterramon.pages.dev) | [GitHub](https://github.com/spncrruiz-alt/betterramon) | - | 🟢 Active | [@spncrruiz-alt](https://github.com/spncrruiz-alt) |
 | Rizal, Nueva Ecija | - | [GitHub](https://github.com/njveneracion/betterrizalne) | - | 🟡 Work in Progress | [@njveneracion](https://github.com/njveneracion) |
+| Rosales, Pangasinan | - | [GitHub](https://github.com/Xerman09/betterrosales) | - | 🔵 Planned | [@Xerman09](https://github.com/Xerman09) |
 | Roxas City, Capiz | - | [GitHub](https://github.com/chariz1101/betterroxas) | - | 🔵 Planned | [@chariz1101](https://github.com/chariz1101) |
 | Samal, Bataan | - | - | - | 🔵 Planned<br>⚠️ Stale | [@gab26g](https://github.com/gab26g)<br>🤝 Open for Adoption |
 | San Carlos City, Pangasinan | [bettersancarlos.vercel.app](https://bettersancarlos.vercel.app/) | [GitHub](https://github.com/edisonmalasan/bettersancarlos) | - | 🟢 Active | [@edisonmalasan](https://github.com/edisonmalasan) |
@@ -148,6 +158,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | San Fernando City, Pampanga | [bettersanfernando.org](https://bettersanfernando.org) | [GitHub](https://github.com/bettersanfernando/bettersanfernando) | [Facebook](https://www.facebook.com/BetterSanFernandoOrg) | 🟢 Active | [@iyawnnn](https://github.com/iyawnnn) |
 | San Jose, Antique | - | [GitHub](https://github.com/bonfire404/bettersanjose) | - | 🟡 Work in Progress | [@bonfire404](https://github.com/bonfire404) |
 | San Jose City, Nueva Ecija | [sanjose.betternuevaecija.org](https://sanjose.betternuevaecija.org) | [GitHub](https://github.com/denver6000/bettersanjosecity-ne) | - | 🟡 Work in Progress | [@denver6000](https://github.com/denver6000), [@kurt-farinas](https://github.com/kurt-farinas) |
+| San Jose, Occidental Mindoro | - | [GitHub](https://github.com/lslaoang/bettersanjoseoccmdo) | - | 🟡 Work in Progress | [@lslaoang](https://github.com/lslaoang) |
 | San Jose del Monte City, Bulacan | - | [GitHub](https://github.com/Better-SJDM/better-sjdm) | - | 🟡 Work in Progress | [@zchuwie](https://github.com/zchuwie) |
 | San Mariano, Isabela | - | - | - | 🔵 Planned<br>⚠️ Stale | [@yazunomii](https://github.com/yazunomii)<br>🤝 Open for Adoption |
 | San Pablo City, Laguna | [bettersanpablo.org](https://www.bettersanpablo.org/) | [GitHub](https://github.com/ChristiannWick/bettersanpablo) | - | 🟢 Active | [@ChristiannWick](https://github.com/ChristiannWick) |
@@ -164,6 +175,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Siquijor Province | [bettersiquijor.vercel.app](https://bettersiquijor.vercel.app/) | [GitHub](https://github.com/BetterSiquijor/BetterSiquijor) | [Facebook](https://facebook.com/bettersiquijor) | 🟢 Active | [@frenzjay](https://github.com/frenzjay) |
 | Solano, Nueva Vizcaya | [bettersolano.org](https://bettersolano.org) | [GitHub](https://github.com/BetterSolano/bettersolano) | [Facebook](https://www.facebook.com/bettersolano.org) | 🟢 Active | [@ramonloganjr](https://github.com/ramonloganjr) |
 | Surallah, South Cotabato | [bettersurallah.org](https://bettersurallah.org) | [GitHub](https://github.com/average04/bettersurallah) | - | 🟢 Active | [@average04](https://github.com/average04) |
+| Taal, Batangas | [bettertaalbatangas.org](https://bettertaalbatangas.org) | [GitHub](https://github.com/rambaldoz/bettertaalbatangas) | - | 🟢 Active | [@rambaldoz](https://github.com/rambaldoz) |
 | Tabaco City, Albay | - | [GitHub](https://github.com/johnjoshualipio/bettertabaco) | - | 🟡 Work in Progress | [@johnjoshualipio](https://github.com/johnjoshualipio) |
 | Tacloban City, Leyte | - | [GitHub](https://github.com/zenabus/better-tacloban) | - | 🔵 Planned | [@zenabus](https://github.com/zenabus) |
 | Tagaytay City, Cavite | [bettertagaytay.org](https://www.bettertagaytay.org/) | [GitHub](https://github.com/Arlovzki/bettertagaytay) | [Facebook](https://www.facebook.com/bettertagaytay) | 🟢 Active | [@Arlovzki](https://github.com/Arlovzki) |
@@ -174,13 +186,15 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Tampakan, South Cotabato | [bettertampakan.org](https://bettertampakan.org) | [GitHub](https://github.com/jamez78/bettertampakan) | - | 🟡 Work in Progress | [@jamez78](https://github.com/jamez78) |
 | Tanay, Rizal | [bettertanay.org](https://bettertanay.org) | [GitHub](https://github.com/s4burieru/bettertanay) | [Facebook](https://www.facebook.com/bettertanay) | 🟢 Active | [@s4burieru](https://github.com/s4burieru) |
 | Tandag City, Surigao del Sur | - | [GitHub](https://github.com/BetterTandag/better-tandag) | - | 🟡 Work in Progress | [@ikmespinoza](https://github.com/ikmespinoza) |
-| Tanza, Cavite | - | [GitHub](https://github.com/manalilib/betterTanza) | [Facebook](https://www.facebook.com/betterTanzaCavite) | 🟡 Work in Progress | [@manalilib](https://github.com/manalilib) |
+| Tanza, Cavite | [better-tanza.vercel.app](https://better-tanza.vercel.app/) | [GitHub](https://github.com/manalilib/betterTanza) | [Facebook](https://www.facebook.com/betterTanzaCavite) | 🟢 Active | [@manalilib](https://github.com/manalilib) |
+| Tayabas City, Quezon | [bettertayabas.org](https://bettertayabas.org) | [GitHub](https://github.com/herseyy/bettertayabas) | - | 🔵 Planned | [@arksmc](https://github.com/arksmc), [@herseyy](https://github.com/herseyy), [@ninnzz](https://github.com/ninnzz) |
 | Taytay, Rizal | - | [GitHub](https://github.com/zzelif/bettertaytay) | - | 🟡 Work in Progress | [@zzelif](https://github.com/zzelif) |
 | Teresa, Rizal | - | [GitHub](https://github.com/MewSeiren/betterteresa.org) | - | 🟡 Work in Progress | [@MewSeiren](https://github.com/MewSeiren) |
 | Trece Martires City, Cavite | [bettertrecemartires.org](https://bettertrecemartires.org) | [GitHub](https://github.com/hiroqt/bettertrece) | - | 🟢 Active | [@hiroqt](https://github.com/hiroqt) |
 | Tuguegarao City, Cagayan | - | [GitHub](https://github.com/JDgayagoy/BetterTuguegarao) | - | 🟡 Work in Progress | [@JDgayagoy](https://github.com/JDgayagoy), [@sidj28](https://github.com/sidj28), [@geneconceja](https://github.com/geneconceja) |
 | Urdaneta City, Pangasinan | - | [GitHub](https://github.com/robotinkers/betterurdaneta) | - | 🟡 Work in Progress | [@robotinkers](https://github.com/robotinkers) |
 | Valenzuela City, Metro Manila | - | [GitHub](https://github.com/JeremyDFabian/bettervalenzuela) | [Facebook](https://www.facebook.com/betterval.org) | 🟡 Work in Progress | [@JeremyDFabian](https://github.com/JeremyDFabian) |
+| Villasis, Pangasinan | - | [GitHub](https://github.com/Xerman09/bettervillasis) | - | 🔵 Planned | [@Xerman09](https://github.com/Xerman09) |
 | Zamboanga City, Zamboanga del Sur | [betterzamboangacity.vercel.app](https://betterzamboangacity.vercel.app) | [GitHub](https://github.com/RALPH22222/betterzamboangacity) | [Facebook](https://facebook.com/betterzamboangacity.org) | 🟡 Work in Progress | [@RALPH22222](https://github.com/RALPH22222) |
 
 <!-- SYNC_LGU_TABLE_END -->
@@ -204,12 +218,13 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 
 | Tag                  | Meaning                                                                            |
 |----------------------|------------------------------------------------------------------------------------|
-| ⚠️ Stale             | A `🔵 Planned` entry with no directory activity for over 30 days                   |
-| 🤝 Open for Adoption | Anyone may take the entry on — as a takeover, or alongside the original maintainer |
+| ⚠️ Stale             | A `🔵 Planned` entry with no directory activity for over 30 days, or a `🟡 Work in Progress` entry whose check-ins went unanswered |
+| 🤝 Open for Adoption | Anyone may take the entry on — as a takeover, or alongside the original maintainer. Appears on stale entries and on `🔴 Unmaintained` ones |
+| 🌱 Seeking Funding   | Under the portal link in the Domain column: the portal's Maintainers welcome support, and the tag links to its funding page. See [FUNDING.md](FUNDING.md) |
 
-**Adopting a stale entry?** Open a PR that updates the Maintainer/s column and removes both tags. The status can stay `🔵 Planned` — change it only when the work actually starts. Any discussion happens in that PR.
+**Adopting an entry?** Open a PR that updates the Maintainer/s column and removes the tags. A stale entry keeps its status — a `🔵 Planned` one changes only when the work actually starts. An `🔴 Unmaintained` entry takes the status that matches reality (`🟡 Work in Progress` or `🟢 Active`). Any discussion happens in that PR.
 
-Tags are applied by the repository maintainers during periodic reviews, never automatically — time since the last update is a prompt to look, not the only thing that decides it.
+Tags are applied by Directory Maintainers during periodic reviews, never automatically — time since the last update is a prompt to look, not the only thing that decides it. Work in Progress entries are followed up in [check-ins](CONTRIBUTING.md#check-ins) and go stale only if those go unanswered. Only `🟢 Active` entries become `🔴 Unmaintained`.
 
 ---
 
@@ -232,9 +247,12 @@ These templates are provided by the community to help you get started quickly.
 Ready to build a transparency portal for your LGU? Read the full guide: **[How to Start Your Better LGU Portal](GUIDE.md)**
 
 The short version:
-1. **Register your intent** — open a PR to add your LGU with a `🔵 Planned` status
-2. **Build** — pick a [community template](TEMPLATES.md), set up your `better[lguname]` repo, gather public data, and deploy to a `better[lguname].org` domain
-3. **Launch and maintain** — update your entry to `🟢 Active` once live, and keep the data current
+1. **Search the directory first** — if your LGU is already listed, contribute to that portal instead of starting a new one ([GUIDE.md, Step 1](GUIDE.md#step-1--search-the-directory-first))
+2. **Register your intent** — open a PR to add your LGU with a `🔵 Planned` status
+3. **Build** — pick a [community template](TEMPLATES.md), set up your `better[lguname]` repo, gather public data, and deploy (a free host address works; a custom `better[lguname].org` domain is optional)
+4. **Launch and maintain** — update your entry to `🟢 Active` once live, and keep the data current
+
+> **The directory coordinates; it doesn't own.** Registration earns you first say, not exclusive rights. Shipping and maintaining keep your entry. See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules.
 
 ---
 
