@@ -257,6 +257,30 @@
     - handle: "frvfrvr"
       url: "https://github.com/frvfrvr"
       profile: false
+- name: "Antique Province"
+  place: "Antique"
+  kind: "province"
+  province: "Antique"
+  region: "Western Visayas"
+  region_rank: 8
+  host: ""
+  domain: "-"
+  funding_url: ""
+  repo: "[Github](https://github.com/ITKenyo/betterantique)"
+  repo_owner: "ITKenyo"
+  repo_name: "betterantique"
+  socials: []
+  status: "🔵 Planned"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@ITKenyo](https://github.com/itkenyo), [@LameRock](https://github.com/lamerock)"
+  maintainers:
+    - handle: "itkenyo"
+      url: "https://github.com/itkenyo"
+      profile: false
+    - handle: "lamerock"
+      url: "https://github.com/lamerock"
+      profile: false
 - name: "Aparri, Cagayan"
   place: "Aparri"
   kind: "municipality"
