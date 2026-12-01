@@ -323,12 +323,6 @@ body {
   color: rgba(255, 255, 255, 0.88);
 }
 
-.masthead__meta {
-  margin: 1rem 0 0;
-  font-size: 0.875rem;
-  color: rgba(255, 255, 255, 0.88);
-}
-
 .breadcrumb {
   display: flex;
   flex-wrap: wrap;
@@ -348,10 +342,6 @@ body {
 }
 
 @media (max-width: 767px) {
-  .masthead {
-    padding-block: 2rem;
-  }
-
   .masthead__title {
     font-size: 26px;
     line-height: 1.1;
@@ -419,6 +409,28 @@ body {
   color: #fff;
   border-color: #fff;
   box-shadow: 0 1px 0 #fff;
+}
+
+/* Hero links: both go to another page, so both are links, but the priority
+   shows at a glance. Primary: larger, semibold, a solid 2px white rule.
+   Secondary: smaller, regular weight, a lighter tint (about 5.9:1 on
+   navy-2) and a faint rule. */
+.arrow-link--primary {
+  font-size: 1.125rem;
+  font-weight: 600;
+  border-bottom-width: 2px;
+  border-color: #fff;
+}
+
+.arrow-link--secondary {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.82);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.arrow-link--secondary:hover {
+  box-shadow: none;
 }
 
 /* ---- Buttons ----
@@ -606,10 +618,11 @@ a.card:hover {
   display: none;
 }
 
-/* The cap is for reading text only, dividers included so they end where
-   the text does. Tables, code and .not-prose blocks (the directory
-   controls, a card grid) span the full content column. */
-.prose > :is(p, ul, ol, blockquote, h2, h3, h4, dl, hr):not(.not-prose) {
+/* The cap is for reading text only. Section headings and dividers span
+   the full column, so the rule that opens a section runs as wide as the
+   tables, grids and controls in it. Tables, code and .not-prose blocks
+   span the full content column too. */
+.prose > :is(p, ul, ol, blockquote, h3, h4, dl):not(.not-prose) {
   max-width: var(--measure);
 }
 
@@ -707,9 +720,6 @@ a.card:hover {
   clip-path: inset(0 -100vmax);
 }
 
-.prose .band > h2:first-child {
-  margin-top: 0;
-}
 
 /* Status and Secondary tags: ruled definition lists, side by side. */
 .legend-grid {
@@ -938,9 +948,16 @@ a.card:hover {
 }
 
 /* A column block that opens with section headings keeps a section's space
-   above it, since the headings' own top margin is reset inside it. */
+   above it, since the headings' own top margin is reset inside it; each
+   heading keeps its rule, so the two columns' rules line up. */
 .prose-columns:has(> div > h2:first-child) {
-  margin-top: 3rem;
+  margin-top: 4.5rem;
+}
+
+@media (max-width: 767px) {
+  .prose-columns:has(> div > h2:first-child) {
+    margin-top: 3rem;
+  }
 }
 
 /* An in-page link (the contents list, a docs cross-link) lands with the
@@ -949,8 +966,11 @@ a.card:hover {
   scroll-margin-top: var(--header-offset);
 }
 
-/* Section heading: plain, display face, no rules or decoration; size and
-   whitespace carry the hierarchy. */
+/* Section heading: plain, display face, nothing under it; size and
+   whitespace carry the hierarchy. Sections are separated by a hairline
+   rule above the heading ("Sections are separated by hairline rules"),
+   with generous space on both sides of the rule, so a heading clearly
+   opens a new section. */
 .prose h2:not(:where(.not-prose, .not-prose *)),
 .section-heading {
   font-family: var(--font-display);
@@ -959,8 +979,30 @@ a.card:hover {
   line-height: 1.25;
   letter-spacing: -0.01em;
   color: var(--ed-ink);
-  margin-top: 3rem;
+  margin-top: 4.5rem;
   margin-bottom: 1rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--ed-rule);
+}
+
+/* No rule (and no extra space) where something else already opens the
+   section: the page's first heading, a docs "---" divider just before it,
+   or a tinted band. */
+.prose > h2:first-child,
+.prose h1:first-child + h2,
+.prose hr + h2,
+.prose .band > h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+@media (max-width: 767px) {
+  .prose h2:not(:where(.not-prose, .not-prose *)),
+  .section-heading {
+    margin-top: 3rem;
+    padding-top: 1.75rem;
+  }
 }
 
 .prose h3:not(:where(.not-prose, .not-prose *)) {
@@ -1542,9 +1584,10 @@ main tr:last-child td {
   border-width: 0;
 }
 
-/* Social icons: ink at rest, navy on hover, the same on every platform.
-   Platform brand colours would bring a dozen off-palette colours into the
-   page. Each link is at least 24px square (WCAG 2.2 target size). */
+/* Social icons: muted at rest, navy (the one interactive colour) with a
+   slight grow on hover, the same on every platform; no platform brand
+   colours. ink-4 is 3.0:1 on white, the WCAG minimum for non-text marks.
+   Each link is at least 24px square (WCAG 2.2 target size). */
 .social-icon-link,
 .prose a.social-icon-link {
   display: inline-flex;
@@ -1552,14 +1595,27 @@ main tr:last-child td {
   justify-content: center;
   min-width: 24px;
   min-height: 24px;
-  color: var(--ed-ink-2);
+  color: var(--ed-ink-4);
   cursor: pointer;
-  transition: color 0.15s;
+  transition: color 0.15s, transform 0.15s;
 }
 
 .social-icon-link:hover,
 .prose a.social-icon-link:hover {
   color: var(--ed-navy);
+  transform: scale(1.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-icon-link,
+  .prose a.social-icon-link {
+    transition: none;
+  }
+
+  .social-icon-link:hover,
+  .prose a.social-icon-link:hover {
+    transform: none;
+  }
 }
 
 /* Featured Portal (#132) — a white panel on the navy hero band. It is not
@@ -1920,6 +1976,10 @@ main tr:last-child td {
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.maintainer-card__portals li {
+  overflow-wrap: anywhere;
 }
 
 .maintainer-card__portals li + li {

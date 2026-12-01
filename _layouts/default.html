@@ -97,7 +97,7 @@
                     <ul class="flex items-stretch">
                         {%- for item in nav_items %}
                         {%- assign parts = item | split: '|' %}
-                        <li><a href="{{ parts[1] }}" class="flex items-center h-11 px-4 text-[15px] font-medium border-b-2 transition-colors {% if nav_current == parts[0] %}border-ed-navy text-ed-navy{% else %}border-transparent text-ed-ink-2 hover:bg-ed-navy-tint hover:text-ed-navy{% endif %}"{% if nav_current == parts[0] %} aria-current="page"{% endif %}>{{ parts[2] }}</a></li>
+                        <li><a href="{{ parts[1] }}" class="flex items-center h-11 px-4 font-display text-base font-semibold border-b-2 transition-colors {% if nav_current == parts[0] %}border-ed-navy text-ed-navy{% else %}border-transparent text-ed-ink-2 hover:bg-ed-navy-tint hover:text-ed-navy{% endif %}"{% if nav_current == parts[0] %} aria-current="page"{% endif %}>{{ parts[2] }}</a></li>
                         {%- endfor %}
                     </ul>
                 </nav>
@@ -118,9 +118,9 @@
             <ul class="container-page py-2">
                 {%- for item in nav_items %}
                 {%- assign parts = item | split: '|' %}
-                <li><a href="{{ parts[1] }}" class="flex items-center min-h-[44px] border-l-2 pl-3 text-base font-medium {% if nav_current == parts[0] %}border-ed-navy text-ed-navy{% else %}border-transparent text-ed-ink-2 hover:bg-ed-navy-tint hover:text-ed-navy{% endif %}"{% if nav_current == parts[0] %} aria-current="page"{% endif %}>{{ parts[2] }}</a></li>
+                <li><a href="{{ parts[1] }}" class="flex items-center min-h-[44px] border-l-2 pl-3 font-display text-base font-semibold {% if nav_current == parts[0] %}border-ed-navy text-ed-navy{% else %}border-transparent text-ed-ink-2 hover:bg-ed-navy-tint hover:text-ed-navy{% endif %}"{% if nav_current == parts[0] %} aria-current="page"{% endif %}>{{ parts[2] }}</a></li>
                 {%- endfor %}
-                <li><a href="https://bettergov.ph/join-us" class="flex items-center min-h-[44px] border-l-2 border-transparent pl-3 text-base font-medium text-ed-navy underline underline-offset-2">Join us</a></li>
+                <li><a href="https://bettergov.ph/join-us" class="flex items-center min-h-[44px] border-l-2 border-transparent pl-3 font-display text-base font-semibold text-ed-navy underline underline-offset-2">Join us</a></li>
             </ul>
         </nav>
     </header>
@@ -132,7 +132,6 @@
     {%- endcomment %}
     <main id="main">
     {% if page.title == 'Home' %}
-    {%- assign lgu_count = site.data.lgus | size -%}
     <section class="masthead masthead--hero on-dark">
         <div class="{{ container }}">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
@@ -141,10 +140,9 @@
                     <p class="masthead__lede">
                         Find existing Better LGU portals across the Philippines — contribute to one near you, or start your own.
                     </p>
-                    <p class="masthead__meta">The directory tracks {{ lgu_count }} LGUs.</p>
-                    <div class="mt-8 flex flex-wrap gap-x-8 gap-y-4">
-                        <a href="{{ '/guide' | relative_url }}" class="arrow-link arrow-link--on-dark">Start your Better LGU {% include arrow-icon.html %}</a>
-                        <a href="#directory" class="arrow-link arrow-link--on-dark">Check the directory {% include arrow-icon.html %}</a>
+                    <div class="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5">
+                        <a href="{{ '/guide' | relative_url }}" class="arrow-link arrow-link--on-dark arrow-link--primary">Start your Better LGU {% include arrow-icon.html %}</a>
+                        <a href="#directory" class="arrow-link arrow-link--on-dark arrow-link--secondary">Check the directory {% include arrow-icon.html %}</a>
                     </div>
                 </div>
                 <div>
