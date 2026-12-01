@@ -26,7 +26,7 @@ Full-page captures in headless Chrome from a build of the PR branch, JPEG at qua
 
 ## What they show
 
-Every page is full-width on the 1504px page container and lines up with the header and footer. Reading text stays within a 70-character measure; the width beside it is used by layout.
+Every page is full-width on the 1504px page container and lines up with the header and footer. Every page opens on the same flat navy masthead (`#0A44BD`), with a white title and white breadcrumb links. Reading text stays within a 70-character measure; the width beside it is used by layout.
 
 - **Desktop:**
   - Directory pages: the intro beside a "Get involved" panel; the Status legend band, step strips, and card and panel grids across the full width.

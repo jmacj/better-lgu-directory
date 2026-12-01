@@ -35,6 +35,15 @@
   --ed-navy-ink: #08286E;
   --ed-navy-tint: #E8EFFF;
 
+  /* Masthead: every page opens on the flat navy band, the home hero and
+     the page mastheads alike. Everything on it is white: the title at
+     8.2:1, secondary text at 85% (about 6.1:1), rules and separators at
+     55% (decorative). Change the band here, not per page. */
+  --ed-masthead-bg: var(--ed-navy-2);
+  --ed-masthead-text: #fff;
+  --ed-masthead-text-muted: rgba(255, 255, 255, 0.85);
+  --ed-masthead-rule: rgba(255, 255, 255, 0.55);
+
   /* Red and editorial accents */
   --ed-red: #C8102E;
   --ed-red-ink: #8C0A20;
@@ -284,22 +293,15 @@ body {
 
 /* ---- Page masthead ----
    Every page opens with one: a bold display title in plain language and an
-   optional lede. The hero variant (a single flat navy band) is for the home
-   page; the light variant is every other page. Titles stand alone: no
-   eyebrow, no italics. */
+   optional lede, on the flat navy band (--ed-masthead-bg; no gradient).
+   The home page's hero variant adds the lede, calls to action and the
+   Featured Portal; every other page's variant (--page) has a breadcrumb
+   and the title. Titles stand alone: no eyebrow, no italics. Both carry
+   .on-dark, so keyboard focus shows as a white outline. */
 .masthead {
   padding-block: 4rem;
-}
-
-.masthead--light {
-  background: var(--ed-paper-2);
-  border-bottom: 1px solid var(--ed-ink);
-  color: var(--ed-ink);
-}
-
-.masthead--hero {
-  background: var(--ed-navy-2);
-  color: #fff;
+  background: var(--ed-masthead-bg);
+  color: var(--ed-masthead-text);
 }
 
 .masthead__title {
@@ -309,6 +311,7 @@ body {
   font-size: clamp(32px, 5vw, 56px);
   line-height: 1;
   letter-spacing: -0.02em;
+  color: var(--ed-masthead-text);
 }
 
 .masthead__lede {
@@ -316,13 +319,12 @@ body {
   max-width: 42rem;
   font-size: 1.125rem;
   line-height: 1.625;
-  color: var(--ed-ink-2);
+  color: var(--ed-masthead-text-muted);
 }
 
-.masthead--hero .masthead__lede {
-  color: rgba(255, 255, 255, 0.88);
-}
-
+/* Breadcrumb on the band: white links, underlined so they read as links
+   without colour, the current page in the muted white. Red hover fails
+   on navy, so hover solidifies the underline instead. */
 .breadcrumb {
   display: flex;
   flex-wrap: wrap;
@@ -332,13 +334,32 @@ body {
   padding: 0;
   list-style: none;
   font-size: 0.8125rem;
-  color: var(--ed-ink-3);
+  color: var(--ed-masthead-text-muted);
 }
 
 .breadcrumb li + li::before {
   content: "/";
   margin-right: 0.5rem;
-  color: var(--ed-ink-4);
+  color: var(--ed-masthead-rule);
+}
+
+.breadcrumb__link {
+  color: var(--ed-masthead-text);
+  text-decoration: underline;
+  text-decoration-color: var(--ed-masthead-rule);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.15s;
+}
+
+.breadcrumb__link:hover {
+  text-decoration-color: var(--ed-masthead-text);
+  text-decoration-thickness: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breadcrumb__link {
+    transition: none;
+  }
 }
 
 @media (max-width: 767px) {
