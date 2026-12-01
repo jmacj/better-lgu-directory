@@ -143,7 +143,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Pagsanjan, Laguna | - | [GitHub](https://github.com/rswlljms/betterpagsanjan) | - | 🟡 Work in Progress | [@rswlljms](https://github.com/rswlljms) |
 | Palo, Leyte | [betterpalo.betterpalogov.workers.dev](https://betterpalo.betterpalogov.workers.dev) | [GitHub](https://github.com/BetterPalo/BetterPalo) | - | 🟡 Work in Progress | [@Zyxavy](https://github.com/Zyxavy), [@khalmahi](https://github.com/khalmahi), [@jaimedesu](https://github.com/jaimedesu), [@Rurur8](https://github.com/Rurur8), [@STR4T-coder](https://github.com/STR4T-coder) |
 | Panabo City, Davao del Norte | [citizensconnectnabotech.vercel.app](https://citizensconnectnabotech.vercel.app/) | [GitHub](https://github.com/ProjectFuritsu/citizensconnectnabotech) | - | 🟡 Work in Progress | [@ProjectFuritsu](https://github.com/ProjectFuritsu/) |
-| Pangasinan Province | - | [GitHub](https://github.com/jadolation/betterPangasinan) | - | 🟡 Work in Progress | [@jadolation](https://github.com/jadolation) |
+| Pangasinan Province | [betterpangasinan.org](https://betterpangasinan.org) | [GitHub](https://github.com/melmarj0nes23/betterpangasinan) | - | 🟢 Active | [@melmarj0nes23](https://github.com/melmarj0nes23) |
 | Paombong, Bulacan | - | - | - | 🔵 Planned<br>⚠️ Stale | [@denvdev](https://github.com/denvdev)<br>🤝 Open for Adoption |
 | Pasay City, Metro Manila | - | [GitHub](https://github.com/slvdrvncntjvr/betterpasay) | - | 🔵 Planned | [@slvdrvncntjvr](https://github.com/slvdrvncntjvr) |
 | Pasig City, Metro Manila | - | [GitHub](https://github.com/ericvelasco-dev/betterpasig) | - | 🟡 Work in Progress | [@ericvelasco-dev](https://github.com/ericvelasco-dev) |
