@@ -53,11 +53,12 @@
   --container-page: 1504px;
 
   /* Reading measure: the widest a text block runs, measured in the prose
-     font, so it grows with the fluid type below. 80ch is about two-thirds
-     of the page on a wide screen and nearly all of the column beside the
-     contents sidebar; narrower than that, text simply fills the column.
-     Tables, code, and full-width components ignore it. */
-  --measure: 80ch;
+     font, so it grows with the fluid type below. 70ch is about 93
+     characters a line, the upper end of comfortable reading. The width
+     beside it is used by layout (the intro panel, column components, the
+     contents sidebar), never by longer lines. Tables, code, and full-width
+     components ignore it. */
+  --measure: 70ch;
 
   /* Sticky header height plus breathing room: where in-page anchors land
      and where the contents sidebar sticks. The utility bar hides below
@@ -102,8 +103,8 @@ body {
    Full-width bands, each holding a centred container. Gutters are 18px on
    mobile, 24px on tablet and 32px on wide screens. Every page uses the page
    width, so content lines up with the header and footer; reading text keeps
-   its line length through --measure, and long reading pages put a contents
-   sidebar in the space beside it (.reading-layout). */
+   its line length through --measure, and docs pages put
+   navigation rails in the space beside it (.docs-layout). */
 .container-page {
   box-sizing: border-box;
   width: 100%;
@@ -127,47 +128,80 @@ body {
   }
 }
 
-/* Long reading pages: an "On this page" sidebar beside the text from
-   1024px, so the width beside the reading measure carries navigation
-   instead of sitting empty. Below 1024px the same list is a collapsible box
-   above the text (.toc-mobile), and the text takes the full width. */
-.reading-layout__main {
+/* Docs pages: one three-column layout, so the text keeps its reading
+   measure and the width beside it carries navigation instead of sitting
+   empty.
+   - Phones and tablets: the text, full width, with the "On this page" box
+     (.toc-mobile) above it.
+   - From 1024px: the Documentation nav (.docs-nav) as a sticky left rail.
+   - From 1280px: "On this page" (.toc) as a sticky right rail; the box
+     above the text goes.
+   The centre column is what remains, about the reading measure on a
+   laptop; text never runs wider than --measure, tables and code fill it. */
+.docs-layout__main {
   min-width: 0;
 }
 
-@media (min-width: 1024px) {
-  .reading-layout {
-    display: grid;
-    grid-template-columns: 14rem minmax(0, 1fr);
-    gap: 3rem;
-    align-items: start;
-  }
-}
-
-@media (min-width: 1280px) {
-  .reading-layout {
-    grid-template-columns: 16rem minmax(0, 1fr);
-    gap: 4rem;
-  }
-}
-
+.docs-nav,
 .toc {
   display: none;
 }
 
 @media (min-width: 1024px) {
-  .toc {
+  .docs-layout {
+    display: grid;
+    grid-template-columns: 14rem minmax(0, 1fr);
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .docs-nav {
     display: block;
-    position: sticky;
-    top: var(--header-offset);
-    max-height: calc(100vh - var(--header-offset) - 1.5rem);
-    overflow-y: auto;
-    overscroll-behavior: contain;
+  }
+}
+
+@media (min-width: 1280px) {
+  .docs-layout--toc {
+    grid-template-columns: 14rem minmax(0, 1fr) 14rem;
+  }
+
+  .docs-layout--toc .toc {
+    display: block;
   }
 
   .toc-mobile {
     display: none;
   }
+}
+
+@media (min-width: 1440px) {
+  .docs-layout {
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: 3.5rem;
+  }
+
+  .docs-layout--toc {
+    grid-template-columns: 15rem minmax(0, 1fr) 15rem;
+  }
+}
+
+.docs-nav,
+.toc {
+  position: sticky;
+  top: var(--header-offset);
+  max-height: calc(100vh - var(--header-offset) - 1.5rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.docs-nav__group + .toc__list {
+  margin-bottom: 1.5rem;
+}
+
+.docs-nav .toc__list a[aria-current="page"] {
+  border-left-color: var(--ed-navy);
+  color: var(--ed-navy);
+  font-weight: 500;
 }
 
 /* The design system's side navigation: a hairline rail with the current
@@ -579,22 +613,308 @@ a.card:hover {
   max-width: var(--measure);
 }
 
-/* Contextual widths on directory pages, where the content beside the text
-   is full width (controls, tables, card grids), so a single text column
-   would leave the right of the page empty:
-   - .lede: the page intro, at lede size (the masthead lede's role), so a
-     wider line stays comfortable.
-   - .prose-span: a one- or two-line note above a full-width table spans
-     the table; short enough that line length doesn't matter.
-   - .prose-columns: related blocks side by side from 1024px, each column a
-     comfortable 60–80 characters; --wide-left gives the main block two
-     thirds. Below 1024px they stack, in source order. */
-.lede > p,
-.lede > div > p {
+/* ---- Directory page composition ----
+   Text keeps the 70ch reading measure; the width beside and below it is
+   filled by components built for it, not by longer lines:
+   - .intro: the page intro beside a "Get involved" panel.
+   - .band: a full-width tinted band for reference content (Status legend).
+   - .steps: a numbered strip of short steps, one column each.
+   - .card-grid / .panel-grid: link cards and information panels.
+   - .prose-columns / .notes-columns: related blocks side by side.
+   Every multi-column component stacks in source order below 1024px (steps
+   go 2-up from 640px). */
+.measure,
+.prose .measure {
   max-width: var(--measure);
-  font-size: clamp(1.125rem, 1rem + 0.35vw, 1.25rem);
+}
+
+/* Inline code inside a component (.not-prose) looks the same as in prose. */
+.not-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--ed-paper-3);
+  padding: 0.1em 0.3em;
+  color: var(--ed-ink);
+  overflow-wrap: anywhere;
+}
+
+/* Intro beside a panel of next steps. The panel's navy rule marks it as
+   an aside to the text; on phones it follows the text. */
+.intro {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+    gap: 4rem;
+    align-items: start;
+  }
+}
+
+.intro__main > p {
+  max-width: var(--measure);
+}
+
+.intro__main > :last-child {
+  margin-bottom: 0;
+}
+
+.intro__aside {
+  padding: 0.25rem 0 0.25rem 1.5rem;
+  border-left: 2px solid var(--ed-navy);
+}
+
+.intro__aside-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ed-ink);
+}
+
+.intro__aside-text {
+  margin: 0.5rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ed-ink-2);
+}
+
+.intro__links {
+  display: grid;
+  justify-items: start;
+  gap: 0.875rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.intro__aside .eyebrow + .intro__links {
+  margin-top: 0.875rem;
+}
+
+/* Full-width tinted band: the background reaches the viewport edges while
+   the content stays on the page grid (the box-shadow paints the sides; the
+   clip-path keeps it to the band's own height). */
+.band {
+  margin-block: 3.5rem;
+  padding-block: 2.5rem 3rem;
+  background: var(--ed-paper-2);
+  box-shadow: 0 0 0 100vmax var(--ed-paper-2);
+  clip-path: inset(0 -100vmax);
+}
+
+.prose .band > h2:first-child {
+  margin-top: 0;
+}
+
+/* Status and Secondary tags: ruled definition lists, side by side. */
+.legend-grid {
+  display: grid;
+  gap: 2rem 3rem;
+  margin-top: 1.75rem;
+}
+
+@media (min-width: 1024px) {
+  .legend-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.legend__heading {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ed-ink);
+}
+
+.legend {
+  margin: 0;
+  border-bottom: 1px solid var(--ed-rule);
+}
+
+.legend__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.25rem;
+  padding-block: 0.75rem;
+  border-top: 1px solid var(--ed-rule);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 480px) {
+  .legend__row {
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+.legend__row dt {
+  font-weight: 600;
+  color: var(--ed-ink);
+}
+
+.legend__row dd {
+  margin: 0;
+  color: var(--ed-ink-2);
+}
+
+/* Small supporting notes, side by side from 1024px. */
+.notes-columns {
+  display: grid;
+  gap: 1rem 3rem;
+  margin-top: 2rem;
+  font-size: 0.9375rem;
   line-height: 1.6;
   color: var(--ed-ink-2);
+}
+
+@media (min-width: 1024px) {
+  .notes-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.notes-columns p {
+  margin: 0;
+}
+
+.notes-columns strong {
+  font-weight: 600;
+  color: var(--ed-ink);
+}
+
+/* Numbered steps: one column per step under a navy rule. 2-up from
+   640px; from 1024px a three-step strip goes 3-up, a four-step strip 4-up.
+   The number is decorative (aria-hidden): the list itself is ordered. */
+.steps {
+  display: grid;
+  gap: 1.75rem 2rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .steps--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .steps--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.steps > li {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 2px solid var(--ed-navy);
+}
+
+.steps__num {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--ed-navy);
+}
+
+.steps__title {
+  margin: 0.5rem 0 0.375rem;
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ed-ink);
+}
+
+.steps__body {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ed-ink-2);
+}
+
+/* A full-width note: the tinted well with a navy rule, sized as a strip. */
+.callout {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  border-left: 2px solid var(--ed-navy);
+  background: var(--ed-paper-2);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ed-ink-2);
+}
+
+.callout p {
+  margin: 0;
+}
+
+.callout strong {
+  font-weight: 600;
+  color: var(--ed-ink);
+}
+
+/* Grids of link cards (one destination each) and of information panels
+   (not links: same frame, no hover). auto-fit, not auto-fill: a short set
+   (three templates, two portal types) stretches across the full width
+   instead of leaving empty tracks beside it. */
+.card-grid,
+.panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card-grid > li {
+  display: flex;
+  margin: 0;
+}
+
+.card-grid .card {
+  flex: 1;
+}
+
+.card__text,
+.panel__text {
+  margin: 0.5rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ed-ink-2);
+}
+
+.panel {
+  padding: 1.5rem;
+  border: 1px solid var(--ed-rule);
+  background: var(--ed-paper);
+}
+
+.panel__title {
+  margin: 0.75rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ed-ink);
+}
+
+.section-actions {
+  margin-top: 1.5rem;
 }
 
 .prose-columns {
@@ -606,10 +926,6 @@ a.card:hover {
 @media (min-width: 1024px) {
   .prose-columns {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .prose-columns--wide-left {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
   }
 }
 
@@ -625,10 +941,6 @@ a.card:hover {
    above it, since the headings' own top margin is reset inside it. */
 .prose-columns:has(> div > h2:first-child) {
   margin-top: 3rem;
-}
-
-.prose-span > p:last-child {
-  margin-bottom: 1.25rem;
 }
 
 /* An in-page link (the contents list, a docs cross-link) lands with the
@@ -811,6 +1123,18 @@ main td {
   word-wrap: break-word;
   max-width: 300px;
   vertical-align: top;
+}
+
+/* Links and code in a cell break only where the line would otherwise
+   overflow (break-word), never anywhere (the prose rule for long URLs):
+   "anywhere" lets a table shrink its columns until domains split mid-word.
+   Every table sits in a scrollable .table-wrapper, so a table wider than
+   the screen scrolls inside it instead. */
+main td a,
+main td code,
+.prose td a:not([class]),
+.prose td code {
+  overflow-wrap: break-word;
 }
 
 main tbody tr:hover {

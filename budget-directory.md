@@ -4,18 +4,24 @@ title: BetterGov.ph — LGU Budget Transparency Portal Directory
 permalink: /budget
 container: page
 ---
-<!-- Page intro: two lede paragraphs side by side from 1024px. -->
-<div class="lede prose-columns" markdown="1">
-<div markdown="1">
+<!-- Page intro beside a "Get involved" panel (.intro in assets/css/style.css). -->
+<div class="intro" markdown="1">
+<div class="intro__main" markdown="1">
 
 A community-maintained directory of **budget transparency portals** for Philippine LGUs — sites that show citizens every budget project for one province, city, or municipality, built on the public [BetterGov.ph Budget API](https://budget.bettergov.ph/docs) behind the national [budget.bettergov.ph](https://budget.bettergov.ph).
-
-</div>
-<div markdown="1">
 
 A budget portal is either part of an LGU's [Better LGU portal]({{ '/' | relative_url }}) or a site of its own. Every portal listed here is live — check this table before you build, so you can contribute to an existing one instead of publishing a second.
 
 </div>
+<aside class="intro__aside not-prose" aria-label="Get involved">
+<p class="eyebrow">Get involved</p>
+<ul class="intro__links" role="list">
+<li><a class="arrow-link" href="{{ '/contributing' | relative_url }}#adding-a-budget-portal">Add your budget portal {% include arrow-icon.html %}</a></li>
+<li><a class="arrow-link" href="{{ '/budget-guide' | relative_url }}">Start a budget portal {% include arrow-icon.html %}</a></li>
+<li><a class="arrow-link" href="{{ '/budget-templates' | relative_url }}">Budget portal templates {% include arrow-icon.html %}</a></li>
+<li><a class="arrow-link" href="https://budget.bettergov.ph/docs">BetterGov.ph Budget API {% include arrow-icon.html %}</a></li>
+</ul>
+</aside>
 </div>
 
 ## Directory
@@ -61,40 +67,30 @@ A budget portal is either part of an LGU's [Better LGU portal]({{ '/' | relative
     <span>Showing <strong id="budget-count">{{ site.data.budget_portals | size }}</strong> of <strong>{{ site.data.budget_portals | size }}</strong> budget portals.</span>
 </p>
 
-> Want to add your budget portal? See [Adding a Budget Portal]({{ '/contributing' | relative_url }}#adding-a-budget-portal).
-
-## Portal types
-
-<div class="table-wrapper" markdown="1" tabindex="0" role="region" aria-label="Portal types">
-
-| Type          | Meaning                                                                                                                   |
-|---------------|---------------------------------------------------------------------------------------------------------------------------|
-| 🧩 Integrated | Part of the LGU's Better LGU portal — a subdomain (`budget.betterlb.org`) or a path (`bettercatanduanes.org/transparency`) |
-| 🏛️ Standalone | A budget portal on its own, with no Better LGU portal behind it (`bettersilang.org`)                                      |
-
+<!-- Portal types as two information panels (.panel-grid). -->
+<section aria-labelledby="portal-types">
+<h2 id="portal-types">Portal types</h2>
+<div class="panel-grid not-prose">
+<div class="panel"><p class="eyebrow">🧩 Integrated</p><h3 class="panel__title">Part of the LGU's Better LGU portal</h3><p class="panel__text">A subdomain (<code>budget.betterlb.org</code>) or a path (<code>bettercatanduanes.org/transparency</code>) of an existing Better LGU portal.</p></div>
+<div class="panel"><p class="eyebrow">🏛️ Standalone</p><h3 class="panel__title">A budget portal on its own</h3><p class="panel__text">No Better LGU portal behind it (<code>bettersilang.org</code>).</p></div>
 </div>
+</section>
 
-## Getting started
-
-<!-- The three steps in the wide column; the next step and the note on amounts beside them. -->
-<div class="prose-columns prose-columns--wide-left" markdown="1">
-<div markdown="1">
-
-Your province, city, or town can have one too — free, open source, and no server or database to run. Three steps, no advance registration:
-
-1. **Fork** the [official template](https://github.com/bettergovph/transparency-portal) on GitHub
-2. **Run `npm run setup`** and pick your LGU
-3. **Deploy** it to Cloudflare, Vercel, or Netlify
-
+<!-- Getting started: the three steps as a numbered strip (.steps), the next
+     step and the note on amounts as side-by-side notes below it. -->
+<section aria-labelledby="getting-started">
+<h2 id="getting-started">Getting started</h2>
+<p class="measure">Your province, city, or town can have one too — free, open source, and no server or database to run. Three steps, no advance registration:</p>
+<ol class="steps steps--3 not-prose" role="list">
+<li><span class="steps__num" aria-hidden="true">01</span><h3 class="steps__title">Fork</h3><p class="steps__body">Fork the <a class="link" href="https://github.com/bettergovph/transparency-portal">official template</a> on GitHub.</p></li>
+<li><span class="steps__num" aria-hidden="true">02</span><h3 class="steps__title">Run setup</h3><p class="steps__body">Run <code>npm run setup</code> and pick your LGU.</p></li>
+<li><span class="steps__num" aria-hidden="true">03</span><h3 class="steps__title">Deploy</h3><p class="steps__body">Deploy it to Cloudflare, Vercel, or Netlify.</p></li>
+</ol>
+<div class="notes-columns not-prose">
+<p>Then send us the link by <a class="link" href="{{ '/contributing' | relative_url }}#adding-a-budget-portal">adding it to this directory</a>. The full walkthrough is in <a class="link" href="{{ '/budget-guide' | relative_url }}"><strong>How to Start Your Budget Transparency Portal</strong></a>; other starting points are in <a class="link" href="{{ '/budget-templates' | relative_url }}">Budget Portal Templates</a>.</p>
+<p>Amounts on these portals are as published in the 2027 NEP and House Bill 10858, not spending. A project found in only one version is a candidate to check, not a finding.</p>
 </div>
-<div markdown="1">
-
-Then send us the link by [adding it to this directory]({{ '/contributing' | relative_url }}#adding-a-budget-portal). The full walkthrough is in **[How to Start Your Budget Transparency Portal]({{ '/budget-guide' | relative_url }})**; other starting points are in [Budget Portal Templates]({{ '/budget-templates' | relative_url }}).
-
-Amounts on these portals are as published in the 2027 NEP and House Bill 10858, not spending. A project found in only one version is a candidate to check, not a finding.
-
-</div>
-</div>
+</section>
 
 <script defer src="{{ '/assets/js/repo-activity.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 

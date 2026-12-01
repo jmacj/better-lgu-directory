@@ -5,11 +5,22 @@ container: page
 ---
 # BetterGov.ph — LGU Directory
 
-<!-- Page intro as a lede (larger text, wider line), like a masthead lede. -->
-<div class="lede" markdown="1">
+<!-- Page intro beside a "Get involved" panel (.intro in assets/css/style.css):
+     the text keeps its reading width and the panel uses the space beside it. -->
+<div class="intro" markdown="1">
+<div class="intro__main" markdown="1">
 
 A community-maintained directory of **Better LGU** digital transparency portals across the Philippines — find an existing portal before you build, contribute to one, or start your own. Each entry links to the LGU's portal, source repository, and social pages, along with its current maintenance status.
 
+</div>
+<aside class="intro__aside not-prose" aria-label="Get involved">
+<p class="eyebrow">Get involved</p>
+<ul class="intro__links" role="list">
+<li><a class="arrow-link" href="{{ '/contributing' | relative_url }}">Add your LGU to the directory {% include arrow-icon.html %}</a></li>
+<li><a class="arrow-link" href="{{ '/guide' | relative_url }}">Start your own Better LGU {% include arrow-icon.html %}</a></li>
+<li><a class="arrow-link" href="{{ '/templates' | relative_url }}">Browse starter templates {% include arrow-icon.html %}</a></li>
+</ul>
+</aside>
 </div>
 
 ## Directory
@@ -157,92 +168,72 @@ the same result as fold() in scripts/lgu-name.js.
     <button type="button" onclick="clearFilters()" class="btn btn--ghost">Clear all filters</button>
 </div>
 
-> Want to add your LGU? See the [Contributing Guide](CONTRIBUTING.md).
-
-## Status legend
-
-<!-- A one- or two-line note above a full-width table spans the table. -->
-<div class="prose-span" markdown="1">
-
-The directory is sorted by location by default (regions north to south, then province A–Z, each province's own portal before its cities and municipalities); use **Sort by** to list it by name or status instead.
-
+<!-- Status legend: reference content in a full-width tinted band (.band),
+     Status and Secondary tags as ruled definition lists side by side. -->
+<section class="band" aria-labelledby="status-legend">
+<h2 id="status-legend">Status legend</h2>
+<p class="measure">The directory is sorted by location by default (regions north to south, then province A–Z, each province's own portal before its cities and municipalities); use <strong>Sort by</strong> to list it by name or status instead.</p>
+<div class="legend-grid not-prose">
+<div>
+<h3 class="legend__heading">Status</h3>
+<dl class="legend">
+<div class="legend__row"><dt>🟢 Active</dt><dd>Actively maintained with regular updates</dd></div>
+<div class="legend__row"><dt>🟡 Work in Progress</dt><dd>Under development, not yet publicly launched</dd></div>
+<div class="legend__row"><dt>🔴 Unmaintained</dt><dd>No longer being actively maintained</dd></div>
+<div class="legend__row"><dt>🔵 Planned</dt><dd>Registered intent — development not yet started</dd></div>
+</dl>
 </div>
-
-<div class="table-wrapper" markdown="1">
-
-| Badge               | Meaning                                         |
-|---------------------|-------------------------------------------------|
-| 🟢 Active           | Actively maintained with regular updates        |
-| 🟡 Work in Progress | Under development, not yet publicly launched    |
-| 🔴 Unmaintained     | No longer being actively maintained             |
-| 🔵 Planned          | Registered intent — development not yet started |
-
+<div>
+<h3 class="legend__heading">Secondary tags</h3>
+<dl class="legend">
+<div class="legend__row"><dt>⚠️ Stale</dt><dd>A <code>🔵 Planned</code> entry with no directory activity for over 30 days, or a <code>🟡 Work in Progress</code> entry whose check-ins went unanswered</dd></div>
+<div class="legend__row"><dt>🤝 Open for Adoption</dt><dd>Anyone may take the entry on — as a takeover, or alongside the original maintainer. Appears on stale entries and on <code>🔴 Unmaintained</code> ones</dd></div>
+<div class="legend__row"><dt>🌱 Seeking Funding</dt><dd>Under the portal link in the Domain column: the portal's Maintainers welcome support, and the tag links to its funding page. See the <a class="link" href="{{ '/funding' | relative_url }}">funding policy</a></dd></div>
+</dl>
 </div>
-
-### Secondary tags
-
-<div class="table-wrapper" markdown="1">
-
-| Tag                  | Meaning                                                                           |
-|----------------------|-----------------------------------------------------------------------------------|
-| ⚠️ Stale             | A `🔵 Planned` entry with no directory activity for over 30 days, or a `🟡 Work in Progress` entry whose check-ins went unanswered |
-| 🤝 Open for Adoption | Anyone may take the entry on — as a takeover, or alongside the original maintainer. Appears on stale entries and on `🔴 Unmaintained` ones |
-| 🌱 Seeking Funding   | Under the portal link in the Domain column: the portal's Maintainers welcome support, and the tag links to its funding page. See the [funding policy]({{ '/funding' | relative_url }}) |
-
 </div>
+<div class="notes-columns not-prose">
+<p><strong>Adopting an entry?</strong> Open a PR that updates the Maintainer/s column and removes the tags. A stale entry keeps its status — a <code>🔵 Planned</code> one changes only when the work actually starts. An <code>🔴 Unmaintained</code> entry takes the status that matches reality (<code>🟡 Work in Progress</code> or <code>🟢 Active</code>). Any discussion happens in that PR.</p>
+<p>Tags are applied by Directory Maintainers during periodic reviews, never automatically — time since the last update is a prompt to look, not the only thing that decides it. Work in Progress entries are followed up in <a class="link" href="{{ '/contributing' | relative_url }}#check-ins">check-ins</a> and go stale only if those go unanswered. Only <code>🟢 Active</code> entries become <code>🔴 Unmaintained</code>.</p>
+</div>
+</section>
 
-<!-- Two related paragraphs side by side from 1024px (.prose-columns). -->
+<!-- Getting started: the four steps as a numbered strip (.steps). -->
+<section aria-labelledby="getting-started">
+<h2 id="getting-started">Getting started</h2>
+<p class="measure">Ready to build a transparency portal for your LGU? The short version is below; the full walkthrough is in <a class="link" href="{{ '/guide' | relative_url }}">How to Start Your Better LGU Portal</a>.</p>
+<ol class="steps steps--4 not-prose" role="list">
+<li><span class="steps__num" aria-hidden="true">01</span><h3 class="steps__title">Search the directory first</h3><p class="steps__body">If your LGU is already listed, contribute to that portal instead of starting a new one (<a class="link" href="{{ '/guide' | relative_url }}#step-1--search-the-directory-first">Guide, Step 1</a>).</p></li>
+<li><span class="steps__num" aria-hidden="true">02</span><h3 class="steps__title">Register your intent</h3><p class="steps__body">Open a PR to add your LGU with a <code>🔵 Planned</code> status.</p></li>
+<li><span class="steps__num" aria-hidden="true">03</span><h3 class="steps__title">Build</h3><p class="steps__body">Pick a <a class="link" href="{{ '/templates' | relative_url }}">community template</a>, set up your <code>better[lguname]</code> repo, gather public data, and deploy. A free host address works; a custom <code>better[lguname].org</code> domain is optional.</p></li>
+<li><span class="steps__num" aria-hidden="true">04</span><h3 class="steps__title">Launch and maintain</h3><p class="steps__body">Update your entry to <code>🟢 Active</code> once live, and keep the data current.</p></li>
+</ol>
+<div class="callout not-prose"><p><strong>The directory coordinates; it doesn't own.</strong> Registration earns you first say, not exclusive rights. Shipping and maintaining keep your entry. See <a class="link" href="{{ '/contributing' | relative_url }}">Contributing</a> for the rules.</p></div>
+</section>
+
+<!-- Community templates as link cards (one destination each: the repo). Keep
+     in step with the templates table in README.md and TEMPLATES.md on main. -->
+<section aria-labelledby="community-templates">
+<h2 id="community-templates">Community templates</h2>
+<p class="measure">These templates are provided by the community to help you get started quickly.</p>
+<ul class="card-grid not-prose" role="list">
+<li><a class="card" href="https://github.com/BetterSolano/bettersolano"><span class="eyebrow">React + TypeScript</span><h3 class="card__title">Better Solano Starter</h3><p class="card__text">Starter template based on the BetterSolano implementation<span class="sr-only">, on GitHub</span></p></a></li>
+<li><a class="card" href="https://github.com/BetterLosBanos/betterlb"><span class="eyebrow">React + TypeScript</span><h3 class="card__title">Better Los Baños Starter</h3><p class="card__text">Starter template based on the BetterLosBaños implementation<span class="sr-only">, on GitHub</span></p></a></li>
+<li><a class="card" href="https://github.com/iyanski/betterlocalgov"><span class="eyebrow">React + TypeScript</span><h3 class="card__title">Better Local Gov</h3><p class="card__text">Local Government Website Starter Kit<span class="sr-only">, on GitHub</span></p></a></li>
+</ul>
+<p class="section-actions"><a class="arrow-link" href="{{ '/templates' | relative_url }}#contributing-a-template">Contribute a template {% include arrow-icon.html %}</a></p>
+</section>
+
+<!-- Contributing and License side by side from 1024px (.prose-columns). -->
 <div class="prose-columns" markdown="1">
-<div markdown="1">
-
-**Adopting an entry?** Open a PR that updates the Maintainer/s column and removes the tags. A stale entry keeps its status — a `🔵 Planned` one changes only when the work actually starts. An `🔴 Unmaintained` entry takes the status that matches reality (`🟡 Work in Progress` or `🟢 Active`). Any discussion happens in that PR.
-
-</div>
-<div markdown="1">
-
-Tags are applied by Directory Maintainers during periodic reviews, never automatically — time since the last update is a prompt to look, not the only thing that decides it. Work in Progress entries are followed up in [check-ins](CONTRIBUTING.md#check-ins) and go stale only if those go unanswered. Only `🟢 Active` entries become `🔴 Unmaintained`.
-
-</div>
-</div>
-
-## Community templates
-
-These templates are provided by the community to help you get started quickly.
-
-<div class="table-wrapper" markdown="1">
-
-| Template                 | Stack              | Repository                                             | Description                                                 |
-|--------------------------|--------------------|--------------------------------------------------------|-------------------------------------------------------------|
-| Better Solano Starter    | React + TypeScript | [GitHub](https://github.com/BetterSolano/bettersolano) | Starter template based on the BetterSolano implementation   |
-| Better Los Baños Starter | React + TypeScript | [GitHub](https://github.com/BetterLosBanos/betterlb)   | Starter template based on the BetterLosBaños implementation |
-| Better Local Gov         | React + TypeScript | [GitHub](https://github.com/iyanski/betterlocalgov)    | Local Government Website Starter Kit                        |
-
-</div>
-
-> Have a template to contribute? Open a PR and add it to this table and to [TEMPLATES.md](TEMPLATES.md).
-
-<!-- Getting started in the wide column; Contributing and License beside it. -->
-<div class="prose-columns prose-columns--wide-left" markdown="1">
-<div markdown="1">
-
-## Getting started
-
-Ready to build a transparency portal for your LGU? Read the full guide: **[How to Start Your Better LGU Portal](GUIDE.md)**
-
-The short version:
-1. **Search the directory first** — if your LGU is already listed, contribute to that portal instead of starting a new one ([GUIDE.md, Step 1](GUIDE.md#step-1--search-the-directory-first))
-2. **Register your intent** — open a PR to add your LGU with a `🔵 Planned` status
-3. **Build** — pick a [community template](TEMPLATES.md), set up your `better[lguname]` repo, gather public data, and deploy (a free host address works; a custom `better[lguname].org` domain is optional)
-4. **Launch and maintain** — update your entry to `🟢 Active` once live, and keep the data current
-
-> **The directory coordinates; it doesn't own.** Registration earns you first say, not exclusive rights. Shipping and maintaining keep your entry. See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules.
-
-</div>
 <div markdown="1">
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or update an LGU entry, contribute a template, or improve this directory.
+See [Contributing](CONTRIBUTING.md) for how to add or update an LGU entry, contribute a template, or improve this directory.
+
+</div>
+<div markdown="1">
 
 ## License
 

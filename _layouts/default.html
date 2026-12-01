@@ -26,7 +26,6 @@
 {%- endif -%}
 {%- capture nav_items -%}directory|{{ '/' | relative_url }}|Directory;budget|{{ '/budget' | relative_url }}|Budget Portals;guide|{{ '/guide' | relative_url }}|Start Your LGU;templates|{{ '/templates' | relative_url }}|Templates;contributing|{{ '/contributing' | relative_url }}|Contributing{%- endcapture -%}
 {%- assign nav_items = nav_items | split: ';' -%}
-{%- capture arrow_icon -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>{%- endcapture -%}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -144,8 +143,8 @@
                     </p>
                     <p class="masthead__meta">The directory tracks {{ lgu_count }} LGUs.</p>
                     <div class="mt-8 flex flex-wrap gap-x-8 gap-y-4">
-                        <a href="{{ '/guide' | relative_url }}" class="arrow-link arrow-link--on-dark">Start your Better LGU {{ arrow_icon }}</a>
-                        <a href="#directory" class="arrow-link arrow-link--on-dark">Check the directory {{ arrow_icon }}</a>
+                        <a href="{{ '/guide' | relative_url }}" class="arrow-link arrow-link--on-dark">Start your Better LGU {% include arrow-icon.html %}</a>
+                        <a href="#directory" class="arrow-link arrow-link--on-dark">Check the directory {% include arrow-icon.html %}</a>
                     </div>
                 </div>
                 <div>
@@ -231,17 +230,25 @@
           {%- endif -%}
         {%- endif %}
         {%- comment -%}
-          Docs pages with two or more sections get an "On this page"
-          contents list: a sticky sidebar from 1024px, a collapsible box above
-          the text below that. It is built here from the rendered <h2 id="…">
-          headings (kramdown's auto IDs), so it is in the first paint (no
-          layout shift) and works without JavaScript; the script below only
-          marks the section in view. Directory pages and Maintainer Profiles
-          are skipped: their sections are short or not reading text.
+          Docs pages (everything but the directory pages and Maintainer
+          Profiles) use one three-column docs layout, so the text keeps its
+          reading width and the space beside it carries navigation:
+          - left, from 1024px: the Documentation nav, every docs page in
+            three groups, the current page marked;
+          - centre: the text;
+          - right, from 1280px: "On this page", built here from the rendered
+            <h2 id="…"> headings (kramdown's auto IDs) when a page has two or
+            more sections. Below 1280px the same list is a collapsible box
+            above the text.
+          Both lists are in the first paint (no layout shift) and work
+          without JavaScript; the script below only marks the section in
+          view.
         {%- endcomment -%}
+        {%- assign is_docs = false -%}
+        {%- if page.container != 'page' and page.layout != 'maintainer-profile' -%}{%- assign is_docs = true -%}{%- endif -%}
         {%- assign toc_count = 0 -%}
         {%- capture toc_items -%}
-          {%- if page.container != 'page' and page.layout != 'maintainer-profile' -%}
+          {%- if is_docs -%}
             {%- assign h2_parts = page_content | split: '<h2' -%}
             {%- for part in h2_parts offset: 1 -%}
               {%- assign head = part | split: '</h2>' | first -%}
@@ -256,24 +263,47 @@
             {%- endfor -%}
           {%- endif -%}
         {%- endcapture -%}
-        {%- if toc_count >= 2 %}
-        <div class="reading-layout">
-            <nav class="toc" aria-label="On this page">
-                <p class="eyebrow">On this page</p>
-                <ol class="toc__list">{{ toc_items }}</ol>
+        {%- if is_docs %}
+        {%- capture docs_nav_items -%}Build a portal|/guide|Start Your LGU;Build a portal|/templates|Templates;Build a portal|/budget-guide|Start a Budget Portal;Build a portal|/budget-templates|Budget Portal Templates;Take part|/contributing|Contributing;Take part|/code-of-conduct|Code of Conduct;Take part|/changelog|Latest Updates;Policies|/funding|Funding Policy;Policies|/privacy|Privacy{%- endcapture -%}
+        {%- assign docs_nav_items = docs_nav_items | split: ';' -%}
+        {%- assign current_path = page.url | append: '/' | replace: '//', '/' -%}
+        <div class="docs-layout{% if toc_count >= 2 %} docs-layout--toc{% endif %}">
+            <nav class="docs-nav" aria-label="Documentation">
+                {%- assign docs_group = '' -%}
+                {%- for item in docs_nav_items -%}
+                  {%- assign parts = item | split: '|' -%}
+                  {%- if parts[0] != docs_group -%}
+                    {%- unless forloop.first %}</ul>{% endunless %}
+                <p class="eyebrow docs-nav__group">{{ parts[0] }}</p>
+                <ul class="toc__list">
+                    {%- assign docs_group = parts[0] -%}
+                  {%- endif -%}
+                  {%- assign item_path = parts[1] | append: '/' %}
+                    <li><a href="{{ parts[1] | relative_url }}"{% if current_path == item_path %} aria-current="page"{% endif %}>{{ parts[2] }}</a></li>
+                {%- endfor %}
+                </ul>
             </nav>
-            <div class="reading-layout__main">
+            <div class="docs-layout__main">
+                {%- if toc_count >= 2 %}
                 <nav class="toc-mobile" aria-label="On this page">
                     <details>
                         <summary>On this page</summary>
                         <ol class="toc__list">{{ toc_items }}</ol>
                     </details>
                 </nav>
+                {%- endif %}
                 <div id="directory" class="prose">
                     {{ page_content }}
                 </div>
             </div>
+            {%- if toc_count >= 2 %}
+            <nav class="toc" aria-label="On this page">
+                <p class="eyebrow">On this page</p>
+                <ol class="toc__list">{{ toc_items }}</ol>
+            </nav>
+            {%- endif %}
         </div>
+        {%- if toc_count >= 2 %}
         <script>
           // Marks the contents link of the section in view (aria-current), so
           // the sidebar shows where the reader is. The list works without it.
@@ -298,6 +328,7 @@
             update();
           })();
         </script>
+        {%- endif %}
         {%- else %}
         <div id="directory" class="prose">
             {{ page_content }}
