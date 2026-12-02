@@ -46,6 +46,7 @@ A budget portal is either part of an LGU's Better LGU portal (`budget.betterlb.o
 | Solano, Nueva Vizcaya | [transparency-portal.bettersolano.org](https://transparency-portal.bettersolano.org/) | 🧩 Integrated | [GitHub](https://github.com/BetterSolano/transparency-portal) | [@ramonloganjr](https://github.com/ramonloganjr) |
 | Sorsogon Province | [sorsogon-province-transparency-portal.vercel.app](https://sorsogon-province-transparency-portal.vercel.app/) | 🏛️ Standalone | [GitHub](https://github.com/jill1214/sorsogon-province-transparency-portal) | [@jill1214](https://github.com/jill1214) |
 | Taal, Batangas | [taal.betterbatangas.org](https://taal.betterbatangas.org) | 🏛️ Standalone | [GitHub](https://github.com/pogicodes/batangas-transparency-portal/tree/taal) | [@pogicodes](https://github.com/pogicodes) |
+| Talugtug, Nueva Ecija | [talugtug-budget.vercel.app](https://talugtug-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/talugtug-budget) | [@adeidei](https://github.com/adeidei) |
 | Tanza, Cavite | [tanza-cavite-transparency-portal.vercel.app](https://tanza-cavite-transparency-portal.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/manalilib/transparency-portal) | [@manalilib](https://github.com/manalilib) |
 
 <!-- SYNC_BUDGET_TABLE_END -->
