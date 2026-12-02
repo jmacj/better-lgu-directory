@@ -26,6 +26,7 @@ A budget portal is either part of an LGU's Better LGU portal (`budget.betterlb.o
 | Calapan City, Oriental Mindoro | [budget.bettercalapan.org](https://budget.bettercalapan.org) | 🧩 Integrated | [GitHub](https://github.com/bettercalapan/transparency) | [@arvingarciabtw](https://github.com/arvingarciabtw) |
 | Catanduanes Province | [bettercatanduanes.org/transparency](https://bettercatanduanes.org/transparency) | 🧩 Integrated | - | [@VLDCNDN](https://github.com/VLDCNDN) |
 | Corella, Bohol | [bettercorella.vercel.app/transparency](https://bettercorella.vercel.app/transparency) | 🧩 Integrated | [GitHub](https://github.com/ashdroidcmd/bettercorella) | [@ashdroidcmd](https://github.com/ashdroidcmd) |
+| Guimba, Nueva Ecija | [guimba-budget.vercel.app](https://guimba-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/guimba-budget) | [@adeidei](https://github.com/adeidei) |
 | Iligan City, Lanao del Norte | [budget.betteriligancity.org](https://budget.betteriligancity.org) | 🧩 Integrated | [GitHub](https://github.com/KishonShrill/transparency-portal) | [@KishonShrill](https://github.com/KishonShrill) |
 | Ilocos Norte Province | [budget.betterilocosnorte.org](https://budget.betterilocosnorte.org) | 🧩 Integrated | - | [@russellraed](https://github.com/russellraed) |
 | Lapu-Lapu City, Cebu | [betterlapulapu.org/government/budget-projects](https://www.betterlapulapu.org/government/budget-projects) | 🧩 Integrated | - | [@iyanski](https://github.com/iyanski) |
