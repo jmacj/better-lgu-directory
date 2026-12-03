@@ -2957,14 +2957,14 @@
   province: "Pangasinan"
   region: "Ilocos Region"
   region_rank: 2
-  host: ""
-  domain: "-"
+  host: "betterpangasinan.org"
+  domain: "[betterpangasinan.org](https://betterpangasinan.org/)"
   funding_url: ""
   repo: "[GitHub](https://github.com/jadolation/betterPangasinan)"
   repo_owner: "jadolation"
   repo_name: "betterPangasinan"
   socials: []
-  status: "🟡 Work in Progress"
+  status: "🟢 Active"
   stale: false
   open_for_adoption: false
   maintainer: "[@jadolation](https://github.com/jadolation)"
@@ -3201,8 +3201,8 @@
   province: "Pangasinan"
   region: "Ilocos Region"
   region_rank: 2
-  host: "betterrosales.vercel.app"
-  domain: "[betterrosales.vercel.app](https://betterrosales.vercel.app/)"
+  host: "betterrosales.org"
+  domain: "[betterrosales.org](https://betterrosales.org)"
   funding_url: ""
   repo: "[GitHub](https://github.com/Xerman09/betterrosales)"
   repo_owner: "Xerman09"
