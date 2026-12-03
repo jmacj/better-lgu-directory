@@ -192,6 +192,19 @@
     - handle: "adeidei"
       url: "https://github.com/adeidei"
       profile: false
+- name: "Guimba, Nueva Ecija"
+  portal: "[guimba-budget.vercel.app](https://guimba-budget.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/adeidei/guimba-budget)"
+  repo_owner: "adeidei"
+  repo_name: "guimba-budget"
+  maintainer: "[@adeidei](https://github.com/adeidei)"
+  maintainers:
+    - handle: "adeidei"
+      url: "https://github.com/adeidei"
+      profile: false
 - name: "Iligan City, Lanao del Norte"
   portal: "[budget.betteriligancity.org](https://budget.betteriligancity.org)"
   type: "🧩 Integrated"
