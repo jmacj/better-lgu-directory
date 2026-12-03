@@ -48,7 +48,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Bogo City, Cebu | - | [GitHub](https://github.com/seven-err/betterbogo) | - | 🟡 Work in Progress | [@seven-err](https://github.com/seven-err), [@Mark20042](https://github.com/Mark20042) |
 | Botolan, Zambales | - | [GitHub](https://github.com/SilentPing/better-botolan) | - | 🟡 Work in Progress | [@SilentPing](https://github.com/SilentPing) |
 | Bukidnon Province | [betterbukidnon.org](https://betterbukidnon.org) | [GitHub](https://github.com/Better-Bukidnon) | - | 🟢 Active | [@DMNCDLPRT](https://github.com/DMNCDLPRT) |
-| Bulacan Province | - | - | [Facebook](https://www.facebook.com/eltonjames.donato) | 🔵 Planned | [@EJDonato](https://github.com/EJDonato) |
+| Bulacan Province | - | [GitHub](https://github.com/EJDonato/betterbulacan) | - | 🔵 Planned | [@EJDonato](https://github.com/EJDonato) |
 | Bulakan, Bulacan | [betterbulakan.org](https://betterbulakan.org/) | [GitHub](https://github.com/kuyacarlo/betterbulakan) | - | 🟢 Active | [@kuyacarlo](https://github.com/kuyacarlo) |
 | Butuan City, Agusan del Norte | - | - | - | 🔵 Planned<br>⚠️ Stale | [@stinkymonkeyph](https://github.com/stinkymonkeyph)<br>🤝 Open for Adoption |
 | Cabanatuan City, Nueva Ecija | [bettercabanatuan.org](https://bettercabanatuan.org) | [GitHub](https://github.com/BetterCabanatuan/bettercabanatuan) | [Facebook](https://www.facebook.com/bettercabanatuan.org) | 🟢 Active | [@joshuagemvicente](https://github.com/joshuagemvicente), [@iampoll](https://github.com/iampoll) |
