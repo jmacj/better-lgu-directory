@@ -243,6 +243,19 @@
     - handle: "kedalisay"
       url: "https://github.com/kedalisay"
       profile: false
+- name: "Leyte Province"
+  portal: "[betterleyte.vercel.app](https://betterleyte.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/rodneyestrada-dev/betterleyte)"
+  repo_owner: "rodneyestrada-dev"
+  repo_name: "betterleyte"
+  maintainer: "[@rodneyestrada-dev](https://github.com/rodneyestrada-dev)"
+  maintainers:
+    - handle: "rodneyestrada-dev"
+      url: "https://github.com/rodneyestrada-dev"
+      profile: false
 - name: "Lipa City, Batangas"
   portal: "[betterlipa2027budget.netlify.app](https://betterlipa2027budget.netlify.app)"
   type: "🏛️ Standalone"
