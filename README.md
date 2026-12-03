@@ -39,6 +39,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Batangas City, Batangas | [betterbatangascity.org](https://betterbatangascity.org) | [GitHub](https://github.com/jrbenriquez/betterbatangascity/) | - | 🟡 Work in Progress | [@jrbenriquez](https://github.com/jrbenriquez) |
 | Bauan, Batangas | [betterbauan.vercel.app](https://betterbauan.vercel.app) | [GitHub](https://github.com/Arxenic/betterbauan) | - | 🟡 Work in Progress | [@Arxenic](https://github.com/Arxenic) |
 | Bauang, La Union | - | [GitHub](https://github.com/loudaboi/betterbauang) | - | 🟡 Work in Progress | [@loudaboi](https://github.com/loudaboi) |
+| Bayambang, Pangasinan | [betterbayambang.vercel.app](https://betterbayambang.vercel.app) | [GitHub](https://github.com/zeusqolivar/betterbayambang) | - | 🟢 Active | [@zeusqolivar](https://github.com/zeusqolivar) |
 | Bayawan City, Negros Oriental | [betterbayawan.org](https://betterbayawan.org/) | [GitHub](https://github.com/rodneydelacruz/betterbayawan) | [Facebook](https://www.facebook.com/share/1CweyjBq9w/) | 🟢 Active | [@rodneydelacruz](https://github.com/rodneydelacruz) |
 | Bayombong, Nueva Vizcaya | - | [GitHub](https://github.com/betterbayombong/betterbayombong) | - | 🟡 Work in Progress | [@rppf](https://github.com/rppf), [@h4ckedneko](https://github.com/h4ckedneko) |
 | Bicol Region | [betterbicol.org](https://betterbicol.org) | [GitHub](https://github.com/winclores/betterbicol) | [Facebook](https://www.facebook.com/betterbicol.org) | 🟢 Active | [@winclores](https://github.com/winclores) |
