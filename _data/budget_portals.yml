@@ -24,6 +24,19 @@
     - handle: "melmarj0nes23"
       url: "https://github.com/melmarj0nes23"
       profile: false
+- name: "Allen, Northern Samar"
+  portal: "[transparency.betterallen.org](https://transparency.betterallen.org/)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterallen.org](https://betterallen.org)"
+  repo: "[GitHub](https://github.com/ausdotsn50/transparency-portal-allen)"
+  repo_owner: "ausdotsn50"
+  repo_name: "transparency-portal-allen"
+  maintainer: "[@ausdotsn50](https://github.com/ausdotsn50)"
+  maintainers:
+    - handle: "ausdotsn50"
+      url: "https://github.com/ausdotsn50"
+      profile: false
 - name: "Bagabag, Nueva Vizcaya"
   portal: "[budget.betterbagabag.org](https://budget.betterbagabag.org)"
   type: "🧩 Integrated"
