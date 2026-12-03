@@ -191,7 +191,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Tanay, Rizal | [bettertanay.org](https://bettertanay.org) | [GitHub](https://github.com/s4burieru/bettertanay) | [Facebook](https://www.facebook.com/bettertanay) | 🟢 Active | [@s4burieru](https://github.com/s4burieru) |
 | Tandag City, Surigao del Sur | - | [GitHub](https://github.com/BetterTandag/better-tandag) | - | 🟡 Work in Progress | [@ikmespinoza](https://github.com/ikmespinoza) |
 | Tanza, Cavite | [better-tanza.vercel.app](https://better-tanza.vercel.app/) | [GitHub](https://github.com/manalilib/betterTanza) | [Facebook](https://www.facebook.com/betterTanzaCavite) | 🟢 Active | [@manalilib](https://github.com/manalilib) |
-| Tarlac Province | [bettertarlac.vercel.app](https://bettertarlac.vercel.app) | [GitHub](https://github.com/Xerman09/better-tarlac) | - | 🔵 Planned | [@Xerman09](https://github.com/Xerman09) |
+| Tarlac Province | - | [GitHub](https://github.com/Xerman09/better-tarlac) | - | 🔵 Planned | [@Xerman09](https://github.com/Xerman09) |
 | Tayabas City, Quezon | [bettertayabas.org](https://bettertayabas.org) | [GitHub](https://github.com/herseyy/bettertayabas) | - | 🔵 Planned | [@arksmc](https://github.com/arksmc), [@herseyy](https://github.com/herseyy), [@ninnzz](https://github.com/ninnzz) |
 | Taytay, Rizal | - | [GitHub](https://github.com/zzelif/bettertaytay) | - | 🟡 Work in Progress | [@zzelif](https://github.com/zzelif) |
 | Teresa, Rizal | - | [GitHub](https://github.com/MewSeiren/betterteresa.org) | - | 🟡 Work in Progress | [@MewSeiren](https://github.com/MewSeiren) |
