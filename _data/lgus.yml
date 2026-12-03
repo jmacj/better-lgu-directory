@@ -1567,6 +1567,30 @@
     - handle: "kenhehe"
       url: "https://github.com/kenhehe"
       profile: false
+- name: "Getafe, Bohol"
+  place: "Getafe"
+  kind: "municipality"
+  province: "Bohol"
+  region: "Central Visayas"
+  region_rank: 10
+  host: "better-getafe.vercel.app"
+  domain: "[better-getafe.vercel.app](https://better-getafe.vercel.app)"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/renjiexpongcol/better-getafe)"
+  repo_owner: "renjiexpongcol"
+  repo_name: "better-getafe"
+  socials:
+    - platform: "facebook"
+      label: "Facebook"
+      url: "https://www.facebook.com/profile.php?id=61594348060455"
+  status: "🟢 Active"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@renjiexpongcol](https://github.com/renjiexpongcol)"
+  maintainers:
+    - handle: "renjiexpongcol"
+      url: "https://github.com/renjiexpongcol"
+      profile: false
 - name: "Gloria, Oriental Mindoro"
   place: "Gloria"
   kind: "municipality"
