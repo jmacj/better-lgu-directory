@@ -397,6 +397,19 @@
     - handle: "BetterWatchMen"
       url: "https://github.com/BetterWatchMen"
       profile: false
+- name: "Samar Province"
+  portal: "[bettersamar.vercel.app](https://bettersamar.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/rodneyestrada-dev/bettersamar)"
+  repo_owner: "rodneyestrada-dev"
+  repo_name: "bettersamar"
+  maintainer: "[@rodneyestrada-dev](https://github.com/rodneyestrada-dev)"
+  maintainers:
+    - handle: "rodneyestrada-dev"
+      url: "https://github.com/rodneyestrada-dev"
+      profile: false
 - name: "Silang, Cavite"
   portal: "[bettersilang.org](https://www.bettersilang.org)"
   type: "🏛️ Standalone"
