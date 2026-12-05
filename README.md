@@ -79,6 +79,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Dinalupihan, Bataan | - | - | - | 🔵 Planned | [@villenaderic](https://github.com/villenaderic) |
 | Dipolog City, Zamboanga del Norte | - | [GitHub](https://github.com/z1on3/betterdipolog) | - | 🟡 Work in Progress | [@z1on3](https://github.com/z1on3) |
 | Dumaguete City, Negros Oriental | - | - | - | 🔵 Planned | [@daveteves](https://github.com/daveteves) |
+| Dumangas, Iloilo | [betterdumangas.vercel.app](https://betterdumangas.vercel.app/) | [GitHub](https://github.com/zerozepol/betterdumangas) | - | 🟢 Active | [@zerozepol](https://github.com/zerozepol) |
 | Gattaran, Cagayan | [bettergattaran.org](https://bettergattaran.org) | [GitHub](https://github.com/ginxFromYt/bettergattaran) | - | 🟡 Work in Progress | [@ginxFromYt](https://github.com/ginxFromYt) |
 | General Mariano Alvarez, Cavite | - | [GitHub](https://github.com/bettergma/bettergma-gov) | - | 🟡 Work in Progress | [@izxclyde](https://github.com/izxclyde) |
 | General Santos City, South Cotabato | [bettergensan.org](https://bettergensan.org) | [GitHub](https://github.com/psalmcatulpos/bettergensan) | - | 🟢 Active | [@psalmcatulpos](https://github.com/psalmcatulpos) |
@@ -166,6 +167,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | San Jose, Occidental Mindoro | - | [GitHub](https://github.com/lslaoang/bettersanjoseoccmdo) | - | 🟡 Work in Progress | [@lslaoang](https://github.com/lslaoang) |
 | San Jose del Monte City, Bulacan | - | [GitHub](https://github.com/Better-SJDM/better-sjdm) | - | 🟡 Work in Progress | [@zchuwie](https://github.com/zchuwie) |
 | San Mariano, Isabela | - | - | - | 🔵 Planned<br>⚠️ Stale | [@yazunomii](https://github.com/yazunomii)<br>🤝 Open for Adoption |
+| San Miguel, Bulacan | [bettersanmiguelbulacan.vercel.app](https://bettersanmiguelbulacan.vercel.app/) | [GitHub](https://github.com/zerozepol/bettersanmiguelbulacan) | - | 🟢 Active | [@zerozepol](https://github.com/zerozepol) |
 | San Pablo City, Laguna | [bettersanpablo.org](https://www.bettersanpablo.org/) | [GitHub](https://github.com/ChristiannWick/bettersanpablo) | - | 🟢 Active | [@ChristiannWick](https://github.com/ChristiannWick) |
 | San Pascual, Masbate | - | [GitHub](https://github.com/marcuwynu23/bettersanpascualmasbate) | - | 🟡 Work in Progress | [@marcuwynu23](https://github.com/marcuwynu23) |
 | San Pedro City, Laguna | [bettersanpedro.org](https://bettersanpedro.org) | [GitHub](https://github.com/sechipeanut/BetterSanPedro) | [Facebook](https://www.facebook.com/bettersanpedro.org) | 🟢 Active | [@sechipeanut](https://github.com/sechipeanut) |
@@ -189,6 +191,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Talavera, Nueva Ecija | - | [GitHub](https://github.com/jcparucha/bettertalavera) | - | 🟡 Work in Progress | [@jcparucha](https://github.com/jcparucha) |
 | Talibon, Bohol | - | [GitHub](https://github.com/jessie-melendres/bettertalibon) | - | 🟡 Work in Progress | [@jessie-melendres](https://github.com/jessie-melendres) |
 | Tampakan, South Cotabato | [bettertampakan.org](https://bettertampakan.org) | [GitHub](https://github.com/jamez78/bettertampakan) | - | 🟡 Work in Progress | [@jamez78](https://github.com/jamez78) |
+| Tanauan City, Batangas | [bettertanauanbatangas.vercel.app](https://bettertanauanbatangas.vercel.app/) | [GitHub](https://github.com/zerozepol/bettertanauanbatangas) | - | 🟢 Active | [@zerozepol](https://github.com/zerozepol) |
 | Tanay, Rizal | [bettertanay.org](https://bettertanay.org) | [GitHub](https://github.com/s4burieru/bettertanay) | [Facebook](https://www.facebook.com/bettertanay) | 🟢 Active | [@s4burieru](https://github.com/s4burieru) |
 | Tandag City, Surigao del Sur | - | [GitHub](https://github.com/BetterTandag/better-tandag) | - | 🟡 Work in Progress | [@ikmespinoza](https://github.com/ikmespinoza) |
 | Tanza, Cavite | [better-tanza.vercel.app](https://better-tanza.vercel.app/) | [GitHub](https://github.com/manalilib/betterTanza) | [Facebook](https://www.facebook.com/betterTanzaCavite) | 🟢 Active | [@manalilib](https://github.com/manalilib) |
