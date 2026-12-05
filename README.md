@@ -112,7 +112,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Lopez, Quezon | - | [GitHub](https://github.com/StanleyPangaruy/betterlopez) | - | 🟡 Work in Progress | [@StanleyPangaruy](https://github.com/StanleyPangaruy) |
 | Los Baños, Laguna | [betterlb.org](https://betterlb.org) | [GitHub](https://github.com/BetterLosBanos/betterlb) | [Facebook](https://www.facebook.com/BetterLB.org) | 🟢 Active | [@miconficker](https://github.com/miconficker) |
 | Lucena City, Quezon | [better-lucena-city.vercel.app](https://better-lucena-city.vercel.app) | [GitHub](https://github.com/RyannKim327/BetterLucenaCity) | [Facebook](https://facebook.com/BetterLucenacity.org) | 🟡 Work in Progress | [@RyannKim327](https://github.com/RyannKim327), [@marrrkkk](https://github.com/marrrkkk) |
-| Lumban, Laguna | - | [GitHub](https://github.com/avoabadier/betterlumban) | - | 🔵 Planned | [@avoabadier](https://github.com/avoabadier) |
+| Lumban, Laguna | - | [GitHub](https://github.com/avoabadier/betterlumban) | - | 🟡 Work in Progress | [@avoabadier](https://github.com/avoabadier) |
 | Maasin City, Southern Leyte | [bettermaasin.netlify.app](https://bettermaasin.netlify.app) | [GitHub](https://github.com/bettermaasin/BetterMaasin) | [Facebook](https://www.facebook.com/bettermaasin.org) | 🟡 Work in Progress | [@derkandre](https://github.com/derkandre) |
 | Maddela, Quirino | [bettermaddela.vercel.app](https://bettermaddela.vercel.app/) | [GitHub](https://github.com/Hendrizzzz/bettermaddela) | - | 🟢 Active | [@Hendrizzzz](https://github.com/Hendrizzzz) |
 | Magallanes, Sorsogon | - | [GitHub](https://github.com/the-name-romel/bettermagallanes) | - | 🔵 Planned | [@the-name-romel](https://github.com/the-name-romel) |
