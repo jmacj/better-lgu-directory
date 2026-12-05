@@ -85,6 +85,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | General Trias City, Cavite | [bettergeneraltrias.org](https://www.bettergeneraltrias.org/) | [GitHub](https://github.com/kenhehe/betterGeneraltrias) | [Facebook](https://www.facebook.com/betterGeneralTrias) | 🟢 Active | [@kenhehe](https://github.com/kenhehe) |
 | Getafe, Bohol | [better-getafe.vercel.app](https://better-getafe.vercel.app) | [GitHub](https://github.com/renjiexpongcol/better-getafe) | [Facebook](https://www.facebook.com/profile.php?id=61594348060455) | 🟢 Active | [@renjiexpongcol](https://github.com/renjiexpongcol) |
 | Gloria, Oriental Mindoro | [bettergloria.org](https://bettergloria.org) | [GitHub](https://github.com/bettergloriaorg/bettergloria) | - | 🔵 Planned | [@gslwebsolutions](https://github.com/gslwebsolutions) |
+| Goa, Camarines Sur | - | - | - | 🔵 Planned | [@dyankristoper](https://github.com/dyankristoper) |
 | Hermosa, Bataan | [betterhermosa.org](https://betterhermosa.org) | [GitHub](https://github.com/BetterHermosa/betterhermosa) | - | 🟢 Active | [@ialexies](https://github.com/ialexies) |
 | Hilongos, Leyte | - | [GitHub](https://github.com/rolpppp/betterhilongos) | - | 🟡 Work in Progress | [@rolpppp](https://github.com/rolpppp) |
 | Ibaan, Batangas | - | [GitHub](https://github.com/blame-zeus/betteribaan) | - | 🟡 Work in Progress | [@blame-zeus](https://github.com/blame-zeus) | 
