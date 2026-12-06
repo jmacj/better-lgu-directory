@@ -864,6 +864,27 @@
     - handle: "DMNCDLPRT"
       url: "https://github.com/DMNCDLPRT"
       profile: false
+- name: "Bulacan Province"
+  place: "Bulacan"
+  kind: "province"
+  province: "Bulacan"
+  region: "Central Luzon"
+  region_rank: 4
+  host: ""
+  domain: "-"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/EJDonato/betterbulacan)"
+  repo_owner: "EJDonato"
+  repo_name: "betterbulacan"
+  socials: []
+  status: "🔵 Planned"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@EJDonato](https://github.com/EJDonato)"
+  maintainers:
+    - handle: "EJDonato"
+      url: "https://github.com/EJDonato"
+      profile: false
 - name: "Bulakan, Bulacan"
   place: "Bulakan"
   kind: "municipality"
