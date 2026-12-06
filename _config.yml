@@ -88,6 +88,9 @@ exclude:
   # Source table for /budget (budget-directory.md renders it from _data).
   - "BUDGET.md"
   - ".github"
+  # PR screenshots (docs/screenshots/pr-<number>/): reference images for
+  # reviewers, kept in the repo but not published with the site.
+  - "docs/screenshots"
   - ".idea"
   - ".gitignore"
   - "LICENSE"
