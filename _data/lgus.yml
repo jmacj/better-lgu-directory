@@ -680,6 +680,30 @@
     - handle: "winclores"
       url: "https://github.com/winclores"
       profile: false
+- name: "Biliran Province"
+  place: "Biliran"
+  kind: "province"
+  province: "Biliran"
+  region: "Eastern Visayas"
+  region_rank: 11
+  host: "betterbiliran.org"
+  domain: "[betterbiliran.org](https://betterbiliran.org)"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/0xkenn/better-biliran)"
+  repo_owner: "0xkenn"
+  repo_name: "better-biliran"
+  socials:
+    - platform: "facebook"
+      label: "Facebook"
+      url: "https://www.facebook.com/profile.php?id=61596805393043"
+  status: "🟡 Work in Progress"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@0xkenn](https://github.com/0xkenn)"
+  maintainers:
+    - handle: "0xkenn"
+      url: "https://github.com/0xkenn"
+      profile: false
 - name: "Biñan City, Laguna"
   place: "Biñan"
   kind: "city"
