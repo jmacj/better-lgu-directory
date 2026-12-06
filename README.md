@@ -135,6 +135,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Midsayap, Cotabato | - | - | - | 🔵 Planned<br>⚠️ Stale | [@PostNZT](https://github.com/PostNZT)<br>🤝 Open for Adoption |
 | Minalabac, Camarines Sur | - | - | - | 🔵 Planned<br>⚠️ Stale | [@theheavenlyhacker](https://github.com/theheavenlyhacker)<br>🤝 Open for Adoption |
 | Morong, Rizal | [bettermorong.org](https://bettermorong.org/) | [GitHub](https://github.com/carlodandan/bettermorong) | [Facebook](https://facebook.com/bettermorong.org) | 🟢 Active | [@carlodandan](https://github.com/carlodandan) |
+| Nagcarlan, Laguna | - | [GitHub](https://github.com/ssbg04/betternagcarlan) | - | 🔵 Planned | [@ssbg04](https://github.com/ssbg04) |
 | Naguilian, La Union | [betternaguilianlu.vercel.app](https://betternaguilianlu.vercel.app) | [GitHub](https://github.com/baeyacorpuz/betternaguilianlu) | - | 🟡 Work in Progress | [@baeyacorpuz](https://github.com/baeyacorpuz) |
 | Naic, Cavite | [betternaic.vercel.app](https://betternaic.vercel.app) | [GitHub](https://github.com/riecodes/betternaic) | [Facebook](https://facebook.com/betternaic) | 🟢 Active | [@rieCodes](https://github.com/rieCodes) |
 | Obando, Bulacan | [betterobando.vercel.app](https://betterobando.vercel.app) | [GitHub](https://github.com/MigzAndroidz/better-obando) | [Facebook](https://www.facebook.com/BetterObando/) | 🟢 Active | [@MigzAndroidz](https://github.com/MigzAndroidz) |
