@@ -38,6 +38,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Numerous LGU status transitions as portals progressed (Planned → Work in Progress → Active), including Aparri, Allen, San Pablo, Libmanan, Iligan City, Cabanatuan City, Atimonan, San Pascual, and Calamba.
 
 ### Fixed
+- **Labeler manual runs**: dispatching Label PR by Path with several pull request numbers labeled nothing, because `actions/labeler` wants one number per line and skipped the space-separated list. The workflow now puts each number on its own line first.
 - Normalized empty directory cells to a uniform dash, and aligned contributor guidance to use a single `-`.
 - Hardened the README → data sync: YAML escaping, detection of malformed Socials cells, and URL parsing for links containing parentheses.
 - Fixed social icons not rendering inside Markdown table cells, and restored their hover colors.
