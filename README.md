@@ -85,6 +85,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | General Mariano Alvarez, Cavite | - | [GitHub](https://github.com/bettergma/bettergma-gov) | - | 🟡 Work in Progress | [@izxclyde](https://github.com/izxclyde) |
 | General Santos City, South Cotabato | [bettergensan.org](https://bettergensan.org) | [GitHub](https://github.com/psalmcatulpos/bettergensan) | - | 🟢 Active | [@psalmcatulpos](https://github.com/psalmcatulpos) |
 | General Trias City, Cavite | [bettergeneraltrias.org](https://www.bettergeneraltrias.org/) | [GitHub](https://github.com/kenhehe/betterGeneraltrias) | [Facebook](https://www.facebook.com/betterGeneralTrias) | 🟢 Active | [@kenhehe](https://github.com/kenhehe) |
+| Gerona, Tarlac | - | [GitHub](https://github.com/3stannn/bettergerona) | - | 🔵 Planned | [@3stannn](https://github.com/3stannn) |
 | Getafe, Bohol | [better-getafe.vercel.app](https://better-getafe.vercel.app) | [GitHub](https://github.com/renjiexpongcol/better-getafe) | [Facebook](https://www.facebook.com/profile.php?id=61594348060455) | 🟢 Active | [@renjiexpongcol](https://github.com/renjiexpongcol) |
 | Gloria, Oriental Mindoro | [bettergloria.org](https://bettergloria.org) | [GitHub](https://github.com/bettergloriaorg/bettergloria) | - | 🔵 Planned | [@gslwebsolutions](https://github.com/gslwebsolutions) |
 | Hermosa, Bataan | [betterhermosa.org](https://betterhermosa.org) | [GitHub](https://github.com/BetterHermosa/betterhermosa) | - | 🟢 Active | [@ialexies](https://github.com/ialexies) |
