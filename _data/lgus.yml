@@ -1480,6 +1480,27 @@
     - handle: "daveteves"
       url: "https://github.com/daveteves"
       profile: false
+- name: "Dumangas, Iloilo"
+  place: "Dumangas"
+  kind: "municipality"
+  province: "Iloilo"
+  region: "Western Visayas"
+  region_rank: 8
+  host: "betterdumangas.vercel.app"
+  domain: "[betterdumangas.vercel.app](https://betterdumangas.vercel.app/)"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/zerozepol/betterdumangas)"
+  repo_owner: "zerozepol"
+  repo_name: "betterdumangas"
+  socials: []
+  status: "🟢 Active"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@zerozepol](https://github.com/zerozepol)"
+  maintainers:
+    - handle: "zerozepol"
+      url: "https://github.com/zerozepol"
+      profile: false
 - name: "Gattaran, Cagayan"
   place: "Gattaran"
   kind: "municipality"
@@ -3452,6 +3473,27 @@
     - handle: "yazunomii"
       url: "https://github.com/yazunomii"
       profile: false
+- name: "San Miguel, Bulacan"
+  place: "San Miguel"
+  kind: "municipality"
+  province: "Bulacan"
+  region: "Central Luzon"
+  region_rank: 4
+  host: "bettersanmiguelbulacan.vercel.app"
+  domain: "[bettersanmiguelbulacan.vercel.app](https://bettersanmiguelbulacan.vercel.app/)"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/zerozepol/bettersanmiguelbulacan)"
+  repo_owner: "zerozepol"
+  repo_name: "bettersanmiguelbulacan"
+  socials: []
+  status: "🟢 Active"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@zerozepol](https://github.com/zerozepol)"
+  maintainers:
+    - handle: "zerozepol"
+      url: "https://github.com/zerozepol"
+      profile: false
 - name: "San Pablo City, Laguna"
   place: "San Pablo"
   kind: "city"
@@ -3950,6 +3992,27 @@
   maintainers:
     - handle: "jamez78"
       url: "https://github.com/jamez78"
+      profile: false
+- name: "Tanauan City, Batangas"
+  place: "Tanauan"
+  kind: "city"
+  province: "Batangas"
+  region: "CALABARZON"
+  region_rank: 5
+  host: "bettertanauanbatangas.vercel.app"
+  domain: "[bettertanauanbatangas.vercel.app](https://bettertanauanbatangas.vercel.app/)"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/zerozepol/bettertanauanbatangas)"
+  repo_owner: "zerozepol"
+  repo_name: "bettertanauanbatangas"
+  socials: []
+  status: "🟢 Active"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@zerozepol](https://github.com/zerozepol)"
+  maintainers:
+    - handle: "zerozepol"
+      url: "https://github.com/zerozepol"
       profile: false
 - name: "Tanay, Rizal"
   place: "Tanay"
