@@ -1612,6 +1612,27 @@
     - handle: "kenhehe"
       url: "https://github.com/kenhehe"
       profile: false
+- name: "Gerona, Tarlac"
+  place: "Gerona"
+  kind: "municipality"
+  province: "Tarlac"
+  region: "Central Luzon"
+  region_rank: 4
+  host: ""
+  domain: "-"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/3stannn/bettergerona)"
+  repo_owner: "3stannn"
+  repo_name: "bettergerona"
+  socials: []
+  status: "🔵 Planned"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@3stannn](https://github.com/3stannn)"
+  maintainers:
+    - handle: "3stannn"
+      url: "https://github.com/3stannn"
+      profile: false
 - name: "Getafe, Bohol"
   place: "Getafe"
   kind: "municipality"
