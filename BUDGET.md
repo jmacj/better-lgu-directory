@@ -14,6 +14,11 @@ A budget portal is either part of an LGU's Better LGU portal (`budget.betterlb.o
 | LGU | Portal | Type | Repository | Maintainer/s |
 |---|---|---|---|---|
 | Albay Province | [albay-transparency-portal.vercel.app](https://albay-transparency-portal.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/Pseudoman21/albay-transparency-portal) | [@Pseudoman21](https://github.com/Pseudoman21) |
+| Alcala, Pangasinan | [budget.betteralcala.org](https://budget.betteralcala.org/) | 🧩 Integrated | [GitHub](https://github.com/melmarj0nes23/budget) | [@melmarj0nes23](https://github.com/melmarj0nes23) |
+| Allen, Northern Samar | [transparency.betterallen.org](https://transparency.betterallen.org/) | 🧩 Integrated | [GitHub](https://github.com/ausdotsn50/transparency-portal-allen) | [@ausdotsn50](https://github.com/ausdotsn50) |
+| Bagabag, Nueva Vizcaya | [budget.betterbagabag.org](https://budget.betterbagabag.org) | 🧩 Integrated | [GitHub](https://github.com/marttidumangeng/nueva-vizcaya-transparency-portal) | [@marttidumangeng](https://github.com/marttidumangeng) |
+| Bagac, Bataan | [budget.betterbagac.org](https://budget.betterbagac.org) | 🧩 Integrated | [GitHub](https://github.com/betterbagac/transparency-portal) | [@jmrec](https://github.com/jmrec) |
+| Bataan Province | [budget.betterbataan.workers.dev](https://budget.betterbataan.workers.dev) | 🏛️ Standalone | [GitHub](https://github.com/betterbataan/transparency-portal) | [@jmrec](https://github.com/jmrec) |
 | Batangas Province | [betterbatangas.org](https://betterbatangas.org) | 🏛️ Standalone | [GitHub](https://github.com/pogicodes/batangas-transparency-portal) | [@pogicodes](https://github.com/pogicodes) |
 | Bukidnon Province | [budget.betterbukidnon.org](https://budget.betterbukidnon.org) | 🧩 Integrated | - | [@DMNCDLPRT](https://github.com/DMNCDLPRT) |
 | Bulacan Province | [budget-betterbulacan.vercel.app](https://budget-betterbulacan.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/KyneLaggui/transparency-portal-bulacan) | [@KyneLaggui](https://github.com/KyneLaggui) |
@@ -22,23 +27,33 @@ A budget portal is either part of an LGU's Better LGU portal (`budget.betterlb.o
 | Calapan City, Oriental Mindoro | [budget.bettercalapan.org](https://budget.bettercalapan.org) | 🧩 Integrated | [GitHub](https://github.com/bettercalapan/transparency) | [@arvingarciabtw](https://github.com/arvingarciabtw) |
 | Catanduanes Province | [bettercatanduanes.org/transparency](https://bettercatanduanes.org/transparency) | 🧩 Integrated | - | [@VLDCNDN](https://github.com/VLDCNDN) |
 | Corella, Bohol | [bettercorella.vercel.app/transparency](https://bettercorella.vercel.app/transparency) | 🧩 Integrated | [GitHub](https://github.com/ashdroidcmd/bettercorella) | [@ashdroidcmd](https://github.com/ashdroidcmd) |
+| Cuyapo, Nueva Ecija | [cuyapo-budget.vercel.app](https://cuyapo-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/cuyapo-budget) | [@adeidei](https://github.com/adeidei) |
+| Guimba, Nueva Ecija | [guimba-budget.vercel.app](https://guimba-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/guimba-budget) | [@adeidei](https://github.com/adeidei) |
 | Iligan City, Lanao del Norte | [budget.betteriligancity.org](https://budget.betteriligancity.org) | 🧩 Integrated | [GitHub](https://github.com/KishonShrill/transparency-portal) | [@KishonShrill](https://github.com/KishonShrill) |
 | Ilocos Norte Province | [budget.betterilocosnorte.org](https://budget.betterilocosnorte.org) | 🧩 Integrated | - | [@russellraed](https://github.com/russellraed) |
 | Lapu-Lapu City, Cebu | [betterlapulapu.org/government/budget-projects](https://www.betterlapulapu.org/government/budget-projects) | 🧩 Integrated | - | [@iyanski](https://github.com/iyanski) |
 | Las Piñas City, Metro Manila | [budget.betterlaspinas.org](https://budget.betterlaspinas.org) | 🧩 Integrated | [GitHub](https://github.com/betterlaspinas/budget) | [@jmacj](https://github.com/jmacj), [@Martin-Enghoy](https://github.com/Martin-Enghoy) |
 | Leganes, Iloilo | [leganes-budget-transparency-portal.onrender.com](https://leganes-budget-transparency-portal.onrender.com/) | 🏛️ Standalone | [GitHub](https://github.com/kedalisay/leganes-budget-transparency-portal) | [@kedalisay](https://github.com/kedalisay) |
+| Leyte Province | [betterleyte.vercel.app](https://betterleyte.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/rodneyestrada-dev/betterleyte) | [@rodneyestrada-dev](https://github.com/rodneyestrada-dev) |
 | Lipa City, Batangas | [betterlipa2027budget.netlify.app](https://betterlipa2027budget.netlify.app) | 🏛️ Standalone | [GitHub](https://github.com/Angelito1986/lipa-city-transparency-portal) | [@Angelito1986](https://github.com/Angelito1986) |
 | Los Baños, Laguna | [budget.betterlb.org](https://budget.betterlb.org) | 🧩 Integrated | - | [@miconficker](https://github.com/miconficker) |
 | Manila City, Metro Manila | [budget.bettermanila.org](https://budget.bettermanila.org/) | 🧩 Integrated | [GitHub](https://github.com/aeschyllus/transparency-portal-manila) | [@aeschyllus](https://github.com/aeschyllus) |
 | Marinduque Province | [budget-bettermarinduque.vercel.app](https://budget-bettermarinduque.vercel.app) | 🧩 Integrated | [GitHub](https://github.com/b0urbonn/transparency-portal) | [@b0urbonn](https://github.com/b0urbonn) |
 | Miagao, Iloilo | [bettermiagao.org/budget](https://bettermiagao.org/budget) | 🧩 Integrated | [GitHub](https://github.com/joebertj/bettermiagao) | [@joebertj](https://github.com/joebertj) |
 | Morong, Rizal | [budget.bettermorong.org](https://budget.bettermorong.org) | 🧩 Integrated | [GitHub](https://github.com/carlodandan/transparency-portal-morong) | [@carlodandan](https://github.com/carlodandan) |
+| Nampicuan, Nueva Ecija | [nampicuan-budget.vercel.app](https://nampicuan-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/nampicuan-budget) | [@adeidei](https://github.com/adeidei) |
+| Nueva Vizcaya Province | [betternuevavizcaya.org](https://betternuevavizcaya.org) | 🏛️ Standalone | [GitHub](https://github.com/marttidumangeng/nueva-vizcaya-transparency-portal) | [@marttidumangeng](https://github.com/marttidumangeng) |
+| Pagbilao, Quezon | [betterpagbilao.org/transparency/budget](https://betterpagbilao.org/transparency/budget) | 🧩 Integrated | [GitHub](https://github.com/rallion90/better-pagbilao) | [@rallion90](https://github.com/rallion90) |
 | Pampanga Province | [betterpampanga.vercel.app](https://betterpampanga.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/Pseudoman21/betterpampanga) | [@Pseudoman21](https://github.com/Pseudoman21) |
 | Puerto Princesa City, Palawan | [budget.betterpuertoprincesa.org](https://budget.betterpuertoprincesa.org) | 🧩 Integrated | [GitHub](https://github.com/BetterPuertoPrincesa/transparency-portal) | [@hmcldryl](https://github.com/hmcldryl) |
 | Rosario, Batangas | [rosario-betterbatangas.vercel.app](https://rosario-betterbatangas.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/BetterWatchMen/better-rosario) | [@BetterWatchMen](https://github.com/BetterWatchMen) |
+| Samar Province | [bettersamar.vercel.app](https://bettersamar.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/rodneyestrada-dev/bettersamar) | [@rodneyestrada-dev](https://github.com/rodneyestrada-dev) |
 | Silang, Cavite | [bettersilang.org](https://www.bettersilang.org) | 🏛️ Standalone | [GitHub](https://github.com/0xDataBear/bettersilang) | [@0xDataBear](https://github.com/0xDataBear) |
+| Solano, Nueva Vizcaya | [transparency-portal.bettersolano.org](https://transparency-portal.bettersolano.org/) | 🧩 Integrated | [GitHub](https://github.com/BetterSolano/transparency-portal) | [@ramonloganjr](https://github.com/ramonloganjr) |
 | Sorsogon Province | [sorsogon-province-transparency-portal.vercel.app](https://sorsogon-province-transparency-portal.vercel.app/) | 🏛️ Standalone | [GitHub](https://github.com/jill1214/sorsogon-province-transparency-portal) | [@jill1214](https://github.com/jill1214) |
 | Taal, Batangas | [taal.betterbatangas.org](https://taal.betterbatangas.org) | 🏛️ Standalone | [GitHub](https://github.com/pogicodes/batangas-transparency-portal/tree/taal) | [@pogicodes](https://github.com/pogicodes) |
+| Talugtug, Nueva Ecija | [talugtug-budget.vercel.app](https://talugtug-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/talugtug-budget) | [@adeidei](https://github.com/adeidei) |
+| Tanza, Cavite | [tanza-cavite-transparency-portal.vercel.app](https://tanza-cavite-transparency-portal.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/manalilib/transparency-portal) | [@manalilib](https://github.com/manalilib) |
 
 <!-- SYNC_BUDGET_TABLE_END -->
 

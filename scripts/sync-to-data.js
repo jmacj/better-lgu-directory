@@ -17,11 +17,25 @@ const EMPTY_MARKERS = ['', '-', '—', '–'];
 
 // Secondary tags rendered on a second line of a cell, under the primary value.
 // `⚠️ Stale` marks a Planned entry with no directory activity for over
-// STALE_AFTER_DAYS; `🤝 Open for Adoption` invites a new maintainer to take it
-// over. The two always travel together — see validateLgu.
+// STALE_AFTER_DAYS, or a Work in Progress entry whose Maintainer/s left two
+// check-ins unanswered (#469); `🤝 Open for Adoption` invites a new maintainer
+// to take it over. Stale always brings Adoption with it; Adoption also appears
+// alone on a 🔴 Unmaintained entry — see validateLgu.
 const STALE_TAG = '⚠️ Stale';
 const ADOPTION_TAG = '🤝 Open for Adoption';
 const STALE_AFTER_DAYS = 30;
+// Only entries that never went live can go stale. A live portal that stops
+// being maintained becomes 🔴 Unmaintained instead (#469).
+const STALE_STATUSES = ['🔵 Planned', '🟡 Work in Progress'];
+
+// The one optional second line of a Domain cell (#498): a link to the portal's
+// funding page, labelled exactly with this tag. FUNDING.md has the rules. The
+// emoji is provisional, so it lives only here.
+const FUNDING_TAG = '🌱 Seeking Funding';
+// Only a live portal may seek funding: never a 🔵 Planned promise, and never a
+// 🔴 Unmaintained or ⚠️ Stale entry, which has no active Maintainer to receive it.
+const FUNDING_STATUSES = ['🟢 Active', '🟡 Work in Progress'];
+const FUNDING_LINE = new RegExp(`^\\[${FUNDING_TAG}\\]\\(\\s*([^)\\s]*)\\s*\\)$`);
 
 // A cell may stack values on separate lines with <br>. Returns the trimmed,
 // non-empty parts in order, so parts[0] is the cell's primary value.
@@ -95,6 +109,60 @@ function hostOf(domainCell) {
     return EMPTY_MARKERS.includes((domainCell || '').trim()) ? '' : extractDomainLink(domainCell).label;
 }
 
+// Hostname without a leading `www.`, lowercased, or '' for an unparseable URL.
+function bareHostname(url) {
+    try {
+        return new URL(url).hostname.toLowerCase().replace(/^www\./, '');
+    } catch {
+        return '';
+    }
+}
+
+// Splits a Domain cell into the portal link and the funding page URL (#498),
+// enforcing FUNDING.md: the tag must be a link, only on a live Entry with a
+// Domain, never on a ⚠️ Stale one, and the page must be on the portal's own
+// host or a subdomain of it. Any other second line is a typo. `status` and
+// `stale` come from the Status cell, already validated.
+function parseDomainCell(cell, { status, stale }, rowLabel) {
+    const [portal = '', ...extraLines] = splitCellLines(cell);
+    let fundingUrl = '';
+    for (const line of extraLines) {
+        const link = FUNDING_LINE.exec(line);
+        if (!link && line !== FUNDING_TAG) {
+            throw new Error(`${rowLabel} has an unknown second line in its Domain cell: "${line}". Only "[${FUNDING_TAG}](https://your-portal/funding-page)" may go under the portal link.`);
+        }
+        if (fundingUrl) {
+            throw new Error(`${rowLabel} carries "${FUNDING_TAG}" more than once.`);
+        }
+        if (!link || link[1] === '') {
+            throw new Error(`${rowLabel} is tagged "${FUNDING_TAG}" without a link — the tag must link to the portal's funding page.`);
+        }
+        fundingUrl = link[1];
+    }
+    if (!fundingUrl) {
+        return { portal, fundingUrl };
+    }
+
+    if (EMPTY_MARKERS.includes(portal)) {
+        throw new Error(`${rowLabel} is tagged "${FUNDING_TAG}" but has no Domain — only a deployed portal can seek funding.`);
+    }
+    if (!FUNDING_STATUSES.includes(status)) {
+        throw new Error(`${rowLabel} is tagged "${FUNDING_TAG}" with status "${status}" — only 🟢 Active and 🟡 Work in Progress entries can seek funding.`);
+    }
+    if (stale) {
+        throw new Error(`${rowLabel} is tagged both "${STALE_TAG}" and "${FUNDING_TAG}" — remove the funding tag in the same change that marks an entry stale.`);
+    }
+    const portalHost = bareHostname(extractDomainLink(portal).url);
+    const fundingHost = bareHostname(fundingUrl);
+    if (!/^https?:\/\//i.test(fundingUrl) || !fundingHost) {
+        throw new Error(`${rowLabel} has a "${FUNDING_TAG}" link that isn't a valid http(s) URL: "${fundingUrl}".`);
+    }
+    if (!portalHost || (fundingHost !== portalHost && !fundingHost.endsWith(`.${portalHost}`))) {
+        throw new Error(`${rowLabel} has a "${FUNDING_TAG}" link (${fundingUrl}) that's not on the portal's host (${portalHost || portal}) or a subdomain of it — the funding page must live on the portal itself.`);
+    }
+    return { portal, fundingUrl };
+}
+
 function parseTable(content, startMarker, endMarker, sourceName = 'README.md') {
     const startIdx = content.indexOf(startMarker);
     const endIdx = content.indexOf(endMarker);
@@ -164,19 +232,27 @@ function validateLgu(cells, index) {
     }
 
     const stale = statusTags.includes(STALE_TAG);
-    if (stale && status !== '🔵 Planned') {
-        throw new Error(`LGU Table Row ${index + 1} is tagged "${STALE_TAG}" but its status is "${status}" — only 🔵 Planned entries can go stale.`);
+    if (stale && !STALE_STATUSES.includes(status)) {
+        throw new Error(`LGU Table Row ${index + 1} is tagged "${STALE_TAG}" but its status is "${status}" — only 🔵 Planned and 🟡 Work in Progress entries can go stale.`);
     }
 
     const maintainerLines = splitCellLines(maintainerCell);
     const openForAdoption = maintainerLines.includes(ADOPTION_TAG);
     const maintainer = maintainerLines.filter(line => line !== ADOPTION_TAG).join(' ');
 
-    // Keep the two columns coherent: a stale entry is by definition open for
-    // adoption, and nothing else may carry the adoption call to action.
-    if (stale !== openForAdoption) {
-        throw new Error(`LGU Table Row ${index + 1} must carry "${STALE_TAG}" and "${ADOPTION_TAG}" together (stale=${stale}, open for adoption=${openForAdoption}).`);
+    // Keep the two columns coherent (#469): a stale entry is by definition open
+    // for adoption, and the only other entry that may carry the adoption call
+    // to action is a 🔴 Unmaintained one, which a Directory Maintainer has
+    // already marked. Unmaintained entries never go stale (see above).
+    const isUnmaintained = status === '🔴 Unmaintained';
+    if (stale && !openForAdoption) {
+        throw new Error(`LGU Table Row ${index + 1} is tagged "${STALE_TAG}" but not "${ADOPTION_TAG}" — a stale entry is always open for adoption.`);
     }
+    if (openForAdoption && !stale && !isUnmaintained) {
+        throw new Error(`LGU Table Row ${index + 1} is tagged "${ADOPTION_TAG}" with status "${status}" — only entries tagged "${STALE_TAG}" and 🔴 Unmaintained entries can be open for adoption.`);
+    }
+
+    const { portal, fundingUrl } = parseDomainCell(domain, { status, stale }, `LGU Table Row ${index + 1}`);
 
     const socials = parseSocials(socialsCell);
     if (socials.length === 0 && !EMPTY_MARKERS.includes(socialsCell)) {
@@ -188,8 +264,9 @@ function validateLgu(cells, index) {
     return {
         name,
         ...lguName,
-        host: hostOf(domain),
-        domain: normalizeDash(domain),
+        host: hostOf(portal),
+        domain: normalizeDash(portal),
+        fundingUrl,
         repo: normalizeDash(repo),
         repoOwner: repoInfo ? repoInfo.owner : null,
         repoName: repoInfo ? repoInfo.repo : null,
@@ -293,6 +370,7 @@ function lgusToYaml(lgus) {
             `  region_rank: ${l.regionRank}`,
             `  host: "${yamlStr(l.host)}"`,
             `  domain: "${yamlStr(l.domain)}"`,
+            `  funding_url: "${yamlStr(l.fundingUrl)}"`,
             `  repo: "${yamlStr(l.repo)}"`,
             ...repoIdentityLines,
             formatSocialsYaml(l.socials),
@@ -336,6 +414,7 @@ module.exports = {
     STALE_TAG,
     ADOPTION_TAG,
     STALE_AFTER_DAYS,
+    FUNDING_TAG,
     parseTable,
     splitCellLines,
     normalizeDash,

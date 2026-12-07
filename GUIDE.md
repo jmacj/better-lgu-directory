@@ -37,7 +37,10 @@ Before anything else, search the [directory](https://lgu.bettergov.ph) for your 
 
 - **Found, with a repository (🟢 Active or 🟡 Work in Progress):** contribute to the existing portal instead of starting a new one. Open its repository, read its `README` and `CONTRIBUTING`, and pick up an open issue or send a pull request.
 - **Found, but 🔵 Planned or with no repository yet:** there is nothing to build on yet — reach out to the listed maintainer to team up and co-maintain.
+- **Found, and marked 🤝 Open for Adoption:** nobody is actively on it. You can adopt the entry with a single PR — see [Stale Entries](CONTRIBUTING.md#stale-entries) and [Unmaintained Entries](CONTRIBUTING.md#unmaintained-entries).
 - **Not listed:** it is yours to start. Continue below.
+
+Each LGU has [one entry](CONTRIBUTING.md#one-lgu-one-entry), so don't add a second row for an LGU that's already listed. If you've already built a portal for one, open your PR anyway: it becomes the coordination thread, and [Collisions](CONTRIBUTING.md#collisions) explains how the row is decided.
 
 ### Register Your Intent
 
@@ -77,11 +80,11 @@ Data sources include your LGU's official website, the Commission on Audit (COA),
 
 ---
 
-## Step 5 — Choose a Domain
+## Step 5 — Choose a Domain (Optional)
 
-Register a domain in the format `better[lguname].org` (e.g., `bettercalauan.org`). The `.org` TLD reflects the civic, non-commercial nature of the project.
+You don't need to buy a domain. Every host in [Step 6](#step-6--deploy) gives you a free address, such as `bettercorella.vercel.app`, `[name].netlify.app`, or `[username].github.io`, and that works just as well: the directory lists it like any other domain, and your portal can go `🟢 Active` on it. Many listed portals run on one.
 
-Domain costs roughly ₱600–₱900/year through local registrars.
+If you want a custom domain later, use the format `better[lguname].org` (e.g., `bettercalauan.org`). The `.org` TLD reflects the civic, non-commercial nature of the project. It costs roughly ₱600–₱900/year through local registrars. You can add it at any time and [update your entry](CONTRIBUTING.md) when you switch.
 
 ---
 
@@ -108,6 +111,8 @@ A transparency portal is only valuable if it stays current. Consider:
 - Scheduling quarterly data review sessions
 - Recruiting co-maintainers from your local tech community
 - Connecting with other Better LGU maintainers in the BetterGov.ph community for support
+
+If you're looking for funding to keep it running, read [`FUNDING.md`](FUNDING.md) before you accept any. It says who you can't take money from, what you must disclose, and how to show you're seeking funding with the `🌱 Seeking Funding` tag.
 
 ### Funnel Reports to the Community Discord
 
