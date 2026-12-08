@@ -182,6 +182,8 @@ A Directory Maintainer who marks a `🟡 Work in Progress` entry stale also remo
 
 **If you're tagged:** reply. Any reply keeps your entry, including "paused" or "stuck" — the point is to hear that someone is still there. A new commit to your repository or an update to your row counts too.
 
+Only these periodic check-ins count toward staleness. Replies or silence anywhere else, including collision Discussions and PRs, don't.
+
 ### When a check-in goes unanswered
 
 A `🟡 Work in Progress` entry is tagged `⚠️ Stale` and `🤝 Open for Adoption` when **both** of these hold:
@@ -294,13 +296,20 @@ If you are looking for something to pick up, the `open-for-adoption` label marks
 
 ### Collisions
 
-A **collision** is a PR that adds a row for an LGU that's already listed (labelled `entry:collision`), or a second open PR for the same LGU. **That PR is the coordination thread**: nobody opens a separate issue, and `needs-coordination` PRs are never closed as stale while it plays out.
+A **collision** is a PR that adds a row for an LGU that's already listed (labelled `entry:collision`), or a second open PR for the same LGU. Builders can coordinate in a [Discussion](https://github.com/jmacj/better-lgu-directory/discussions) or in the collision PR, whichever came first. A PR is only needed once there's a row change to make, and it should link the Discussion if there was one. A collision PR stays open until it's resolved.
 
-1. A Directory Maintainer applies `needs-coordination` and tags the existing Maintainer/s on the PR. Merging into one portal is the default ask. If the newcomer's portal is already live, contributing to it is a valid outcome for the registered builder too.
-2. A **30-day window** starts when the label is applied. If the registered entry reaches `🟢 Active` within it, that entry keeps the row and the PR is closed.
-3. Otherwise the PR is changed to update the existing row instead of adding a second one. The live portal takes the row, and the original Maintainer is offered co-maintainer.
-4. If both portals are live and neither builder will merge, the earlier registration keeps the row and the PR is closed. No second row is added.
-5. A Directory Maintainer who maintains either portal stays out of the decision.
+1. A Directory Maintainer applies `needs-coordination` (on a PR) or tags the existing Maintainer/s (in a Discussion). Merging into one portal is the default ask. If the newcomer's portal is already live, contributing to it is a valid outcome for the registered builder too.
+2. If the builders agree on a setup (co-maintain, merge, hand over), a PR updates the existing row to match and is merged.
+3. If the registered Maintainer declines, the earlier registration keeps the row, no second row is added, and any collision PR is closed.
+4. A collision PR stays open until one of those outcomes, or until step 5 applies. Not responding is never a reason to close it, and never makes an entry adoptable by itself.
+5. The newcomer can take the row only once the entry is open for adoption through an existing path:
+   - `🔵 Planned`: gone stale ([Stale Entries](#stale-entries))
+   - `🟡 Work in Progress`: gone stale through unanswered [Check-ins](#check-ins)
+   - `🔴 Unmaintained`: set by a Directory Maintainer ([Unmaintained Entries](#unmaintained-entries))
+
+A `🟢 Active` entry is never open for adoption. Once an entry is open for adoption, an open collision PR can be changed into the adoption PR.
+
+A Directory Maintainer who maintains either portal stays out of it.
 
 ### Stale Pull Requests
 
@@ -308,7 +317,7 @@ A **collision** is a PR that adds a row for an LGU that's already listed (labell
 
 - **Scope:** only PRs labelled `needs-changes` go stale. A PR waiting on a Directory Maintainer never does.
 - **Timing:** 14 days after the last activity, the PR is labelled `stale` with a comment; 7 days after that, it's closed.
-- **Exemptions:** `blocked` and `needs-coordination` PRs are never marked stale, even with `needs-changes`. That covers the 30-day [collision](#collisions) window.
+- **Exemptions:** `blocked` and `needs-coordination` PRs are never marked stale, even with `needs-changes`. A [collision](#collisions) PR stays open until it's resolved.
 - **Reset:** any comment or push removes `stale` and restarts the clock.
 - **Issues** are never marked stale or closed automatically; Directory Maintainers triage them by hand.
 
