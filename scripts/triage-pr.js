@@ -35,14 +35,12 @@
 const fs = require('fs');
 const { execFileSync } = require('child_process');
 const { PROFILES_DIR, INDEX_PATH, reviewProfileChanges } = require('./maintainer-profiles');
-const { listedHandles } = require('./sync-budget-to-data');
+const { BUDGET_START, BUDGET_END, listedHandles } = require('./sync-budget-to-data');
 const { FUNDING_TAG, splitCellLines } = require('./sync-to-data');
 const { parseLguName, compareLguNames, placement } = require('./lgu-name');
 
 const START_MARKER = '<!-- SYNC_LGU_TABLE_START -->';
 const END_MARKER = '<!-- SYNC_LGU_TABLE_END -->';
-const BUDGET_START = '<!-- SYNC_BUDGET_TABLE_START -->';
-const BUDGET_END = '<!-- SYNC_BUDGET_TABLE_END -->';
 const COMMENT_MARKER = '<!-- lgu-triage-bot -->';
 
 // A row that carries this many links is already unusual; cap the check so a
@@ -280,9 +278,9 @@ const NAMING_GUIDE = `${REPO_BLOB}/CONTRIBUTING.md#naming-your-lgu`;
 // grammar or with an unknown province, and a row out of sort order, with
 // where it belongs. Warnings only — no label, never blocking; the sync is
 // what refuses a bad name after merge.
-// `table` prefixes the section headings, so the Budget Portal review (#449)
-// reads apart from the Entry one in the same comment.
-function nameNotes(headRows, touchedRows, table = '') {
+// `headingPrefix` starts each section heading, so the Budget Portal review
+// (#449) reads apart from the Entry one in the same comment.
+function nameNotes(headRows, touchedRows, headingPrefix = '') {
     const invalid = [];
     const misplaced = [];
     for (const row of touchedRows) {
@@ -316,11 +314,11 @@ function nameNotes(headRows, touchedRows, table = '') {
 
     const notes = [];
     if (invalid.length > 0) {
-        notes.push(`### ${table}LGU name format\n`, ...invalid);
+        notes.push(`### ${headingPrefix}LGU name format\n`, ...invalid);
         notes.push(`\nEvery LGU name follows one format, so the directory can be sorted and filtered. See [Naming your LGU](${NAMING_GUIDE}).\n`);
     }
     if (misplaced.length > 0) {
-        notes.push(`### ${table}Row order\n`, ...misplaced);
+        notes.push(`### ${headingPrefix}Row order\n`, ...misplaced);
         notes.push(`\nThe table is sorted A–Z by place name. See [Naming your LGU](${NAMING_GUIDE}) for where a row goes.\n`);
     }
     return notes;
@@ -587,22 +585,20 @@ async function main() {
     };
 }
 
-module.exports = { triageBudget };
-
-if (require.main !== module) {
-    return;
+if (require.main === module) {
+    main().then(({ labels, comment }) => {
+        if (process.env.GITHUB_OUTPUT) {
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `labels=${labels.join(',')}\n`);
+        }
+        if (comment && process.env.COMMENT_FILE) {
+            fs.writeFileSync(process.env.COMMENT_FILE, comment);
+        }
+        console.log(`labels: ${labels.join(', ') || '(none)'}`);
+        console.log(comment || '(no comment)');
+    }).catch((error) => {
+        console.error(`triage failed: ${error.message}`);
+        process.exit(1);
+    });
 }
 
-main().then(({ labels, comment }) => {
-    if (process.env.GITHUB_OUTPUT) {
-        fs.appendFileSync(process.env.GITHUB_OUTPUT, `labels=${labels.join(',')}\n`);
-    }
-    if (comment && process.env.COMMENT_FILE) {
-        fs.writeFileSync(process.env.COMMENT_FILE, comment);
-    }
-    console.log(`labels: ${labels.join(', ') || '(none)'}`);
-    console.log(comment || '(no comment)');
-}).catch((error) => {
-    console.error(`triage failed: ${error.message}`);
-    process.exit(1);
-});
+module.exports = { triageBudget };
