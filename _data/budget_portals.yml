@@ -478,6 +478,19 @@
     - handle: "0xDataBear"
       url: "https://github.com/0xDataBear"
       profile: false
+- name: "Siquijor Province"
+  portal: "[budget-bettersiquijor.vercel.app](https://budget-bettersiquijor.vercel.app)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettersiquijor.vercel.app](https://bettersiquijor.vercel.app/)"
+  repo: "[GitHub](https://github.com/BetterSiquijor/transparency-portal)"
+  repo_owner: "BetterSiquijor"
+  repo_name: "transparency-portal"
+  maintainer: "[@frenzjay](https://github.com/frenzjay)"
+  maintainers:
+    - handle: "frenzjay"
+      url: "https://github.com/frenzjay"
+      profile: false
 - name: "Solano, Nueva Vizcaya"
   portal: "[transparency-portal.bettersolano.org](https://transparency-portal.bettersolano.org/)"
   type: "🧩 Integrated"
