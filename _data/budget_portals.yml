@@ -89,6 +89,22 @@
     - handle: "pogicodes"
       url: "https://github.com/pogicodes"
       profile: false
+- name: "Bogo City, Cebu"
+  portal: "[betterbogo-budget.vercel.app](https://betterbogo-budget.vercel.app)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterbogo.vercel.app](https://betterbogo.vercel.app)"
+  repo: "[GitHub](https://github.com/seven-err/betterbogo-budget)"
+  repo_owner: "seven-err"
+  repo_name: "betterbogo-budget"
+  maintainer: "[@seven-err](https://github.com/seven-err), [@Mark20042](https://github.com/Mark20042)"
+  maintainers:
+    - handle: "seven-err"
+      url: "https://github.com/seven-err"
+      profile: false
+    - handle: "Mark20042"
+      url: "https://github.com/Mark20042"
+      profile: false
 - name: "Bukidnon Province"
   portal: "[budget.betterbukidnon.org](https://budget.betterbukidnon.org)"
   type: "🧩 Integrated"
