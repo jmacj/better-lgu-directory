@@ -36,10 +36,8 @@ layout: default
 {%- assign profile_handle = page.name | remove: '.md' -%}
 {%- assign profile = site.data.maintainer_profiles | where: 'handle', profile_handle | first -%}
 {%- comment -%}
-  From 1024px the profile card is a left sidebar and the Maintainer's own
-  text sits beside it, like the docs pages' contents sidebar, so the text
-  keeps its reading width without leaving the rest of the page empty. Below
-  1024px the card comes first, so contact details lead on a phone.
+  The profile card comes first, above the Maintainer's own text, at every
+  width: it is the summary of the person, so it leads.
 {%- endcomment %}
 <div class="profile-layout">
 <aside class="profile-layout__card not-prose border border-ed-rule bg-white p-6 md:p-8" aria-label="Profile details">

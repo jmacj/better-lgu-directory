@@ -152,13 +152,13 @@
         </div>
     </section>
     {% else %}
-    <section class="masthead masthead--page on-dark">
+    <section class="masthead masthead--light">
         <div class="{{ container }}">
             <nav aria-label="Breadcrumb">
                 <ol class="breadcrumb">
-                    <li><a href="{{ '/' | relative_url }}" class="breadcrumb__link">Home</a></li>
+                    <li><a href="{{ '/' | relative_url }}" class="link">Home</a></li>
                     {%- if page.layout == 'maintainer-profile' %}
-                    <li><a href="{{ '/maintainers/' | relative_url }}" class="breadcrumb__link">Maintainer Profiles</a></li>
+                    <li><a href="{{ '/maintainers/' | relative_url }}" class="link">Maintainer Profiles</a></li>
                     {%- endif %}
                     <li><span aria-current="page">{{ display_title | escape }}</span></li>
                 </ol>
