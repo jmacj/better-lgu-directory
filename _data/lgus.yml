@@ -806,14 +806,14 @@
   province: "Cebu"
   region: "Central Visayas"
   region_rank: 10
-  host: ""
-  domain: "-"
+  host: "betterbogo.vercel.app"
+  domain: "[betterbogo.vercel.app](https://betterbogo.vercel.app)"
   funding_url: ""
   repo: "[GitHub](https://github.com/seven-err/betterbogo)"
   repo_owner: "seven-err"
   repo_name: "betterbogo"
   socials: []
-  status: "🟡 Work in Progress"
+  status: "🟢 Active"
   stale: false
   open_for_adoption: false
   maintainer: "[@seven-err](https://github.com/seven-err), [@Mark20042](https://github.com/Mark20042)"
