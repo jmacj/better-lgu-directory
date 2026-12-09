@@ -24,7 +24,7 @@ A budget portal is either part of an LGU's [Better LGU portal]({{ '/' | relative
 </aside>
 </div>
 
-## Directory
+## Directory {#directory-table}
 
 <!-- Same controls as the LGU directory (.directory-controls in
      assets/css/style.css): a big search field and a flat filter above the table. -->
@@ -48,7 +48,7 @@ A budget portal is either part of an LGU's [Better LGU portal]({{ '/' | relative
     </div>
 </div>
 
-<div id="budget-table-container" class="table-wrapper" markdown="1">
+<div id="budget-table-container" class="table-wrapper" markdown="1" tabindex="0" role="region" aria-label="Budget portals table">
 
 | LGU | Budget Portal | Type | Better LGU Portal | Repository | Maintainer/s |
 |-----|---------------|------|-------------------|------------|--------------|
@@ -63,7 +63,7 @@ A budget portal is either part of an LGU's [Better LGU portal]({{ '/' | relative
     <button type="button" onclick="clearBudgetFilters()" class="btn btn--ghost">Clear all filters</button>
 </div>
 
-<p class="not-prose dc-pagination" aria-live="polite">
+<p class="not-prose dc-pagination" aria-live="polite" aria-atomic="true">
     <span>Showing <strong id="budget-count">{{ site.data.budget_portals | size }}</strong> of <strong>{{ site.data.budget_portals | size }}</strong> budget portals.</span>
 </p>
 

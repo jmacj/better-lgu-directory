@@ -99,6 +99,12 @@ body {
   outline-color: #fff;
 }
 
+/* The Featured Portal is a white panel inside the navy hero, so its links
+   keep the navy outline; a white one would vanish on white (WCAG 2.4.7). */
+.featured-portal :focus-visible {
+  outline-color: var(--ed-navy);
+}
+
 /* ---- Layout ----
    Full-width bands, each holding a centred container. Gutters are 18px on
    mobile, 24px on tablet and 32px on wide screens. Every page uses the page

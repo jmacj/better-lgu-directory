@@ -142,7 +142,7 @@
                     </p>
                     <div class="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5">
                         <a href="{{ '/guide' | relative_url }}" class="arrow-link arrow-link--on-dark arrow-link--primary">Start your Better LGU {% include arrow-icon.html %}</a>
-                        <a href="#directory" class="arrow-link arrow-link--on-dark arrow-link--secondary">Check the directory {% include arrow-icon.html %}</a>
+                        <a href="#directory-table" class="arrow-link arrow-link--on-dark arrow-link--secondary">Check the directory {% include arrow-icon.html %}</a>
                     </div>
                 </div>
                 <div>
@@ -197,31 +197,67 @@
           {%- assign page_content = page_content | replace: from, to -%}
         {%- endfor %}
         {%- comment -%}
-          Docs from main render bare Markdown tables. On reading pages, wrap
-          each in the directory's table box: ruled, and a labelled, keyboard-
-          focusable scroll region, so a table too wide for a phone scrolls
-          inside the column instead of widening the page. Each region is
-          named by its number and column headings ("Table 2: Kind, Format,
-          Example"), so the names are unique and say what the table holds.
-          Directory pages already wrap theirs (markdown="1" divs), so they
-          are skipped.
+          Docs from main render bare Markdown tables. On reading pages, each
+          table sits in the directory's table box: ruled, and a labelled,
+          keyboard-focusable scroll region, so a table too wide for a phone
+          scrolls inside the column instead of widening the page. Each
+          region is named by its number and column headings ("Table 2: Kind,
+          Format, Example"), so the names are unique and say what the table
+          holds.
+          A doc may already wrap a table itself (TEMPLATES.md uses a
+          markdown="1" table-wrapper div). That wrapper is kept and given
+          the label instead of a second box around it, so no table is boxed
+          twice; the doc itself is untouched, since it is synced from main.
+          Directory pages already label their own tables, so they are
+          skipped.
         {%- endcomment -%}
         {%- if page.container != 'page' -%}
           {%- assign table_parts = page_content | split: '<table>' -%}
           {%- if table_parts.size > 1 -%}
+            {%- assign wrapper_tag = '<div class="table-wrapper">' -%}
+            {%- assign wrap_open = false -%}
+            {%- assign table_count = 0 -%}
             {%- capture wrapped_content -%}
-              {{- table_parts[0] -}}
-              {%- for part in table_parts offset: 1 -%}
-                {%- assign header_cells = part | split: '</thead>' | first | split: '</th>' -%}
-                {%- assign table_label = '' -%}
-                {%- for cell in header_cells -%}
-                  {%- assign cell_text = cell | strip_html | strip -%}
-                  {%- if cell_text != '' -%}
-                    {%- if table_label != '' -%}{%- assign table_label = table_label | append: ', ' -%}{%- endif -%}
-                    {%- assign table_label = table_label | append: cell_text -%}
+              {%- for part in table_parts -%}
+                {%- if forloop.first -%}
+                  {%- assign rest = part -%}
+                {%- else -%}
+                  {%- assign halves = part | split: '</table>' -%}
+                  <table>{{ halves[0] }}</table>{% if wrap_open %}</div>{% endif %}
+                  {%- assign rest = part | remove_first: halves[0] | remove_first: '</table>' -%}
+                {%- endif -%}
+                {%- if forloop.last -%}
+                  {{- rest -}}
+                {%- else -%}
+                  {%- assign next_part = table_parts[forloop.index] -%}
+                  {%- assign header_cells = next_part | split: '</thead>' | first | split: '</th>' -%}
+                  {%- assign table_label = '' -%}
+                  {%- for cell in header_cells -%}
+                    {%- assign cell_text = cell | strip_html | strip -%}
+                    {%- if cell_text != '' -%}
+                      {%- if table_label != '' -%}{%- assign table_label = table_label | append: ', ' -%}{%- endif -%}
+                      {%- assign table_label = table_label | append: cell_text -%}
+                    {%- endif -%}
+                  {%- endfor -%}
+                  {%- assign table_count = table_count | plus: 1 -%}
+                  {%- capture region_attrs -%}tabindex="0" role="region" aria-label="Table {{ table_count }}{% if table_label != '' %}: {{ table_label | escape }}{% endif %}"{%- endcapture -%}
+                  {%- assign pre_wrapped = false -%}
+                  {%- assign last_div = rest | split: '<div' | last -%}
+                  {%- if last_div contains 'table-wrapper' -%}
+                    {%- unless last_div contains '</div>' -%}{%- assign pre_wrapped = true -%}{%- endunless -%}
                   {%- endif -%}
-                {%- endfor -%}
-                <div class="table-wrapper" tabindex="0" role="region" aria-label="Table {{ forloop.index }}{% if table_label != '' %}: {{ table_label | escape }}{% endif %}"><table>{{ part | replace: '</table>', '</table></div>' }}
+                  {%- if pre_wrapped -%}
+                    {%- assign segs = rest | append: '<end>' | split: wrapper_tag -%}
+                    {%- for seg in segs -%}
+                      {%- unless forloop.first -%}{%- if forloop.last -%}<div class="table-wrapper" {{ region_attrs }}>{%- else -%}{{ wrapper_tag }}{%- endif -%}{%- endunless -%}
+                      {{- seg | remove: '<end>' -}}
+                    {%- endfor -%}
+                    {%- assign wrap_open = false -%}
+                  {%- else -%}
+                    {{- rest -}}<div class="table-wrapper" {{ region_attrs }}>
+                    {%- assign wrap_open = true -%}
+                  {%- endif -%}
+                {%- endif -%}
               {%- endfor -%}
             {%- endcapture -%}
             {%- assign page_content = wrapped_content -%}

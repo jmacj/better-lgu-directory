@@ -23,7 +23,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 </aside>
 </div>
 
-## Directory
+## Directory {#directory-table}
 
 <!-- Interactive Search, Filters and Sort (#448). Styles: .directory-controls in assets/css/style.css.
      The BetterGov.ph directory listing pattern: a big search field (an example
@@ -98,7 +98,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
     </div>
 </div>
 
-<div id="lgu-table-container" class="table-wrapper" markdown="1">
+<div id="lgu-table-container" class="table-wrapper" markdown="1" tabindex="0" role="region" aria-label="LGU directory table">
 
 | LGU                             | Domain                                                | Repository                                                                     | Socials                                                            | Status    | Maintainer/s                                                                           |
 |---------------------------------|-------------------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------|
@@ -142,9 +142,12 @@ the same result as fold() in scripts/lgu-name.js.
 <!-- Pagination Controls: a ruled row of count, page size and ghost buttons. -->
 <div id="pagination-controls" class="not-prose dc-pagination">
     <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
-        <p class="m-0" aria-live="polite">
+        <p class="m-0">
             Showing <span id="showing-start">0</span> to <span id="showing-end">0</span> of <span id="total-results">0</span> LGUs
         </p>
+        <!-- One live region holding the whole sentence, so a screen reader
+             announces the count once, not three spans in pieces. -->
+        <p id="results-status" class="sr-only" aria-live="polite" aria-atomic="true"></p>
         <div class="flex items-center gap-2">
             <label for="items-per-page">Per page</label>
             <select id="items-per-page" onchange="updateItemsPerPage()" class="dc-select dc-select--sm">
@@ -390,6 +393,7 @@ function filterDirectory() {
     if (visibleRows.length === 0) {
         if (table) table.style.display = "none";
         noResults.classList.remove("hidden");
+        document.getElementById("results-status").textContent = "No LGUs found";
         pagination.classList.add("hidden");
     } else {
         if (table) table.style.display = "";
@@ -416,6 +420,9 @@ function updatePage() {
     document.getElementById("showing-start").textContent = visibleRows.length > 0 ? start + 1 : 0;
     document.getElementById("showing-end").textContent = Math.min(end, visibleRows.length);
     document.getElementById("total-results").textContent = visibleRows.length;
+    document.getElementById("results-status").textContent =
+        "Showing " + (visibleRows.length > 0 ? start + 1 : 0) + " to " + Math.min(end, visibleRows.length) +
+        " of " + visibleRows.length + " LGUs";
 
     // Update button states
     document.getElementById("prev-btn").disabled = currentPage === 1;
