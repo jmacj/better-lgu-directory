@@ -556,3 +556,16 @@
     - handle: "manalilib"
       url: "https://github.com/manalilib"
       profile: false
+- name: "Zamboanga City, Zamboanga del Sur"
+  portal: "[budget.betterzamboangacity.org](https://budget.betterzamboangacity.org/)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterzamboangacity.org](https://www.betterzamboangacity.org/)"
+  repo: "[GitHub](https://github.com/BetterZamboangaCity-org/zamboanga-city-transparency-portal)"
+  repo_owner: "BetterZamboangaCity-org"
+  repo_name: "zamboanga-city-transparency-portal"
+  maintainer: "[@RALPH22222](https://github.com/RALPH22222)"
+  maintainers:
+    - handle: "RALPH22222"
+      url: "https://github.com/RALPH22222"
+      profile: false

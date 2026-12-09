@@ -4422,17 +4422,17 @@
   province: "Zamboanga del Sur"
   region: "Zamboanga Peninsula"
   region_rank: 12
-  host: "betterzamboangacity.vercel.app"
-  domain: "[betterzamboangacity.vercel.app](https://betterzamboangacity.vercel.app)"
+  host: "betterzamboangacity.org"
+  domain: "[betterzamboangacity.org](https://www.betterzamboangacity.org/)"
   funding_url: ""
-  repo: "[GitHub](https://github.com/RALPH22222/betterzamboangacity)"
-  repo_owner: "RALPH22222"
+  repo: "[GitHub](https://github.com/BetterZamboangaCity-org/betterzamboangacity)"
+  repo_owner: "BetterZamboangaCity-org"
   repo_name: "betterzamboangacity"
   socials:
     - platform: "facebook"
       label: "Facebook"
       url: "https://facebook.com/betterzamboangacity.org"
-  status: "🟡 Work in Progress"
+  status: "🟢 Active"
   stale: false
   open_for_adoption: false
   maintainer: "[@RALPH22222](https://github.com/RALPH22222)"
