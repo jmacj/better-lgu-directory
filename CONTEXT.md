@@ -67,7 +67,7 @@ A person listed, by GitHub handle, in the Maintainer/s cell of an Entry or a Bud
 _Avoid_: owner, author, contributor; "maintainer" for the directory team (that is a Directory Maintainer).
 
 **Directory Maintainer**:
-A member of the team that runs this directory itself: reviews and merges PRs, applies the `⚠️ Stale` / `🤝 Open for Adoption` tags, posts Check-ins, sets `🔴 Unmaintained` on Active Entries, decides Collisions, and handles removal and privacy requests. Always written out in full. One person can be both a Maintainer (of a portal) and a Directory Maintainer.
+A member of the team that runs this directory itself: reviews and merges PRs, applies the `⚠️ Stale` / `🤝 Open for Adoption` tags, posts Check-ins, sets `🔴 Unmaintained` on Active Entries, coordinates Collisions, and handles removal and privacy requests. Always written out in full. One person can be both a Maintainer (of a portal) and a Directory Maintainer.
 _Avoid_: maintainer (unqualified), curator, admin, moderator.
 
 **Maintainer Profile**:
@@ -103,7 +103,7 @@ A Discussions post by a Directory Maintainer that tags the Maintainer/s of every
 _Avoid_: monthly check-in (there is no cadence), audit, ping.
 
 **Collision**:
-A PR that adds a row for an LGU that's already listed (`entry:collision`), or a second PR for the same LGU. The directory holds one Entry per LGU, so a Collision never ends with two rows: the PR itself is the coordination thread, labelled `needs-coordination`, and a 30-day window decides which portal keeps the row (#469). Rules: `CONTRIBUTING.md`, "Collisions".
+A PR that adds a row for an LGU that's already listed (`entry:collision`), or a second PR for the same LGU. The directory holds one Entry per LGU, so a Collision never ends with two rows. Builders coordinate in the collision PR or a Discussion. The earlier registration keeps the row unless they agree otherwise, or the Entry becomes open for adoption through Stale, Check-ins or Unmaintained. An Active Entry never does. A collision PR stays open until resolved, and not responding is never grounds to close it (#469, #562). Rules: `CONTRIBUTING.md`, "Collisions".
 _Avoid_: duplicate (that is the same submission twice, closed as `duplicate`), conflict.
 
 **Stale PR**:

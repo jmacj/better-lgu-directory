@@ -212,6 +212,8 @@ if (require.main === module) {
 
 module.exports = {
     BUDGET_PATH,
+    BUDGET_START,
+    BUDGET_END,
     listedHandles,
     INTEGRATED,
     STANDALONE,
