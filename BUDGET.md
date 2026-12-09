@@ -29,6 +29,7 @@ A budget portal is either part of an LGU's Better LGU portal (`budget.betterlb.o
 | Catanduanes Province | [bettercatanduanes.org/transparency](https://bettercatanduanes.org/transparency) | 🧩 Integrated | - | [@VLDCNDN](https://github.com/VLDCNDN) |
 | Corella, Bohol | [bettercorella.vercel.app/transparency](https://bettercorella.vercel.app/transparency) | 🧩 Integrated | [GitHub](https://github.com/ashdroidcmd/bettercorella) | [@ashdroidcmd](https://github.com/ashdroidcmd) |
 | Cuyapo, Nueva Ecija | [cuyapo-budget.vercel.app](https://cuyapo-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/cuyapo-budget) | [@adeidei](https://github.com/adeidei) |
+| Eastern Samar Province | [better-eastern-samar.vercel.app](https://better-eastern-samar.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/rodneyestrada-dev/bettereastersamar) | [@rodneyestrada-dev](https://github.com/rodneyestrada-dev) |
 | Guimba, Nueva Ecija | [guimba-budget.vercel.app](https://guimba-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/guimba-budget) | [@adeidei](https://github.com/adeidei) |
 | Iligan City, Lanao del Norte | [budget.betteriligancity.org](https://budget.betteriligancity.org) | 🧩 Integrated | [GitHub](https://github.com/KishonShrill/transparency-portal) | [@KishonShrill](https://github.com/KishonShrill) |
 | Ilocos Norte Province | [budget.betterilocosnorte.org](https://budget.betterilocosnorte.org) | 🧩 Integrated | - | [@russellraed](https://github.com/russellraed) |
