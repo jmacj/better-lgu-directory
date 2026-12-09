@@ -56,6 +56,7 @@ A budget portal is either part of an LGU's Better LGU portal (`budget.betterlb.o
 | Taal, Batangas | [taal.betterbatangas.org](https://taal.betterbatangas.org) | 🏛️ Standalone | [GitHub](https://github.com/pogicodes/batangas-transparency-portal/tree/taal) | [@pogicodes](https://github.com/pogicodes) |
 | Talugtug, Nueva Ecija | [talugtug-budget.vercel.app](https://talugtug-budget.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/adeidei/talugtug-budget) | [@adeidei](https://github.com/adeidei) |
 | Tanza, Cavite | [tanza-cavite-transparency-portal.vercel.app](https://tanza-cavite-transparency-portal.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/manalilib/transparency-portal) | [@manalilib](https://github.com/manalilib) |
+| Zamboanga City, Zamboanga del Sur | [budget.betterzamboangacity.org](https://budget.betterzamboangacity.org/) | 🧩 Integrated | [GitHub](https://github.com/BetterZamboangaCity-org/zamboanga-city-transparency-portal) | [@RALPH22222](https://github.com/RALPH22222) |
 
 <!-- SYNC_BUDGET_TABLE_END -->
 
