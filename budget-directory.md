@@ -2,34 +2,53 @@
 layout: default
 title: BetterGov.ph — LGU Budget Transparency Portal Directory
 permalink: /budget
+container: page
 ---
+<!-- Page intro beside a "Get involved" panel (.intro in assets/css/style.css). -->
+<div class="intro" markdown="1">
+<div class="intro__main" markdown="1">
+
 A community-maintained directory of **budget transparency portals** for Philippine LGUs — sites that show citizens every budget project for one province, city, or municipality, built on the public [BetterGov.ph Budget API](https://budget.bettergov.ph/docs) behind the national [budget.bettergov.ph](https://budget.bettergov.ph).
 
 A budget portal is either part of an LGU's [Better LGU portal]({{ '/' | relative_url }}) or a site of its own. Every portal listed here is live — check this table before you build, so you can contribute to an existing one instead of publishing a second.
 
-## 💰 Directory
+</div>
+<aside class="intro__aside not-prose" aria-label="Get involved">
+<p class="eyebrow">Get involved</p>
+<ul class="intro__links" role="list">
+<li><a class="arrow-link" href="{{ '/contributing' | relative_url }}#adding-a-budget-portal">Add your budget portal {% include arrow-icon.html %}</a></li>
+<li><a class="arrow-link" href="{{ '/budget-guide' | relative_url }}">Start a budget portal {% include arrow-icon.html %}</a></li>
+<li><a class="arrow-link" href="{{ '/budget-templates' | relative_url }}">Budget portal templates {% include arrow-icon.html %}</a></li>
+<li><a class="arrow-link" href="https://budget.bettergov.ph/docs">BetterGov.ph Budget API {% include arrow-icon.html %}</a></li>
+</ul>
+</aside>
+</div>
 
-<div class="mb-8 flex flex-col md:flex-row gap-4 items-center max-w-4xl">
-    <div class="relative flex-1 w-full">
-        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-            <svg class="h-5 w-5 text-gray-400" viewBox="0 0 20 20" fill="currentColor">
-                <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd" />
-            </svg>
-        </div>
-        <label for="budget-search" class="sr-only">Search budget portals</label>
-        <input type="text" id="budget-search" oninput="filterBudget()" placeholder="Search by LGU, portal, or maintainer..." class="block w-full pl-10 pr-3 py-3 border border-gray-200 rounded-xl leading-5 bg-white placeholder-gray-500 focus:outline-none focus:placeholder-gray-400 focus:ring-2 focus:ring-blue-600 focus:border-blue-600 sm:text-sm transition-all shadow-sm">
+## Directory {#directory-table}
+
+<!-- Same controls as the LGU directory (.directory-controls in
+     assets/css/style.css): a big search field and a flat filter above the table. -->
+<div class="not-prose directory-controls">
+    <div class="dc-search">
+        <svg class="dc-search__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd" />
+        </svg>
+        <label for="budget-search" class="sr-only">Search budget portals by LGU, portal or maintainer</label>
+        <input type="search" id="budget-search" oninput="filterBudget()" placeholder="Try: Catanduanes" autocomplete="off" class="dc-search__input">
     </div>
-    <div class="w-full md:w-56">
-        <label for="type-filter" class="sr-only">Filter by type</label>
-        <select id="type-filter" onchange="filterBudget()" class="block w-full px-3 py-3 border border-gray-200 rounded-xl leading-5 bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 sm:text-sm transition-all shadow-sm cursor-pointer">
-            <option value="">All Types</option>
-            <option value="Integrated">🧩 Integrated</option>
-            <option value="Standalone">🏛️ Standalone</option>
-        </select>
+    <div class="dc-fields">
+        <div class="dc-field">
+            <label for="type-filter" class="dc-label">Type</label>
+            <select id="type-filter" onchange="filterBudget()" class="dc-select">
+                <option value="">All types</option>
+                <option value="Integrated">🧩 Integrated</option>
+                <option value="Standalone">🏛️ Standalone</option>
+            </select>
+        </div>
     </div>
 </div>
 
-<div id="budget-table-container" class="table-wrapper" markdown="1">
+<div id="budget-table-container" class="table-wrapper" markdown="1" tabindex="0" role="region" aria-label="Budget portals table">
 
 | LGU | Budget Portal | Type | Better LGU Portal | Repository | Maintainer/s |
 |-----|---------------|------|-------------------|------------|--------------|
@@ -38,34 +57,40 @@ A budget portal is either part of an LGU's [Better LGU portal]({{ '/' | relative
 
 </div>
 
-<div id="budget-no-results" class="hidden text-center py-12 text-gray-500">
-    No budget portals match your search.
+<div id="budget-no-results" class="not-prose hidden empty-state">
+    <h3 class="empty-state__title">No budget portals found</h3>
+    <p class="empty-state__body">No budget portals match your search and filter.</p>
+    <button type="button" onclick="clearBudgetFilters()" class="btn btn--ghost">Clear all filters</button>
 </div>
 
-<p class="text-sm text-gray-500">
-    Showing <span id="budget-count">{{ site.data.budget_portals | size }}</span> of {{ site.data.budget_portals | size }} budget portals.
+<p class="not-prose dc-pagination" aria-live="polite" aria-atomic="true">
+    <span>Showing <strong id="budget-count">{{ site.data.budget_portals | size }}</strong> of <strong>{{ site.data.budget_portals | size }}</strong> budget portals.</span>
 </p>
 
-> Want to add your budget portal? See [Adding a Budget Portal]({{ '/contributing' | relative_url }}#adding-a-budget-portal).
+<!-- Portal types as two information panels (.panel-grid). -->
+<section aria-labelledby="portal-types">
+<h2 id="portal-types">Portal types</h2>
+<div class="panel-grid not-prose">
+<div class="panel"><p class="eyebrow">🧩 Integrated</p><h3 class="panel__title">Part of the LGU's Better LGU portal</h3><p class="panel__text">A subdomain (<code>budget.betterlb.org</code>) or a path (<code>bettercatanduanes.org/transparency</code>) of an existing Better LGU portal.</p></div>
+<div class="panel"><p class="eyebrow">🏛️ Standalone</p><h3 class="panel__title">A budget portal on its own</h3><p class="panel__text">No Better LGU portal behind it (<code>bettersilang.org</code>).</p></div>
+</div>
+</section>
 
-## 🧭 Portal Types
-
-| Type          | Meaning                                                                                                                   |
-|---------------|---------------------------------------------------------------------------------------------------------------------------|
-| 🧩 Integrated | Part of the LGU's Better LGU portal — a subdomain (`budget.betterlb.org`) or a path (`bettercatanduanes.org/transparency`) |
-| 🏛️ Standalone | A budget portal on its own, with no Better LGU portal behind it (`bettersilang.org`)                                      |
-
-## 🚀 Getting Started
-
-Your province, city, or town can have one too — free, open source, and no server or database to run. Three steps, no advance registration:
-
-1. **Fork** the [official template](https://github.com/bettergovph/transparency-portal) on GitHub
-2. **Run `npm run setup`** and pick your LGU
-3. **Deploy** it to Cloudflare, Vercel, or Netlify
-
-Then send us the link by [adding it to this directory]({{ '/contributing' | relative_url }}#adding-a-budget-portal). The full walkthrough is in **[How to Start Your Budget Transparency Portal]({{ '/budget-guide' | relative_url }})**; other starting points are in [Budget Portal Templates]({{ '/budget-templates' | relative_url }}).
-
-Amounts on these portals are as published in the 2027 NEP and House Bill 10858, not spending. A project found in only one version is a candidate to check, not a finding.
+<!-- Getting started: the three steps as a numbered strip (.steps), the next
+     step and the note on amounts as side-by-side notes below it. -->
+<section aria-labelledby="getting-started">
+<h2 id="getting-started">Getting started</h2>
+<p class="measure">Your province, city, or town can have one too — free, open source, and no server or database to run. Three steps, no advance registration:</p>
+<ol class="steps steps--3 not-prose" role="list">
+<li><span class="steps__num" aria-hidden="true">01</span><h3 class="steps__title">Fork</h3><p class="steps__body">Fork the <a class="link" href="https://github.com/bettergovph/transparency-portal">official template</a> on GitHub.</p></li>
+<li><span class="steps__num" aria-hidden="true">02</span><h3 class="steps__title">Run setup</h3><p class="steps__body">Run <code>npm run setup</code> and pick your LGU.</p></li>
+<li><span class="steps__num" aria-hidden="true">03</span><h3 class="steps__title">Deploy</h3><p class="steps__body">Deploy it to Cloudflare, Vercel, or Netlify.</p></li>
+</ol>
+<div class="notes-columns not-prose">
+<p>Then send us the link by <a class="link" href="{{ '/contributing' | relative_url }}#adding-a-budget-portal">adding it to this directory</a>. The full walkthrough is in <a class="link" href="{{ '/budget-guide' | relative_url }}"><strong>How to Start Your Budget Transparency Portal</strong></a>; other starting points are in <a class="link" href="{{ '/budget-templates' | relative_url }}">Budget Portal Templates</a>.</p>
+<p>Amounts on these portals are as published in the 2027 NEP and House Bill 10858, not spending. A project found in only one version is a candidate to check, not a finding.</p>
+</div>
+</section>
 
 <script defer src="{{ '/assets/js/repo-activity.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 
@@ -90,5 +115,12 @@ function filterBudget() {
     container.style.display = shown === 0 ? "none" : "";
     document.getElementById("budget-no-results").classList.toggle("hidden", shown !== 0);
     document.getElementById("budget-count").textContent = shown;
+}
+
+// The empty result's one-click way back: clears the search and the type.
+function clearBudgetFilters() {
+    document.getElementById("budget-search").value = "";
+    document.getElementById("type-filter").value = "";
+    filterBudget();
 }
 </script>
