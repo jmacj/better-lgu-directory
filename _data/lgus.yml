@@ -2896,8 +2896,8 @@
   province: "Cavite"
   region: "CALABARZON"
   region_rank: 5
-  host: "betternaic.vercel.app"
-  domain: "[betternaic.vercel.app](https://betternaic.vercel.app)"
+  host: "betternaic.org"
+  domain: "[betternaic.org](https://betternaic.org)"
   funding_url: ""
   repo: "[GitHub](https://github.com/riecodes/betternaic)"
   repo_owner: "riecodes"
