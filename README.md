@@ -77,7 +77,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Corella, Bohol | [bettercorella.vercel.app](https://bettercorella.vercel.app) | [GitHub](https://github.com/ashdroidcmd/bettercorella) | - | 🟢 Active | [@ashdroidcmd](https://github.com/ashdroidcmd) |
 | Dagupan City, Pangasinan | - | [GitHub](https://github.com/jamesjmnz/better-dagupan) | - | 🟡 Work in Progress | [@jamesjmnz](https://github.com/jamesjmnz) |
 | Dasmariñas City, Cavite | [betterdasmarinas.org](https://betterdasmarinas.org) | [GitHub](https://github.com/Shuashuaa/BetterDasmarinas) | [Facebook](https://www.facebook.com/profile.php?id=61570802813363) | 🟢 Active | [@Shuashuaa](https://github.com/Shuashuaa) |
-| Davao City, Davao del Sur | - | [GitHub](https://github.com/johnloydlao/betterdavao) | - | 🟡 Work in Progress | [@johnloydlao](https://github.com/johnloydlao) |
+| Davao City, Davao del Sur | [betterdavaocity.org](https://betterdavaocity.org) | [GitHub](https://github.com/BetterDavaoCity-ORG/betterdavaocity) | [Facebook](https://www.facebook.com/betterdavaocity/) | 🟡 Work in Progress | [@johnloydlao](https://github.com/johnloydlao) |
 | Davao del Sur Province | - | [GitHub](https://github.com/ianmuico/better-davao-del-sur) | - | 🟡 Work in Progress | [@ianmuico](https://github.com/ianmuico) |
 | Dinalupihan, Bataan | - | - | - | 🔵 Planned | [@villenaderic](https://github.com/villenaderic) |
 | Dipolog City, Zamboanga del Norte | - | [GitHub](https://github.com/z1on3/betterdipolog) | - | 🟡 Work in Progress | [@z1on3](https://github.com/z1on3) |
