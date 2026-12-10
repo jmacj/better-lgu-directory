@@ -52,7 +52,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Bukidnon Province | [betterbukidnon.org](https://betterbukidnon.org) | [GitHub](https://github.com/Better-Bukidnon) | - | 🟢 Active | [@DMNCDLPRT](https://github.com/DMNCDLPRT) |
 | Bulacan Province | - | [GitHub](https://github.com/EJDonato/betterbulacan) | - | 🔵 Planned | [@EJDonato](https://github.com/EJDonato) |
 | Bulakan, Bulacan | [betterbulakan.org](https://betterbulakan.org/) | [GitHub](https://github.com/kuyacarlo/betterbulakan) | - | 🟢 Active | [@kuyacarlo](https://github.com/kuyacarlo) |
-| Butuan City, Agusan del Norte | - | - | - | 🔵 Planned<br>⚠️ Stale | [@stinkymonkeyph](https://github.com/stinkymonkeyph)<br>🤝 Open for Adoption |
+| Butuan City, Agusan del Norte | - | [GitHub](https://github.com/hidalgokimjohn/betterbutuan) | - | 🟡 Work in Progress | [@hidalgokimjohn](https://github.com/hidalgokimjohn) |
 | Cabanatuan City, Nueva Ecija | [bettercabanatuan.org](https://bettercabanatuan.org) | [GitHub](https://github.com/BetterCabanatuan/bettercabanatuan) | [Facebook](https://www.facebook.com/bettercabanatuan.org) | 🟢 Active | [@joshuagemvicente](https://github.com/joshuagemvicente), [@iampoll](https://github.com/iampoll) |
 | Cabuyao City, Laguna | [bettercabuyao.org](https://bettercabuyao.org/) | [GitHub](https://github.com/johnrommeloctaviano/better-cabuyao) | - | 🟢 Active | [@johnrommeloctaviano](https://github.com/johnrommeloctaviano) |
 | Cainta, Rizal | [bettercainta.org](https://bettercainta.org) | - | - | 🟢 Active | - |
