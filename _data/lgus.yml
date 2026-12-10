@@ -1451,13 +1451,16 @@
   province: "Davao del Sur"
   region: "Davao Region"
   region_rank: 14
-  host: ""
-  domain: "-"
+  host: "betterdavaocity.org"
+  domain: "[betterdavaocity.org](https://betterdavaocity.org)"
   funding_url: ""
-  repo: "[GitHub](https://github.com/johnloydlao/betterdavao)"
-  repo_owner: "johnloydlao"
-  repo_name: "betterdavao"
-  socials: []
+  repo: "[GitHub](https://github.com/BetterDavaoCity-ORG/betterdavaocity)"
+  repo_owner: "BetterDavaoCity-ORG"
+  repo_name: "betterdavaocity"
+  socials:
+    - platform: "facebook"
+      label: "Facebook"
+      url: "https://www.facebook.com/betterdavaocity/"
   status: "🟡 Work in Progress"
   stale: false
   open_for_adoption: false
