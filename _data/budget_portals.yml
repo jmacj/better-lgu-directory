@@ -221,6 +221,19 @@
     - handle: "adeidei"
       url: "https://github.com/adeidei"
       profile: false
+- name: "Eastern Samar Province"
+  portal: "[better-eastern-samar.vercel.app](https://better-eastern-samar.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/rodneyestrada-dev/bettereastersamar)"
+  repo_owner: "rodneyestrada-dev"
+  repo_name: "bettereastersamar"
+  maintainer: "[@rodneyestrada-dev](https://github.com/rodneyestrada-dev)"
+  maintainers:
+    - handle: "rodneyestrada-dev"
+      url: "https://github.com/rodneyestrada-dev"
+      profile: false
 - name: "Guimba, Nueva Ecija"
   portal: "[guimba-budget.vercel.app](https://guimba-budget.vercel.app)"
   type: "🏛️ Standalone"
