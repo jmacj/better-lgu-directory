@@ -2086,6 +2086,27 @@
     - handle: "kiembully"
       url: "https://github.com/kiembully"
       profile: false
+- name: "Laguna Province"
+  place: "Laguna"
+  kind: "province"
+  province: "Laguna"
+  region: "CALABARZON"
+  region_rank: 5
+  host: "www.betterlaguna.workers.dev"
+  domain: "[www.betterlaguna.workers.dev](https://www.betterlaguna.workers.dev)"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/Lryz09/betterLaguna)"
+  repo_owner: "Lryz09"
+  repo_name: "betterLaguna"
+  socials: []
+  status: "🟢 Active"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@Lryz09](https://github.com/Lryz09)"
+  maintainers:
+    - handle: "Lryz09"
+      url: "https://github.com/Lryz09"
+      profile: false
 - name: "Lal-lo, Cagayan"
   place: "Lal-lo"
   kind: "municipality"
