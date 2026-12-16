@@ -20,6 +20,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Alcala, Pangasinan | [betteralcala.org](https://betteralcala.org) | [GitHub](https://github.com/melmarj0nes23/betteralcala) | - | 🟢 Active | [@melmarj0nes23](https://github.com/melmarj0nes23) |
 | Aleosan, Cotabato | - | - | - | 🔵 Planned | [@regzimarx](https://github.com/regzimarx) |
 | Allen, Northern Samar | [betterallen.org](https://betterallen.org) | [GitHub](https://github.com/xandreiAThome/betterallen) | [Facebook](https://www.facebook.com/betterallen.org) | 🟢 Active | [@xandreiAThome](https://github.com/xandreiAThome) |
+| Anao, Tarlac | - | [GitHub](https://github.com/Xerman09/better-anao-tarlac) | - | 🔵 Planned | [@Xerman09](https://github.com/Xerman09) |
 | Angeles City, Pampanga | - | [GitHub](https://github.com/ongods/betterangeles) | - | 🟡 Work in Progress | [@ongods](https://github.com/ongods) |
 | Angono, Rizal | - | [GitHub](https://github.com/cj-catacutan/betterangono) | - | 🟡 Work in Progress | [@cj-catacutan](https://github.com/cj-catacutan) |
 | Antipolo City, Rizal | - | [GitHub](https://github.com/frvfrvr/betterantipolo) | - | 🔵 Planned | [@frvfrvr](https://github.com/frvfrvr) |
