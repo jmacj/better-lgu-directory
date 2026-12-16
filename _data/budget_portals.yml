@@ -171,6 +171,19 @@
     - handle: "arvingarciabtw"
       url: "https://github.com/arvingarciabtw"
       profile: false
+- name: "Caloocan City, Metro Manila"
+  portal: "[bettercaloocan.org/budget](https://www.bettercaloocan.org/budget)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettercaloocan.org](https://www.bettercaloocan.org/)"
+  repo: "[GitHub](https://github.com/angelicatanagras/bettercaloocan)"
+  repo_owner: "angelicatanagras"
+  repo_name: "bettercaloocan"
+  maintainer: "[@angelicatanagras](https://github.com/angelicatanagras)"
+  maintainers:
+    - handle: "angelicatanagras"
+      url: "https://github.com/angelicatanagras"
+      profile: false
 - name: "Catanduanes Province"
   portal: "[bettercatanduanes.org/transparency](https://bettercatanduanes.org/transparency)"
   type: "🧩 Integrated"
@@ -321,6 +334,19 @@
   maintainers:
     - handle: "miconficker"
       url: "https://github.com/miconficker"
+      profile: false
+- name: "Malolos City, Bulacan"
+  portal: "[budget.bettermalolos.org](https://budget.bettermalolos.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettermalolos.org](https://bettermalolos.org/)"
+  repo: "[GitHub](https://github.com/francisdiaz22/transparency-portal-bettermalolos)"
+  repo_owner: "francisdiaz22"
+  repo_name: "transparency-portal-bettermalolos"
+  maintainer: "[@francisdiaz22](https://github.com/francisdiaz22)"
+  maintainers:
+    - handle: "francisdiaz22"
+      url: "https://github.com/francisdiaz22"
       profile: false
 - name: "Manila City, Metro Manila"
   portal: "[budget.bettermanila.org](https://budget.bettermanila.org/)"
