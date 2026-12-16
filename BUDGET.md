@@ -20,6 +20,7 @@ A budget portal is either part of an LGU's Better LGU portal (`budget.betterlb.o
 | Bagac, Bataan | [budget.betterbagac.org](https://budget.betterbagac.org) | 🧩 Integrated | [GitHub](https://github.com/betterbagac/transparency-portal) | [@jmrec](https://github.com/jmrec) |
 | Bataan Province | [budget.betterbataan.workers.dev](https://budget.betterbataan.workers.dev) | 🏛️ Standalone | [GitHub](https://github.com/betterbataan/transparency-portal) | [@jmrec](https://github.com/jmrec) |
 | Batangas Province | [betterbatangas.org](https://betterbatangas.org) | 🏛️ Standalone | [GitHub](https://github.com/pogicodes/batangas-transparency-portal) | [@pogicodes](https://github.com/pogicodes) |
+| Biñan City, Laguna | [binan-budget-portal.vercel.app](https://binan-budget-portal.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/aiengineer21/binan-transparency-portal) | [@aiengineer21](https://github.com/aiengineer21) |
 | Bogo City, Cebu | [betterbogo-budget.vercel.app](https://betterbogo-budget.vercel.app) | 🧩 Integrated | [GitHub](https://github.com/seven-err/betterbogo-budget) | [@seven-err](https://github.com/seven-err), [@Mark20042](https://github.com/Mark20042) |
 | Bukidnon Province | [budget.betterbukidnon.org](https://budget.betterbukidnon.org) | 🧩 Integrated | - | [@DMNCDLPRT](https://github.com/DMNCDLPRT) |
 | Bulacan Province | [budget-betterbulacan.vercel.app](https://budget-betterbulacan.vercel.app) | 🏛️ Standalone | [GitHub](https://github.com/KyneLaggui/transparency-portal-bulacan) | [@KyneLaggui](https://github.com/KyneLaggui) |
