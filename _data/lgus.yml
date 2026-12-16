@@ -524,6 +524,27 @@
     - handle: "tekwicks"
       url: "https://github.com/tekwicks"
       profile: false
+- name: "Bamban, Tarlac"
+  place: "Bamban"
+  kind: "municipality"
+  province: "Tarlac"
+  region: "Central Luzon"
+  region_rank: 4
+  host: "bamban.bettertarlac.org"
+  domain: "[bamban.bettertarlac.org](https://bamban.bettertarlac.org)"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/Xerman09/better-bamban-tarlac)"
+  repo_owner: "Xerman09"
+  repo_name: "better-bamban-tarlac"
+  socials: []
+  status: "🟡 Work in Progress"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@Xerman09](https://github.com/Xerman09)"
+  maintainers:
+    - handle: "Xerman09"
+      url: "https://github.com/Xerman09"
+      profile: false
 - name: "Basista, Pangasinan"
   place: "Basista"
   kind: "municipality"
@@ -3606,6 +3627,27 @@
   maintainers:
     - handle: "zchuwie"
       url: "https://github.com/zchuwie"
+      profile: false
+- name: "San Manuel, Tarlac"
+  place: "San Manuel"
+  kind: "municipality"
+  province: "Tarlac"
+  region: "Central Luzon"
+  region_rank: 4
+  host: "sanmanuel.bettertarlac.org"
+  domain: "[sanmanuel.bettertarlac.org](https://sanmanuel.bettertarlac.org)"
+  funding_url: ""
+  repo: "[GitHub](https://github.com/Xerman09/better-san-manuel-tarlac)"
+  repo_owner: "Xerman09"
+  repo_name: "better-san-manuel-tarlac"
+  socials: []
+  status: "🟡 Work in Progress"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@Xerman09](https://github.com/Xerman09)"
+  maintainers:
+    - handle: "Xerman09"
+      url: "https://github.com/Xerman09"
       profile: false
 - name: "San Mariano, Isabela"
   place: "San Mariano"
