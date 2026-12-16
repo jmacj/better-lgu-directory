@@ -35,6 +35,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Baguio City, Benguet | [betterbaguio.org](https://betterbaguio.org) | [GitHub](https://github.com/ashier/betterbaguio) | - | 🟢 Active | [@ashier](https://github.com/ashier) |
 | Balanga City, Bataan | [betterbalanga.org](https://betterbalanga.org/) | [GitHub](https://github.com/AstroMC98/betterbalanga) | [Facebook](https://www.facebook.com/betterbalanga.org) | 🟡 Work in Progress | [@AstroMC98](https://github.com/AstroMC98) |
 | Baler, Aurora | [betterbaler.org](https://betterbaler.org/) | [GitHub](https://github.com/tekwicks/betterbaler) | - | 🟢 Active | [@tekwicks](https://github.com/tekwicks) |
+| Bamban, Tarlac | [bamban.bettertarlac.org](https://bamban.bettertarlac.org) | [GitHub](https://github.com/Xerman09/better-bamban-tarlac) | - | 🟡 Work in Progress | [@Xerman09](https://github.com/Xerman09) |
 | Basista, Pangasinan | - | [GitHub](https://github.com/jadolation/betterbasista) | - | 🟡 Work in Progress | [@jadolation](https://github.com/jadolation) |
 | Batangas City, Batangas | [betterbatangascity.org](https://betterbatangascity.org) | [GitHub](https://github.com/jrbenriquez/betterbatangascity/) | - | 🟡 Work in Progress | [@jrbenriquez](https://github.com/jrbenriquez) |
 | Bauan, Batangas | [betterbauan.vercel.app](https://betterbauan.vercel.app) | [GitHub](https://github.com/Arxenic/betterbauan) | - | 🟡 Work in Progress | [@Arxenic](https://github.com/Arxenic) |
