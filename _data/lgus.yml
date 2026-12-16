@@ -3197,18 +3197,20 @@
   province: "Bulacan"
   region: "Central Luzon"
   region_rank: 4
-  host: ""
-  domain: "-"
+  host: "nathmadgam.github.io/betterpaombong"
+  domain: "[nathmadgam.github.io/betterpaombong](https://nathmadgam.github.io/betterpaombong/)"
   funding_url: ""
-  repo: "-"
+  repo: "[GitHub](https://github.com/nathmadgam/betterpaombong)"
+  repo_owner: "nathmadgam"
+  repo_name: "betterpaombong"
   socials: []
-  status: "🔵 Planned"
-  stale: true
-  open_for_adoption: true
-  maintainer: "[@denvdev](https://github.com/denvdev)"
+  status: "🟡 Work in Progress"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@nathmadgam](https://github.com/nathmadgam)"
   maintainers:
-    - handle: "denvdev"
-      url: "https://github.com/denvdev"
+    - handle: "nathmadgam"
+      url: "https://github.com/nathmadgam"
       profile: false
 - name: "Parañaque City, Metro Manila"
   place: "Parañaque"
