@@ -1,8 +1,8 @@
 name: Triage Directory PR
 
 # pull_request_target so forks get a write-scoped token. The job checks out the
-# base branch and only ever reads the pull request's files as data — README.md,
-# plus BUDGET.md and maintainers/ as git blobs for the Maintainer Profile
+# base branch and only ever reads the pull request's files as data — README.md
+# and BUDGET.md, plus maintainers/ as git blobs for the Maintainer Profile
 # review — so no contributor code is executed.
 #
 # workflow_dispatch exists to triage a pull request that was already open when
@@ -65,6 +65,11 @@ jobs:
           git show "${merge_base}:README.md" > "${RUNNER_TEMP}/base-README.md"
           git show refs/remotes/pr/head:README.md > "${RUNNER_TEMP}/head-README.md"
 
+          # The Budget Portal table (#449), for its LGU name warnings. A side
+          # without BUDGET.md reads as empty, which triage treats as no table.
+          git show "${merge_base}:BUDGET.md" > "${RUNNER_TEMP}/base-BUDGET.md" 2>/dev/null || : > "${RUNNER_TEMP}/base-BUDGET.md"
+          git show refs/remotes/pr/head:BUDGET.md > "${RUNNER_TEMP}/head-BUDGET.md" 2>/dev/null || : > "${RUNNER_TEMP}/head-BUDGET.md"
+
           # For the Maintainer Profile review (#426): triage-pr.js reads the
           # profile files as git blobs between these two points, and checks
           # the author against each profile's handle.
@@ -84,7 +89,10 @@ jobs:
           PR_HEAD_REF: refs/remotes/pr/head
           MERGE_BASE: ${{ steps.read.outputs.merge_base }}
           PR_AUTHOR: ${{ steps.read.outputs.author }}
-        run: node scripts/triage-pr.js "${RUNNER_TEMP}/base-README.md" "${RUNNER_TEMP}/head-README.md"
+        run: >-
+          node scripts/triage-pr.js
+          "${RUNNER_TEMP}/base-README.md" "${RUNNER_TEMP}/head-README.md"
+          "${RUNNER_TEMP}/base-BUDGET.md" "${RUNNER_TEMP}/head-BUDGET.md"
 
       - name: Apply labels
         if: steps.triage.outputs.labels != ''

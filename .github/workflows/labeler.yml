@@ -24,11 +24,26 @@ jobs:
   label:
     runs-on: ubuntu-latest
     steps:
+      # actions/labeler takes pr-number as one number per line, and rejects a
+      # space-separated list outright, so normalize the dispatch input first.
+      # tr instead of unquoted word splitting, so a stray * is never globbed.
+      - name: One pull request number per line
+        id: prs
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          PR_NUMBERS: ${{ inputs.pr-numbers }}
+        run: |
+          {
+            echo 'list<<EOF'
+            printf '%s' "$PR_NUMBERS" | tr -s '[:space:]' '\n' | sed '/^$/d'
+            echo 'EOF'
+          } >> "$GITHUB_OUTPUT"
+
       - uses: actions/labeler@v7
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           # Empty on pull_request_target, where the action reads the triggering
           # pull request itself.
-          pr-number: ${{ inputs.pr-numbers }}
+          pr-number: ${{ steps.prs.outputs.list }}
           # Never strip labels a maintainer added by hand.
           sync-labels: false

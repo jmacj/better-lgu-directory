@@ -9,6 +9,7 @@
  *   entry:collision     an added row names an LGU that is already listed
  *   needs-verification  the change introduces at least one link nobody has checked
  *   docs                README changed, but no directory row did
+ *   funding             a row adds or changes its 🌱 Seeking Funding link (#498)
  *
  * Collisions are reported, never acted on: two municipalities in different
  * provinces can share a name, so a Directory Maintainer makes the duplicate
@@ -23,14 +24,19 @@
  * pull request's files as git blobs (`git show`), never from a checkout, so
  * nothing in the pull request is executed or followed as a symlink.
  *
- * Usage: node scripts/triage-pr.js <base-readme> <head-readme>
+ * Given BUDGET.md from both sides too, the Budget Portal rows the pull request
+ * adds or changes get the same LGU Name warnings as Entry rows (#449): notes
+ * only, no label.
+ *
+ * Usage: node scripts/triage-pr.js <base-readme> <head-readme> [<base-budget> <head-budget>]
  * Writes `labels` to $GITHUB_OUTPUT and a comment body to $COMMENT_FILE.
  */
 
 const fs = require('fs');
 const { execFileSync } = require('child_process');
 const { PROFILES_DIR, INDEX_PATH, reviewProfileChanges } = require('./maintainer-profiles');
-const { listedHandles } = require('./sync-budget-to-data');
+const { BUDGET_START, BUDGET_END, listedHandles } = require('./sync-budget-to-data');
+const { FUNDING_TAG, splitCellLines } = require('./sync-to-data');
 const { parseLguName, compareLguNames, placement } = require('./lgu-name');
 
 const START_MARKER = '<!-- SYNC_LGU_TABLE_START -->';
@@ -42,15 +48,15 @@ const COMMENT_MARKER = '<!-- lgu-triage-bot -->';
 const MAX_LINKS_CHECKED = 20;
 const LINK_TIMEOUT_MS = 10000;
 
-function parseRows(content) {
-    const startIdx = content.indexOf(START_MARKER);
-    const endIdx = content.indexOf(END_MARKER);
+function parseRows(content, startMarker = START_MARKER, endMarker = END_MARKER) {
+    const startIdx = content.indexOf(startMarker);
+    const endIdx = content.indexOf(endMarker);
 
     if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
         return null;
     }
 
-    const table = content.substring(startIdx + START_MARKER.length, endIdx).trim();
+    const table = content.substring(startIdx + startMarker.length, endIdx).trim();
     const lines = table.split('\n').filter(line => line.trim().startsWith('|'));
 
     // Skip the header and its separator.
@@ -263,13 +269,18 @@ function describe(result) {
     return `HTTP ${result.status}${redirected}`;
 }
 
-const NAMING_GUIDE = `${process.env.GITHUB_SERVER_URL || 'https://github.com'}/${process.env.GITHUB_REPOSITORY || 'jmacj/better-lgu-directory'}/blob/main/CONTRIBUTING.md#naming-your-lgu`;
+// Repository files on the default branch, for links in the triage comment.
+const REPO_BLOB = `${process.env.GITHUB_SERVER_URL || 'https://github.com'}/${process.env.GITHUB_REPOSITORY || 'jmacj/better-lgu-directory'}/blob/main`;
+
+const NAMING_GUIDE = `${REPO_BLOB}/CONTRIBUTING.md#naming-your-lgu`;
 
 // LGU Name warnings (#307) for the added and changed rows: a name outside the
 // grammar or with an unknown province, and a row out of sort order, with
 // where it belongs. Warnings only — no label, never blocking; the sync is
 // what refuses a bad name after merge.
-function nameNotes(headRows, touchedRows) {
+// `headingPrefix` starts each section heading, so the Budget Portal review
+// (#449) reads apart from the Entry one in the same comment.
+function nameNotes(headRows, touchedRows, headingPrefix = '') {
     const invalid = [];
     const misplaced = [];
     for (const row of touchedRows) {
@@ -303,14 +314,46 @@ function nameNotes(headRows, touchedRows) {
 
     const notes = [];
     if (invalid.length > 0) {
-        notes.push('### LGU name format\n', ...invalid);
+        notes.push(`### ${headingPrefix}LGU name format\n`, ...invalid);
         notes.push(`\nEvery LGU name follows one format, so the directory can be sorted and filtered. See [Naming your LGU](${NAMING_GUIDE}).\n`);
     }
     if (misplaced.length > 0) {
-        notes.push('### Row order\n', ...misplaced);
+        notes.push(`### ${headingPrefix}Row order\n`, ...misplaced);
         notes.push(`\nThe table is sorted A–Z by place name. See [Naming your LGU](${NAMING_GUIDE}) for where a row goes.\n`);
     }
     return notes;
+}
+
+// The Seeking Funding line of a row's Domain cell (#498), or '' when it has
+// none. Whatever the sync makes of it, any line mentioning the tag counts, so
+// a malformed tag still gets the funding review.
+function fundingLine(row) {
+    return splitCellLines(row.cells[1] || '').slice(1).find(line => line.includes(FUNDING_TAG)) || '';
+}
+
+const FUNDING_POLICY = `${REPO_BLOB}/FUNDING.md`;
+
+// Rows whose funding line is new or different from the base, with the
+// checklist a Directory Maintainer works through before merging (#498).
+function fundingNotes(added, changed) {
+    const tagged = [
+        ...added.filter(row => fundingLine(row)),
+        ...changed.filter(({ row, previous }) => fundingLine(row) && fundingLine(row) !== fundingLine(previous)).map(({ row }) => row),
+    ];
+    if (tagged.length === 0) {
+        return [];
+    }
+    return [
+        `### ${FUNDING_TAG}\n`,
+        ...tagged.map(row => `- **${row.cells[0]}** — ${fundingLine(row)}`),
+        `\nBefore merging, open the funding page and confirm it shows all five (see [FUNDING.md](${FUNDING_POLICY})):\n`,
+        '- [ ] Who runs the portal (its Maintainer/s)',
+        '- [ ] What the money is for, in plain words',
+        '- [ ] How to give (at least one way)',
+        '- [ ] Current Funders, or "No funders yet"',
+        '- [ ] A statement that the portal takes no funding from Excluded Funders',
+        '\nAlso confirm the page is on the portal itself, and the Entry is 🟢 Active or a deployed 🟡 Work in Progress (the sync rejects the rest).\n',
+    ];
 }
 
 // The README.md directory-table review. Returns { labels, notes }.
@@ -383,6 +426,12 @@ async function triageDirectory(baseContent, headContent) {
 
     notes.push(...nameNotes(headRows, [...added, ...changed.map(entry => entry.row)]));
 
+    const funding = fundingNotes(added, changed);
+    if (funding.length > 0) {
+        labels.add('funding');
+        notes.push(...funding);
+    }
+
     if (removed.length > 0) {
         notes.push('### Rows removed\n');
         for (const row of removed) {
@@ -419,10 +468,31 @@ async function triageDirectory(baseContent, headContent) {
         notes.push('- **Repository** — holds that portal\'s source, on whichever host the contributor uses.');
         notes.push('- **Socials** — the Better LGU project\'s own page, not the local government\'s official account and not a personal profile.');
         notes.push('- **Maintainer** — the GitHub account of the person or people listed.');
+        if (funding.length > 0) {
+            notes.push(`- **Domain (${FUNDING_TAG})** — the portal's own funding page, checked against the list above.`);
+        }
         notes.push('\nOnce they all check out, remove `needs-verification`.\n');
     }
 
     return { labels: [...labels], notes };
+}
+
+// The BUDGET.md Budget Portal table review (#449). The budget sync refuses a
+// malformed LGU name after merge, and it runs in the same job as the Entry
+// sync, so one bad row there stops every data sync. Warn here first, with the
+// same LGU Name checks the Entry rows get. Notes only — no label, never
+// blocking. Returns [] when the table didn't change or a side lost its markers.
+function triageBudget(baseContent, headContent) {
+    if (baseContent === headContent) {
+        return [];
+    }
+    const baseRows = parseRows(baseContent, BUDGET_START, BUDGET_END);
+    const headRows = parseRows(headContent, BUDGET_START, BUDGET_END);
+    if (!baseRows || !headRows) {
+        return [];
+    }
+    const { added, changed } = diffRows(baseRows, headRows);
+    return nameNotes(headRows, [...added, ...changed.map(entry => entry.row)], 'Budget Portal: ');
 }
 
 function git(args) {
@@ -479,20 +549,24 @@ function profileNotes(problems) {
     for (const { path, message } of problems) {
         notes.push(`- \`${path}\` — ${message}`);
     }
-    const repo = `${process.env.GITHUB_SERVER_URL || 'https://github.com'}/${process.env.GITHUB_REPOSITORY || 'jmacj/better-lgu-directory'}/blob/main`;
+    const repo = REPO_BLOB;
     notes.push(`\nA Maintainer Profile publishes someone's contact details, so only its owner may add or edit it — a Directory Maintainer may only delete one. See [\`maintainers/README.md\`](${repo}/maintainers/README.md) and [\`PRIVACY.md\`](${repo}/PRIVACY.md). Once these are resolved, remove \`needs-verification\`.\n`);
     return notes;
 }
 
 async function main() {
-    const [basePath, headPath] = process.argv.slice(2);
+    const [basePath, headPath, baseBudgetPath, headBudgetPath] = process.argv.slice(2);
     if (!basePath || !headPath) {
-        throw new Error('Usage: node scripts/triage-pr.js <base-readme> <head-readme>');
+        throw new Error('Usage: node scripts/triage-pr.js <base-readme> <head-readme> [<base-budget> <head-budget>]');
     }
 
     const directory = await triageDirectory(fs.readFileSync(basePath, 'utf8'), fs.readFileSync(headPath, 'utf8'));
     const labels = new Set(directory.labels);
     const notes = [...directory.notes];
+
+    if (baseBudgetPath && headBudgetPath) {
+        notes.push(...triageBudget(fs.readFileSync(baseBudgetPath, 'utf8'), fs.readFileSync(headBudgetPath, 'utf8')));
+    }
 
     const { PR_HEAD_REF, MERGE_BASE, PR_AUTHOR } = process.env;
     if (PR_HEAD_REF && MERGE_BASE && PR_AUTHOR) {
@@ -511,16 +585,20 @@ async function main() {
     };
 }
 
-main().then(({ labels, comment }) => {
-    if (process.env.GITHUB_OUTPUT) {
-        fs.appendFileSync(process.env.GITHUB_OUTPUT, `labels=${labels.join(',')}\n`);
-    }
-    if (comment && process.env.COMMENT_FILE) {
-        fs.writeFileSync(process.env.COMMENT_FILE, comment);
-    }
-    console.log(`labels: ${labels.join(', ') || '(none)'}`);
-    console.log(comment || '(no comment)');
-}).catch((error) => {
-    console.error(`triage failed: ${error.message}`);
-    process.exit(1);
-});
+if (require.main === module) {
+    main().then(({ labels, comment }) => {
+        if (process.env.GITHUB_OUTPUT) {
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `labels=${labels.join(',')}\n`);
+        }
+        if (comment && process.env.COMMENT_FILE) {
+            fs.writeFileSync(process.env.COMMENT_FILE, comment);
+        }
+        console.log(`labels: ${labels.join(', ') || '(none)'}`);
+        console.log(comment || '(no comment)');
+    }).catch((error) => {
+        console.error(`triage failed: ${error.message}`);
+        process.exit(1);
+    });
+}
+
+module.exports = { triageBudget };
