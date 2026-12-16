@@ -173,6 +173,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | San Jose City, Nueva Ecija | [sanjose.betternuevaecija.org](https://sanjose.betternuevaecija.org) | [GitHub](https://github.com/denver6000/bettersanjosecity-ne) | - | 🟡 Work in Progress | [@denver6000](https://github.com/denver6000), [@kurt-farinas](https://github.com/kurt-farinas) |
 | San Jose, Occidental Mindoro | - | [GitHub](https://github.com/lslaoang/bettersanjoseoccmdo) | - | 🟡 Work in Progress | [@lslaoang](https://github.com/lslaoang) |
 | San Jose del Monte City, Bulacan | - | [GitHub](https://github.com/Better-SJDM/better-sjdm) | - | 🟡 Work in Progress | [@zchuwie](https://github.com/zchuwie) |
+| San Manuel, Tarlac | [sanmanuel.bettertarlac.org](https://sanmanuel.bettertarlac.org) | [GitHub](https://github.com/Xerman09/better-san-manuel-tarlac) | - | 🟡 Work in Progress | [@Xerman09](https://github.com/Xerman09) |
 | San Mariano, Isabela | - | - | - | 🔵 Planned<br>⚠️ Stale | [@yazunomii](https://github.com/yazunomii)<br>🤝 Open for Adoption |
 | San Miguel, Bulacan | [bettersanmiguelbulacan.vercel.app](https://bettersanmiguelbulacan.vercel.app/) | [GitHub](https://github.com/zerozepol/bettersanmiguelbulacan) | - | 🟢 Active | [@zerozepol](https://github.com/zerozepol) |
 | San Pablo City, Laguna | [bettersanpablo.org](https://www.bettersanpablo.org/) | [GitHub](https://github.com/ChristiannWick/bettersanpablo) | - | 🟢 Active | [@ChristiannWick](https://github.com/ChristiannWick) |
