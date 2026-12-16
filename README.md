@@ -154,7 +154,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Pangasinan Province | [betterpangasinan.org](https://betterpangasinan.org/) | [GitHub](https://github.com/jadolation/betterPangasinan) | - | 🟢 Active | [@jadolation](https://github.com/jadolation) |
 | Paombong, Bulacan | - | - | - | 🔵 Planned<br>⚠️ Stale | [@denvdev](https://github.com/denvdev)<br>🤝 Open for Adoption |
 | Parañaque City, Metro Manila | - | [GitHub](https://github.com/LuisSleepy/betterparanaque) | - | 🟡 Work in Progress | [@LuisSleepy](https://github.com/LuisSleepy) |
-| Pasay City, Metro Manila | - | [GitHub](https://github.com/slvdrvncntjvr/betterpasay) | - | 🔵 Planned | [@slvdrvncntjvr](https://github.com/slvdrvncntjvr) |
+| Pasay City, Metro Manila | - | [GitHub](https://github.com/slvdrvncntjvr/betterpasay) | - | 🟡 Work in Progress | [@slvdrvncntjvr](https://github.com/slvdrvncntjvr) |
 | Pasig City, Metro Manila | - | [GitHub](https://github.com/ericvelasco-dev/betterpasig) | - | 🟡 Work in Progress | [@ericvelasco-dev](https://github.com/ericvelasco-dev) |
 | Piat, Cagayan | - | [GitHub](https://github.com/JoScripty/betterpiat) | - | 🟡 Work in Progress | [@JoScripty](https://github.com/JoScripty) |
 | Pila, Laguna | - | [GitHub](https://github.com/Necookie/betterpila) | - | 🟡 Work in Progress | [@Necookie](https://github.com/Necookie) |
