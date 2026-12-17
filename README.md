@@ -142,7 +142,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Nagcarlan, Laguna | - | [GitHub](https://github.com/ssbg04/betternagcarlan) | - | 🔵 Planned | [@ssbg04](https://github.com/ssbg04) |
 | Naguilian, La Union | [betternaguilianlu.vercel.app](https://betternaguilianlu.vercel.app) | [GitHub](https://github.com/baeyacorpuz/betternaguilianlu) | - | 🟡 Work in Progress | [@baeyacorpuz](https://github.com/baeyacorpuz) |
 | Naic, Cavite | [betternaic.org](https://betternaic.org) | [GitHub](https://github.com/riecodes/betternaic) | [Facebook](https://facebook.com/betternaic) | 🟢 Active | [@rieCodes](https://github.com/rieCodes) |
-| Nasipit, Agusan del Norte | - | [Github](https://github.com/PuzzleHead451/betternasipit) | - | 🔵 Planned | [@PuzzleHead451](https://github.com/PuzzleHead451) |
+| Nasipit, Agusan del Norte | - | [GitHub](https://github.com/PuzzleHead451/betternasipit) | - | 🔵 Planned | [@PuzzleHead451](https://github.com/PuzzleHead451) |
 | Obando, Bulacan | [betterobando.vercel.app](https://betterobando.vercel.app) | [GitHub](https://github.com/MigzAndroidz/better-obando) | [Facebook](https://www.facebook.com/BetterObando/) | 🟢 Active | [@MigzAndroidz](https://github.com/MigzAndroidz) |
 | Ocampo, Camarines Sur | [betterocampo.org](https://www.betterocampo.org) | [GitHub](https://github.com/ejsinfuego/betterocampo) | [Facebook](https://www.facebook.com/profile.php?id=61597112090688) | 🟢 Active | [@ejsinfuego](https://github.com/ejsinfuego) |
 | Olongapo City, Zambales | [betterolongapo.org](https://betterolongapo.org/) | [GitHub](https://github.com/eyronjohn/betterolongapo) | - | 🟢 Active | [@eyronjohn](https://github.com/eyronjohn) |
