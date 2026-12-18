@@ -159,6 +159,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Parañaque City, Metro Manila | - | [GitHub](https://github.com/LuisSleepy/betterparanaque) | - | 🟡 Work in Progress | [@LuisSleepy](https://github.com/LuisSleepy) |
 | Pasay City, Metro Manila | - | [GitHub](https://github.com/slvdrvncntjvr/betterpasay) | - | 🟡 Work in Progress | [@slvdrvncntjvr](https://github.com/slvdrvncntjvr) |
 | Pasig City, Metro Manila | - | [GitHub](https://github.com/ericvelasco-dev/betterpasig) | - | 🟡 Work in Progress | [@ericvelasco-dev](https://github.com/ericvelasco-dev) |
+| Pateros, Metro Manila | [betterpateros.org](https://www.betterpateros.org/) | [GitHub](https://github.com/sherc0rp/betterpateros) | [Facebook](https://facebook.com/betterpateros.org) | 🔵 Planned | [@sherc0rp](https://github.com/sherc0rp) |
 | Piat, Cagayan | - | [GitHub](https://github.com/JoScripty/betterpiat) | - | 🟡 Work in Progress | [@JoScripty](https://github.com/JoScripty) |
 | Pila, Laguna | - | [GitHub](https://github.com/Necookie/betterpila) | - | 🟡 Work in Progress | [@Necookie](https://github.com/Necookie) |
 | Plaridel, Bulacan | [betterplaridel-two.vercel.app](https://betterplaridel-two.vercel.app/) | [GitHub](https://github.com/kai-dev00/betterplaridel) | - | 🟡 Work in Progress | [@kai-dev00](https://github.com/kai-dev00), [@Ephraim-ed](https://github.com/Ephraim-ed), [@laconic-xtian](https://github.com/laconic-xtian) |
