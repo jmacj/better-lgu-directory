@@ -140,7 +140,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Meycauayan City, Bulacan | [bettermeycauayan.org](https://bettermeycauayan.org) | [GitHub](https://github.com/shnflrsc/bettermeycauayan) | - | 🟢 Active | [@shnflrsc](https://github.com/shnflrsc) |
 | Miagao, Iloilo | [bettermiagao.org](https://bettermiagao.org) | [GitHub](https://github.com/joebertj/bettermiagao) | - | 🟢 Active | [@joebertj](https://github.com/joebertj) |
 | Midsayap, Cotabato | - | - | - | 🔵 Planned<br>⚠️ Stale | [@PostNZT](https://github.com/PostNZT)<br>🤝 Open for Adoption |
-| Minalabac, Camarines Sur | - | - | - | 🔵 Planned<br>⚠️ Stale | [@theheavenlyhacker](https://github.com/theheavenlyhacker)<br>🤝 Open for Adoption |
+| Minalabac, Camarines Sur | - | - | - | 🔵 Planned | [@dyllanlobaton](https://github.com/dyllanlobaton) |
 | Morong, Rizal | [bettermorong.org](https://bettermorong.org/) | [GitHub](https://github.com/carlodandan/bettermorong) | [Facebook](https://facebook.com/bettermorong.org) | 🟢 Active | [@carlodandan](https://github.com/carlodandan) |
 | Nagcarlan, Laguna | - | [GitHub](https://github.com/ssbg04/betternagcarlan) | - | 🔵 Planned | [@ssbg04](https://github.com/ssbg04) |
 | Naguilian, La Union | [betternaguilianlu.vercel.app](https://betternaguilianlu.vercel.app) | [GitHub](https://github.com/baeyacorpuz/betternaguilianlu) | - | 🟡 Work in Progress | [@baeyacorpuz](https://github.com/baeyacorpuz) |
