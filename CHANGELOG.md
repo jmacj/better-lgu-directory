@@ -1,6 +1,6 @@
 # Changelog
 
-What changed in the BetterGov.ph LGU Directory, month by month. On the website this page is [Latest Updates](https://lgu.bettergov.ph/changelog).
+What changed in the BetterLGU Directory, month by month. On the website this page is [Latest Updates](https://lgu.bettergov.ph/changelog).
 
 Each month is a **Release**, named after the month it covers (`2026.11`, in Manila time). When a month brings new features, rule changes or fixes, its Release describes them. Every Release lists its **Directory changes**: the Entries that were added, changed status, opened for adoption, were adopted, updated or removed, and the Budget Portals added or removed, each linked to the pull request that made the change. Directory changes are generated from the history of `README.md` and `BUDGET.md`, never written by hand. The current month is marked **In progress** and fills up as changes go live; early the next month, a Directory Maintainer closes it.
 
