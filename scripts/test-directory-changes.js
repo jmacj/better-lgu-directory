@@ -146,6 +146,13 @@ test('adoption alongside the original Maintainer', () => {
     assert.deepStrictEqual(changes.entries.adopted, [{ name: 'Calauan, Laguna', kind: 'alongside', source: { pr: 31 } }]);
 });
 
+test('a ⚠️ Stale tag change no other change explains is never dropped', () => {
+    const changes = directoryChanges(snap('base', [entry({ ...BAY, status: '🔵 Planned<br>⚠️ Stale', maintainers: `${JUAN}<br>${ADOPT}` })]), [
+        snap(34, [entry({ ...BAY, maintainers: `${JUAN}<br>${ADOPT}` })]),
+    ]);
+    assert.deepStrictEqual(changes.entries.otherUpdates, [{ name: 'Bay, Laguna', fields: ['no longer ⚠️ Stale'], source: { pr: 34 } }]);
+});
+
 test('a Maintainer change without the 🤝 tag is an update, not an adoption', () => {
     const changes = directoryChanges(snap('base', [entry()]), [snap(32, [entry({ maintainers: MARIA })])]);
     assert.deepStrictEqual(changes.entries.adopted, []);

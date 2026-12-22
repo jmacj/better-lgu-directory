@@ -22,6 +22,7 @@
 // Usage:
 //   node scripts/directory-changes.js --month 2026-11     Markdown for a closed month
 //   node scripts/directory-changes.js --open [out.yml]    the open Release, as YAML
+// Both read origin/main's history; pass --ref <ref> to read another.
 
 const { execFileSync } = require('child_process');
 const fs = require('fs');
@@ -133,27 +134,36 @@ function canonicalStatus(primary, where) {
     return status;
 }
 
+function requireName(name, where) {
+    if (isEmpty(name)) {
+        throw new Error(`${where}: row has no LGU name.`);
+    }
+}
+
+function repoIdOf(repoCell) {
+    const repo = parseRepoCell(repoCell);
+    return repo ? `${repo.owner}/${repo.repo}`.toLowerCase() : '';
+}
+
 function readEntry(cells, where) {
     if (cells.length < 6) {
         throw new Error(`${where}: expected 6 cells, found ${cells.length}.`);
     }
     const [name, domainCell, repoCell, socialsCell, statusCell, maintainerCell] = cells;
-    if (isEmpty(name)) {
-        throw new Error(`${where}: row has no LGU name.`);
-    }
+    requireName(name, where);
     const [statusLine, ...statusTags] = splitCellLines(statusCell);
     const maintainerLines = splitCellLines(maintainerCell);
     const [portal = '', ...domainExtra] = splitCellLines(domainCell);
-    const repo = parseRepoCell(repoCell);
+    const portalUrl = isEmpty(portal) ? '' : normUrl(extractDomainLink(portal).url);
     return {
         name,
         status: canonicalStatus(statusLine, where),
         stale: statusTags.includes(STALE_TAG),
         adoption: maintainerLines.includes(ADOPTION_TAG),
-        host: isEmpty(portal) ? '' : normUrl(extractDomainLink(portal).url).split('/')[0],
-        repoId: repo ? `${repo.owner}/${repo.repo}`.toLowerCase() : '',
+        host: portalUrl.split('/')[0],
+        repoId: repoIdOf(repoCell),
         fields: {
-            link: isEmpty(portal) ? '' : normUrl(extractDomainLink(portal).url),
+            link: portalUrl,
             'funding page': linkKey(domainExtra.filter(line => line.includes(FUNDING_TAG)).join(' ')),
             repository: isEmpty(repoCell) ? '' : linkKey(repoCell),
             Socials: isEmpty(socialsCell) ? '' : linkKey(socialsCell),
@@ -167,15 +177,12 @@ function readPortal(cells, where) {
         throw new Error(`${where}: expected 5 cells, found ${cells.length}.`);
     }
     const [name, portalCell, typeCell, repoCell, maintainerCell] = cells;
-    if (isEmpty(name)) {
-        throw new Error(`${where}: row has no LGU name.`);
-    }
-    const repo = parseRepoCell(repoCell);
+    requireName(name, where);
     const portalLink = linkKey(portalCell);
     return {
         name,
         host: portalLink.split('/')[0],
-        repoId: repo ? `${repo.owner}/${repo.repo}`.toLowerCase() : '',
+        repoId: repoIdOf(repoCell),
         fields: {
             portal: portalLink,
             type: String(typeCell).trim().toLowerCase(),
@@ -217,8 +224,19 @@ function readRows(content, start, end, file, reader, where) {
         .map((cells, index) => reader(cells, `${where}: ${file} row ${index + 1}`));
 }
 
+// A source is the PR a change came from, `{ pr }`, or the commit for a direct
+// commit with no PR, `{ commit }`. These three are the only code that tells
+// them apart.
 function sourceLabel(source) {
     return source.pr !== undefined ? `#${source.pr}` : String(source.commit).slice(0, 7);
+}
+
+function sourceUrl(source) {
+    return source.pr !== undefined ? `${REPO_URL}/pull/${source.pr}` : `${REPO_URL}/commit/${source.commit}`;
+}
+
+function sameSource(a, b) {
+    return a.pr === b.pr && a.commit === b.commit;
 }
 
 function readSnapshot(snapshot) {
@@ -267,14 +285,14 @@ function matchRows(previous, rows) {
 
 // ---------------------------------------------------------------- tracking
 
-function sameSource(a, b) {
-    return a.pr === b.pr && a.commit === b.commit;
-}
-
 function addSource(list, source) {
     if (!list.some(existing => sameSource(existing, source))) {
         list.push(source);
     }
+}
+
+function handlesChanged(prev, cur) {
+    return prev.handles.join(' ') !== cur.handles.join(' ');
 }
 
 function changedFields(prev, cur) {
@@ -283,13 +301,13 @@ function changedFields(prev, cur) {
 
 // Follows one table through the period. `onChange(id, prev, cur, source)` is
 // called for each matched row that changed; New and Removed are tracked here.
-function track(base, snapshots, pick, onChange) {
+function followTable(base, snapshots, rowsOf, onChange) {
     let nextId = 0;
-    let current = new Map(pick(base).map(row => [nextId++, row]));
+    let current = new Map(rowsOf(base).map(row => [nextId++, row]));
     const added = new Map(); // id → { sources }
     const removed = new Map(); // id → { row, source }, cleared if the row comes back
     for (const snapshot of snapshots) {
-        const { matched, added: newRows, gone } = matchRows(current, pick(snapshot));
+        const { matched, added: newRows, gone } = matchRows(current, rowsOf(snapshot));
         const next = new Map(matched);
         // A row that disappeared earlier in the period and is back (moved, or
         // removed by mistake) is the same Entry, not a new one.
@@ -342,6 +360,8 @@ function track(base, snapshots, pick, onChange) {
     return { current, added, removed };
 }
 
+// The README order. Names from before #307's naming format don't parse;
+// those fall back to plain folded order, which only affects list order.
 function byName(a, b) {
     try {
         return compareLguNames(a.name, b.name);
@@ -368,44 +388,48 @@ function directoryChanges(base, snapshots) {
     const adopted = [];
     const otherUpdates = [];
 
-    const entries = track(baseState, states, state => state.entries, (id, prev, cur, source) => {
+    const entries = followTable(baseState, states, state => state.entries, (id, prev, cur, source) => {
         if (prev.status !== cur.status) {
             if (!statusSteps.has(id)) {
                 statusSteps.set(id, []);
             }
             statusSteps.get(id).push({ from: prev.status, to: cur.status, source });
         }
-        const handlesChanged = prev.handles.join(' ') !== cur.handles.join(' ');
+        const maintainersChanged = handlesChanged(prev, cur);
         let maintainersReported = false;
         if (!prev.adoption && cur.adoption) {
             const route = cur.stale ? 'stale' : cur.status === UNMAINTAINED ? 'unmaintained' : 'other';
             openForAdoption.push({ id, route, source });
-        } else if (prev.adoption && !cur.adoption && handlesChanged) {
+        } else if (prev.adoption && !cur.adoption && maintainersChanged) {
             const kept = prev.handles.every(handle => cur.handles.includes(handle));
             adopted.push({ id, kind: kept && prev.handles.length > 0 ? 'alongside' : 'takeover', source });
             maintainersReported = true;
         }
         const fields = changedFields(prev, cur);
-        if (handlesChanged && !maintainersReported) {
+        if (maintainersChanged && !maintainersReported) {
             fields.push('Maintainer/s');
         }
-        if (prev.adoption && !cur.adoption && !handlesChanged) {
-            fields.push('no longer Open for Adoption');
+        if (prev.adoption && !cur.adoption && !maintainersChanged) {
+            fields.push(`no longer ${ADOPTION_TAG}`);
+        } else if (prev.stale !== cur.stale && prev.adoption === cur.adoption) {
+            // A ⚠️ Stale flip that no adoption change explains. The sync's
+            // rules make it rare, but a real table change is never dropped.
+            fields.push(cur.stale ? STALE_TAG : `no longer ${STALE_TAG}`);
         }
         if (fields.length > 0) {
             otherUpdates.push({ id, fields, source });
         }
     });
 
-    let budgetUpdated = new Set();
-    const portals = track(baseState, states, state => state.portals, (id, prev, cur) => {
-        if (changedFields(prev, cur).length > 0 || prev.handles.join(' ') !== cur.handles.join(' ')) {
+    const budgetUpdated = new Set();
+    const portals = followTable(baseState, states, state => state.portals, (id, prev, cur) => {
+        if (changedFields(prev, cur).length > 0 || handlesChanged(prev, cur)) {
             budgetUpdated.add(id);
         }
     });
 
     const nameOf = id => entries.current.get(id).name;
-    const final = states.length > 0 ? states[states.length - 1] : baseState;
+    const endState = states.length > 0 ? states[states.length - 1] : baseState;
 
     return {
         entries: {
@@ -442,9 +466,9 @@ function directoryChanges(base, snapshots) {
             otherUpdates: [...budgetUpdated].filter(id => portals.current.has(id)).length,
         },
         totals: {
-            entries: final.entries.length,
-            active: final.entries.filter(row => row.status === ACTIVE).length,
-            budgetPortals: final.portals.length,
+            entries: endState.entries.length,
+            active: endState.entries.filter(row => row.status === ACTIVE).length,
+            budgetPortals: endState.portals.length,
         },
     };
 }
@@ -452,10 +476,7 @@ function directoryChanges(base, snapshots) {
 // --------------------------------------------------------------- rendering
 
 function sourceLink(source) {
-    if (source.pr !== undefined) {
-        return `[#${source.pr}](${REPO_URL}/pull/${source.pr})`;
-    }
-    return `[${String(source.commit).slice(0, 7)}](${REPO_URL}/commit/${source.commit})`;
+    return `[${sourceLabel(source)}](${sourceUrl(source)})`;
 }
 
 function sourcesText(sources) {
@@ -614,8 +635,10 @@ function monthPeriod(month) {
     };
 }
 
+const MANILA_OFFSET_MS = 8 * 3600 * 1000; // MANILA_OFFSET in milliseconds
+
 function manilaMonth(date = new Date()) {
-    return new Date(date.getTime() + 8 * 3600 * 1000).toISOString().slice(0, 7);
+    return new Date(date.getTime() + MANILA_OFFSET_MS).toISOString().slice(0, 7);
 }
 
 // The open Release's month from CHANGELOG.md's `## [YYYY.MM] - In progress`
@@ -645,11 +668,14 @@ function main(argv) {
         const changelog = fs.readFileSync(path.join(__dirname, '../CHANGELOG.md'), 'utf8');
         const period = monthPeriod(openReleaseMonth(changelog) || manilaMonth());
         // Capped at the month's end: until the closing PR merges, changes
-        // after it belong to the next Release, not under this heading.
-        const now = new Date(Date.now() + 60000).toISOString();
+        // after it belong to the next Release, not under this heading. A
+        // minute's slack keeps a commit made this second inside the period.
+        const now = new Date(Date.now() + 60 * 1000).toISOString();
         const until = Date.parse(now) < Date.parse(period.until) ? now : period.until;
         const { base, snapshots } = snapshotsFromGit({ ref, since: period.since, until });
         const markdown = renderMarkdown(directoryChanges(base, snapshots), { totalsLabel: 'So far' });
+        // The optional output path: the first bare argument after --open
+        // that isn't --ref's value.
         const out = argv.find((arg, i) => i > argv.indexOf('--open') && !arg.startsWith('--') && argv[i - 1] !== '--ref')
             || path.join(__dirname, '../_data/open_release.yml');
         fs.mkdirSync(path.dirname(out), { recursive: true });
@@ -676,16 +702,9 @@ if (require.main === module) {
 }
 
 module.exports = {
-    OPEN_RELEASE_MARKER,
-    OPEN_RELEASE_END_MARKER,
+    directoryChanges,
+    renderMarkdown,
     snapshotsFromGit,
     monthPeriod,
     manilaMonth,
-    openReleaseYaml,
-    openReleaseMonth,
-    COLLAPSE_OVER,
-    REPO_URL,
-    RENAMES,
-    directoryChanges,
-    renderMarkdown,
 };
