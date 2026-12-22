@@ -1,6 +1,6 @@
 # Changelog
 
-What changed in the BetterGov.ph LGU Directory, month by month. On the website this page is [Latest Updates](https://lgu.bettergov.ph/changelog).
+What changed in the BetterLGU Directory, month by month. On the website this page is [Latest Updates](https://lgu.bettergov.ph/changelog).
 
 Each month is a **Release**, named after the month it covers (`2026.11`, in Manila time). When a month brings new features, rule changes or fixes, its Release describes them. Every Release lists its **Directory changes**: the Entries that were added, changed status, opened for adoption, were adopted, updated or removed, and the Budget Portals added or removed, each linked to the pull request that made the change. Directory changes are generated from the history of `README.md` and `BUDGET.md`, never written by hand. The current month is marked **In progress** and fills up as changes go live; early the next month, a Directory Maintainer closes it.
 
@@ -572,7 +572,13 @@ At month end: 33 Entries, 16 🟢 Active.
 
 ## [2026.04] - 2026-04-30
 
-The first month after launch: 13 new Entries, and the website now updates itself whenever the directory changes ([47186a6](https://github.com/jmacj/better-lgu-directory/commit/47186a6)).
+The directory launched on 2026-04-06. By the end of the month it had 13 more Entries, and the website updated itself whenever the directory changed.
+
+### Added
+- **Launch**: the directory went live on 2026-04-06 with 7 🟢 Active LGUs: Solano, Bacolod City, Calauan, Ormoc City, Los Baños, Las Piñas City, and Cainta.
+- **3 community templates**: [Better Solano Starter](https://github.com/BetterSolano/bettersolano), [Better Los Baños Starter](https://github.com/BetterLosBanos/betterlb), and [Better Local Gov](https://github.com/iyanski/betterlocalgov).
+- **Community documents**: `LICENSE` (CC BY 4.0), `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `GUIDE.md` and `TEMPLATES.md`, with pull request and issue templates for adding, updating and reporting inactive Entries.
+- **The website updates itself** whenever the directory changes ([47186a6](https://github.com/jmacj/better-lgu-directory/commit/47186a6)).
 
 ### Directory changes
 
@@ -594,17 +600,6 @@ At month end: 20 Entries, 14 🟢 Active.
 - Tagaytay City, Cavite: 🟢 Active ([#1](https://github.com/jmacj/better-lgu-directory/pull/1))
 - Tuguegarao, Cagayan Valley: 🟡 Work in Progress ([#10](https://github.com/jmacj/better-lgu-directory/pull/10))
 
-## [1.0.0] - 2026-04-06
-
-### Added
-- **Official Directory Launch**: Initial rollout of the BetterGov.ph LGU Directory.
-- **7 Initial Active LGUs**: Solano, Bacolod City, Calauan, Ormoc City, Los Baños, Las Piñas City, and Cainta.
-- **3 Community Templates**: [Better Solano Starter](https://github.com/BetterSolano/bettersolano), [Better Los Baños Starter](https://github.com/BetterLosBanos/betterlb), and [Better Local Gov](https://github.com/iyanski/betterlocalgov).
-- **Core Repository Infrastructure**:
-  - Community documents: `LICENSE` (CC BY 4.0), `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `GUIDE.md`, and `TEMPLATES.md`.
-  - GitHub integration: `.gitignore`, `.github/CODEOWNERS`, and `ISSUE_TEMPLATE/config.yml`.
-  - Automated workflow templates: `PULL_REQUEST_TEMPLATE.md` and specialized Issue Templates (`update-entry.md`, `report-inactive.md`).
-
 [2026.12]: https://github.com/jmacj/better-lgu-directory/compare/v2026.11...HEAD
 [2026.11]: https://github.com/jmacj/better-lgu-directory/compare/v2026.10...v2026.11
 [2026.10]: https://github.com/jmacj/better-lgu-directory/compare/v2026.09...v2026.10
@@ -614,4 +609,3 @@ At month end: 20 Entries, 14 🟢 Active.
 [2026.06]: https://github.com/jmacj/better-lgu-directory/compare/v2026.05...v2026.06
 [2026.05]: https://github.com/jmacj/better-lgu-directory/compare/v2026.04...v2026.05
 [2026.04]: https://github.com/jmacj/better-lgu-directory/compare/v1.0.0...v2026.04
-[1.0.0]: https://github.com/jmacj/better-lgu-directory/releases/tag/v1.0.0

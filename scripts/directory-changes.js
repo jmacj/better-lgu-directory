@@ -596,8 +596,8 @@ function snapshotAt(sha, source) {
 
 // Snapshots of `ref`'s first-parent history (main's merged PRs and direct
 // commits) for the period [since, until), as ISO times. The base is the tables
-// as they stood at `since` — or, for the launch month, the initial commit,
-// which is Release 1.0.0's own.
+// as they stood at `since` — or, for the launch month, the initial commit:
+// 2026.04 describes the launch Entries in its notes, not as New.
 function snapshotsFromGit({ ref = 'origin/main', since, until }) {
     const baseSha = git(['rev-list', '-1', '--first-parent', `--before=${since}`, ref]).trim()
         || git(['rev-list', '--first-parent', '--max-parents=0', ref]).trim().split('\n')[0];
