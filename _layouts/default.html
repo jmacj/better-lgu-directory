@@ -197,6 +197,25 @@
           {%- assign page_content = page_content | replace: from, to -%}
         {%- endfor %}
         {%- comment -%}
+          Latest Updates (#597): the open Release's Directory changes. In
+          CHANGELOG.md they sit between two HTML comments, the markers named
+          in _data/open_release.yml, around a note GitHub readers see. The
+          sync regenerates that data file on every run, so here the whole
+          marked block is swapped for its Markdown and the page is always
+          current, while the sync never edits CHANGELOG.md. With no data
+          file, or no markers yet, the page renders unchanged.
+        {%- endcomment -%}
+        {%- if page.path == 'CHANGELOG.md' and site.data.open_release -%}
+          {%- assign open_start = site.data.open_release.marker -%}
+          {%- assign open_end = site.data.open_release.end_marker -%}
+          {%- if page_content contains open_start and page_content contains open_end -%}
+            {%- assign open_before = page_content | split: open_start | first -%}
+            {%- assign open_after = page_content | split: open_end | last -%}
+            {%- assign open_changes = site.data.open_release.markdown | markdownify -%}
+            {%- capture page_content -%}{{ open_before }}{{ open_changes }}{{ open_after }}{%- endcapture -%}
+          {%- endif -%}
+        {%- endif -%}
+        {%- comment -%}
           Docs from main render bare Markdown tables. On reading pages, each
           table sits in the directory's table box: ruled, and a labelled,
           keyboard-focusable scroll region, so a table too wide for a phone
