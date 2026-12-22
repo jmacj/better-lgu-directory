@@ -83,6 +83,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Davao del Sur Province | - | [GitHub](https://github.com/ianmuico/better-davao-del-sur) | - | 🟡 Work in Progress | [@ianmuico](https://github.com/ianmuico) |
 | Dinalupihan, Bataan | - | - | - | 🔵 Planned | [@villenaderic](https://github.com/villenaderic) |
 | Dipolog City, Zamboanga del Norte | - | [GitHub](https://github.com/z1on3/betterdipolog) | - | 🟡 Work in Progress | [@z1on3](https://github.com/z1on3) |
+| Duero, Bohol | - | [GitHub](https://github.com/joneldominic/betterduero) | - | 🔵 Planned | [@joneldominic](https://github.com/joneldominic) |
 | Dumaguete City, Negros Oriental | - | - | - | 🔵 Planned | [@daveteves](https://github.com/daveteves) |
 | Dumangas, Iloilo | [betterdumangas.vercel.app](https://betterdumangas.vercel.app/) | [GitHub](https://github.com/zerozepol/betterdumangas) | - | 🟢 Active | [@zerozepol](https://github.com/zerozepol) |
 | Gattaran, Cagayan | [bettergattaran.org](https://bettergattaran.org) | [GitHub](https://github.com/ginxFromYt/bettergattaran) | - | 🟡 Work in Progress | [@ginxFromYt](https://github.com/ginxFromYt) |
