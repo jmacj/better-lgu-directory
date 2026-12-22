@@ -55,6 +55,13 @@ jobs:
         run: |
           node scripts/sync-profiles-to-data.js
 
+      # The open Release's Directory changes (#597), from main's README.md and
+      # BUDGET.md history, for the Latest Updates page. Writes only
+      # _data/open_release.yml; CHANGELOG.md is never edited here.
+      - name: Generate Open Release Directory Changes
+        run: |
+          node scripts/directory-changes.js --open --ref origin/main
+
       - name: Generate Featured Portal Metadata
         run: |
           node scripts/crawl-lgu-meta.js
