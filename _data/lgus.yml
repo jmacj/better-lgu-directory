@@ -3404,20 +3404,20 @@
   province: "Metro Manila"
   region: "NCR"
   region_rank: 0
-  host: ""
-  domain: "-"
+  host: "betterquezoncity.org"
+  domain: "[betterquezoncity.org](https://betterquezoncity.org)"
   funding_url: ""
-  repo: "[GitHub](https://github.com/brixavengoza/betterquezoncity)"
-  repo_owner: "brixavengoza"
+  repo: "[GitHub](https://github.com/torralbaronnel-source/betterquezoncity)"
+  repo_owner: "torralbaronnel-source"
   repo_name: "betterquezoncity"
   socials: []
-  status: "🔵 Planned"
-  stale: true
-  open_for_adoption: true
-  maintainer: "[@brixavengoza](https://github.com/brixavengoza)"
+  status: "🟢 Active"
+  stale: false
+  open_for_adoption: false
+  maintainer: "[@torralbaronnel-source](https://github.com/torralbaronnel-source)"
   maintainers:
-    - handle: "brixavengoza"
-      url: "https://github.com/brixavengoza"
+    - handle: "torralbaronnel-source"
+      url: "https://github.com/torralbaronnel-source"
       profile: false
 - name: "Ramon, Isabela"
   place: "Ramon"

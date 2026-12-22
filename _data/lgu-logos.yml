@@ -42,7 +42,7 @@
   px: "180"
   bytes: 9574
   order_key: "0004"
-  shuffle_key: "0047"
+  shuffle_key: "0048"
 - name: "Aparri, Cagayan"
   domain: "betteraparri.org"
   file: "betteraparri.org.png"
@@ -50,7 +50,7 @@
   source: "rel-icon"
   px: "1000"
   bytes: 168890
-  order_key: "0076"
+  order_key: "0077"
   shuffle_key: "0019"
 - name: "Aurora, Zamboanga del Sur"
   domain: "betteraurora.org"
@@ -60,7 +60,7 @@
   px: "vector"
   bytes: 3971
   order_key: "0014"
-  shuffle_key: "0060"
+  shuffle_key: "0061"
 - name: "Bacolod City, Negros Occidental"
   domain: "betterbacolod.org"
   file: "betterbacolod.org.png"
@@ -87,7 +87,7 @@
   px: "vector"
   bytes: 538509
   order_key: "0046"
-  shuffle_key: "0062"
+  shuffle_key: "0063"
 - name: "Bagac, Bataan"
   domain: "betterbagac.org"
   file: "betterbagac.org.svg"
@@ -104,7 +104,7 @@
   source: "rel-icon"
   px: "512"
   bytes: 151638
-  order_key: "0080"
+  order_key: "0081"
   shuffle_key: "0025"
 - name: "Baler, Aurora"
   domain: "betterbaler.org"
@@ -113,8 +113,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 1452
-  order_key: "0071"
-  shuffle_key: "0046"
+  order_key: "0072"
+  shuffle_key: "0047"
 - name: "Bayawan City, Negros Oriental"
   domain: "betterbayawan.org"
   file: "betterbayawan.org.png"
@@ -123,7 +123,7 @@
   px: "1254"
   bytes: 969215
   order_key: "0025"
-  shuffle_key: "0076"
+  shuffle_key: "0077"
 - name: "Bicol Region"
   domain: "betterbicol.org"
   file: "betterbicol.org.png"
@@ -132,7 +132,7 @@
   px: "256"
   bytes: 8916
   order_key: "0052"
-  shuffle_key: "0039"
+  shuffle_key: "0040"
 - name: "Biñan City, Laguna"
   domain: "betterbinan.vercel.app"
   file: "betterbinan.vercel.app.svg"
@@ -141,7 +141,7 @@
   px: "vector"
   bytes: 310857
   order_key: "0013"
-  shuffle_key: "0058"
+  shuffle_key: "0059"
 - name: "Bogo City, Cebu"
   domain: "betterbogo.vercel.app"
   file: "betterbogo.vercel.app.png"
@@ -150,7 +150,7 @@
   px: "180"
   bytes: 12575
   order_key: "0024"
-  shuffle_key: "0056"
+  shuffle_key: "0057"
 - name: "Bukidnon Province"
   domain: "betterbukidnon.org"
   file: "betterbukidnon.org.svg"
@@ -159,7 +159,7 @@
   px: "vector"
   bytes: 5090
   order_key: "0034"
-  shuffle_key: "0081"
+  shuffle_key: "0082"
 - name: "Bulakan, Bulacan"
   domain: "betterbulakan.org"
   file: "betterbulakan.org.svg"
@@ -168,7 +168,7 @@
   px: "vector"
   bytes: 1595
   order_key: "0016"
-  shuffle_key: "0075"
+  shuffle_key: "0076"
 - name: "Cabanatuan City, Nueva Ecija"
   domain: "bettercabanatuan.org"
   file: "bettercabanatuan.org.svg"
@@ -176,8 +176,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 59724
-  order_key: "0067"
-  shuffle_key: "0067"
+  order_key: "0068"
+  shuffle_key: "0068"
 - name: "Cabuyao City, Laguna"
   domain: "bettercabuyao.org"
   file: "bettercabuyao.org.png"
@@ -185,7 +185,7 @@
   source: "rel-icon-svg"
   px: "317"
   bytes: 137916
-  order_key: "0084"
+  order_key: "0085"
   shuffle_key: "0011"
 - name: "Cainta, Rizal"
   domain: "bettercainta.org"
@@ -195,7 +195,7 @@
   px: "vector"
   bytes: 3971
   order_key: "0008"
-  shuffle_key: "0036"
+  shuffle_key: "0037"
 - name: "Calapan City, Oriental Mindoro"
   domain: "bettercalapan.org"
   file: "bettercalapan.org.png"
@@ -204,7 +204,7 @@
   px: "1080"
   bytes: 21927
   order_key: "0037"
-  shuffle_key: "0052"
+  shuffle_key: "0053"
 - name: "Calatagan, Batangas"
   domain: "bettercalatagan.vercel.app"
   file: "bettercalatagan.vercel.app.svg"
@@ -221,8 +221,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 63170
-  order_key: "0083"
-  shuffle_key: "0032"
+  order_key: "0084"
+  shuffle_key: "0033"
 - name: "Caloocan City, Metro Manila"
   domain: "bettercaloocan.org"
   file: "bettercaloocan.org.svg"
@@ -230,8 +230,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 3326
-  order_key: "0072"
-  shuffle_key: "0050"
+  order_key: "0073"
+  shuffle_key: "0051"
 - name: "Carmona City, Cavite"
   domain: "bettercarmona.org"
   file: "bettercarmona.org.svg"
@@ -239,8 +239,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 5172
-  order_key: "0070"
-  shuffle_key: "0038"
+  order_key: "0071"
+  shuffle_key: "0039"
 - name: "Catanduanes Province"
   domain: "bettercatanduanes.org"
   file: "bettercatanduanes.org.svg"
@@ -249,7 +249,7 @@
   px: "vector"
   bytes: 14446
   order_key: "0030"
-  shuffle_key: "0048"
+  shuffle_key: "0049"
 - name: "Catarman, Northern Samar"
   domain: "bettercatarman.org"
   file: "bettercatarman.org.svg"
@@ -257,8 +257,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 3001
-  order_key: "0069"
-  shuffle_key: "0071"
+  order_key: "0070"
+  shuffle_key: "0072"
 - name: "Cavite City, Cavite"
   domain: "bettercavitecity.org"
   file: "bettercavitecity.org.png"
@@ -267,7 +267,7 @@
   px: "192"
   bytes: 16275
   order_key: "0005"
-  shuffle_key: "0078"
+  shuffle_key: "0079"
 - name: "Concepcion, Romblon"
   domain: "betterconcepcion.vercel.app"
   file: "betterconcepcion.vercel.app.png"
@@ -275,7 +275,7 @@
   source: "manifest"
   px: "512"
   bytes: 229677
-  order_key: "0073"
+  order_key: "0074"
   shuffle_key: "0020"
 - name: "Corella, Bohol"
   domain: "bettercorella.vercel.app"
@@ -285,7 +285,7 @@
   px: "vector"
   bytes: 2318
   order_key: "0045"
-  shuffle_key: "0033"
+  shuffle_key: "0034"
 - name: "Dasmariñas City, Cavite"
   domain: "betterdasmarinas.org"
   file: "betterdasmarinas.org.png"
@@ -293,7 +293,7 @@
   source: "rel-icon"
   px: "630"
   bytes: 541251
-  order_key: "0079"
+  order_key: "0080"
   shuffle_key: "0026"
 - name: "General Santos City, South Cotabato"
   domain: "bettergensan.org"
@@ -303,7 +303,7 @@
   px: "500"
   bytes: 194493
   order_key: "0053"
-  shuffle_key: "0063"
+  shuffle_key: "0064"
 - name: "Getafe, Bohol"
   domain: "better-getafe.vercel.app"
   file: "better-getafe.vercel.app.png"
@@ -312,7 +312,7 @@
   px: "250"
   bytes: 72483
   order_key: "0012"
-  shuffle_key: "0080"
+  shuffle_key: "0081"
 - name: "Hermosa, Bataan"
   domain: "betterhermosa.org"
   file: "betterhermosa.org.png"
@@ -321,7 +321,7 @@
   px: "192"
   bytes: 40404
   order_key: "0062"
-  shuffle_key: "0065"
+  shuffle_key: "0066"
 - name: "Iligan City, Lanao del Norte"
   domain: "betteriligancity.org"
   file: "betteriligancity.org.svg"
@@ -339,7 +339,7 @@
   px: "vector"
   bytes: 6472
   order_key: "0035"
-  shuffle_key: "0066"
+  shuffle_key: "0067"
 - name: "Kabankalan City, Negros Occidental"
   domain: "betterkabankalan.org"
   file: "betterkabankalan.org.png"
@@ -357,7 +357,7 @@
   px: "vector"
   bytes: 602
   order_key: "0033"
-  shuffle_key: "0084"
+  shuffle_key: "0085"
 - name: "Laguna Province"
   domain: "www.betterlaguna.workers.dev"
   file: "www.betterlaguna.workers.dev.svg"
@@ -374,8 +374,8 @@
   source: "manifest"
   px: "512"
   bytes: 350453
-  order_key: "0074"
-  shuffle_key: "0045"
+  order_key: "0075"
+  shuffle_key: "0046"
 - name: "Lapu-Lapu City, Cebu"
   domain: "betterlapulapu.org"
   file: "betterlapulapu.org.svg"
@@ -383,8 +383,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 21167
-  order_key: "0068"
-  shuffle_key: "0073"
+  order_key: "0069"
+  shuffle_key: "0074"
 - name: "Las Piñas City, Metro Manila"
   domain: "betterlaspinas.org"
   file: "betterlaspinas.org.svg"
@@ -393,7 +393,7 @@
   px: "vector"
   bytes: 107303
   order_key: "0061"
-  shuffle_key: "0069"
+  shuffle_key: "0070"
 - name: "Legazpi City, Albay"
   domain: "betterlegazpi.org"
   file: "betterlegazpi.org.png"
@@ -401,8 +401,8 @@
   source: "rel-icon"
   px: "2000"
   bytes: 235050
-  order_key: "0081"
-  shuffle_key: "0077"
+  order_key: "0082"
+  shuffle_key: "0078"
 - name: "Limay, Bataan"
   domain: "betterlimay.org"
   file: "betterlimay.org.svg"
@@ -411,7 +411,7 @@
   px: "vector"
   bytes: 30235
   order_key: "0057"
-  shuffle_key: "0041"
+  shuffle_key: "0042"
 - name: "Los Baños, Laguna"
   domain: "betterlb.org"
   file: "betterlb.org.svg"
@@ -420,7 +420,7 @@
   px: "vector"
   bytes: 1078872
   order_key: "0056"
-  shuffle_key: "0079"
+  shuffle_key: "0080"
 - name: "Maddela, Quirino"
   domain: "bettermaddela.vercel.app"
   file: "bettermaddela.vercel.app.svg"
@@ -429,7 +429,7 @@
   px: "vector"
   bytes: 834
   order_key: "0026"
-  shuffle_key: "0054"
+  shuffle_key: "0055"
 - name: "Makati City, Metro Manila"
   domain: "bettermakati.org"
   file: "bettermakati.org.svg"
@@ -447,7 +447,7 @@
   px: "128"
   bytes: 13599
   order_key: "0054"
-  shuffle_key: "0068"
+  shuffle_key: "0069"
 - name: "Malolos City, Bulacan"
   domain: "bettermalolos.org"
   file: "bettermalolos.org.png"
@@ -456,7 +456,7 @@
   px: "512"
   bytes: 245695
   order_key: "0015"
-  shuffle_key: "0049"
+  shuffle_key: "0050"
 - name: "Manila City, Metro Manila"
   domain: "bettermanila.org"
   file: "bettermanila.org.png"
@@ -483,7 +483,7 @@
   px: "512"
   bytes: 92810
   order_key: "0009"
-  shuffle_key: "0030"
+  shuffle_key: "0031"
 - name: "Marinduque Province"
   domain: "bettermarinduque.vercel.app"
   file: "bettermarinduque.vercel.app.png"
@@ -501,7 +501,7 @@
   px: "vector"
   bytes: 11664
   order_key: "0007"
-  shuffle_key: "0074"
+  shuffle_key: "0075"
 - name: "Miagao, Iloilo"
   domain: "bettermiagao.org"
   file: "bettermiagao.org.svg"
@@ -510,7 +510,7 @@
   px: "vector"
   bytes: 910
   order_key: "0019"
-  shuffle_key: "0040"
+  shuffle_key: "0041"
 - name: "Morong, Rizal"
   domain: "bettermorong.org"
   file: "bettermorong.org.svg"
@@ -519,7 +519,7 @@
   px: "vector"
   bytes: 27188
   order_key: "0063"
-  shuffle_key: "0035"
+  shuffle_key: "0036"
 - name: "Naic, Cavite"
   domain: "betternaic.org"
   file: "betternaic.org.svg"
@@ -528,7 +528,7 @@
   px: "vector"
   bytes: 65936
   order_key: "0038"
-  shuffle_key: "0044"
+  shuffle_key: "0045"
 - name: "Obando, Bulacan"
   domain: "betterobando.vercel.app"
   file: "betterobando.vercel.app.svg"
@@ -537,7 +537,7 @@
   px: "vector"
   bytes: 25729
   order_key: "0060"
-  shuffle_key: "0082"
+  shuffle_key: "0083"
 - name: "Ocampo, Camarines Sur"
   domain: "betterocampo.org"
   file: "betterocampo.org.png"
@@ -546,7 +546,7 @@
   px: "180"
   bytes: 45222
   order_key: "0066"
-  shuffle_key: "0059"
+  shuffle_key: "0060"
 - name: "Olongapo City, Zambales"
   domain: "betterolongapo.org"
   file: "betterolongapo.org.svg"
@@ -563,8 +563,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 4159
-  order_key: "0082"
-  shuffle_key: "0083"
+  order_key: "0083"
+  shuffle_key: "0084"
 - name: "Ormoc City, Leyte"
   domain: "betterormoc.org"
   file: "betterormoc.org.png"
@@ -573,7 +573,7 @@
   px: "344"
   bytes: 169395
   order_key: "0032"
-  shuffle_key: "0064"
+  shuffle_key: "0065"
 - name: "Pagbilao, Quezon"
   domain: "betterpagbilao.org"
   file: "betterpagbilao.org.svg"
@@ -582,7 +582,7 @@
   px: "vector"
   bytes: 1833
   order_key: "0021"
-  shuffle_key: "0057"
+  shuffle_key: "0058"
 - name: "Pangasinan Province"
   domain: "betterpangasinan.org"
   file: "betterpangasinan.org.svg"
@@ -591,7 +591,7 @@
   px: "vector"
   bytes: 1169880
   order_key: "0048"
-  shuffle_key: "0029"
+  shuffle_key: "0030"
 - name: "Puerto Princesa City, Palawan"
   domain: "betterpuertoprincesa.org"
   file: "betterpuertoprincesa.org.svg"
@@ -601,6 +601,15 @@
   bytes: 305759
   order_key: "0039"
   shuffle_key: "0016"
+- name: "Quezon City, Metro Manila"
+  domain: "betterquezoncity.org"
+  file: "betterquezoncity.org.png"
+  ext: "png"
+  source: "rel-icon"
+  px: "64"
+  bytes: 10614
+  order_key: "0067"
+  shuffle_key: "0029"
 - name: "Ramon, Isabela"
   domain: "betterramon.pages.dev"
   file: "betterramon.pages.dev.svg"
@@ -609,7 +618,7 @@
   px: "vector"
   bytes: 3709
   order_key: "0040"
-  shuffle_key: "0042"
+  shuffle_key: "0043"
 - name: "Rosales, Pangasinan"
   domain: "betterrosales.org"
   file: "betterrosales.org.svg"
@@ -617,8 +626,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 1005
-  order_key: "0078"
-  shuffle_key: "0055"
+  order_key: "0079"
+  shuffle_key: "0056"
 - name: "San Carlos City, Pangasinan"
   domain: "bettersancarlos.vercel.app"
   file: "bettersancarlos.vercel.app.svg"
@@ -627,7 +636,7 @@
   px: "vector"
   bytes: 506385
   order_key: "0018"
-  shuffle_key: "0053"
+  shuffle_key: "0054"
 - name: "San Fernando City, La Union"
   domain: "bettersanfernando.pages.dev"
   file: "bettersanfernando.pages.dev.png"
@@ -644,8 +653,8 @@
   source: "rel-icon"
   px: "512"
   bytes: 188796
-  order_key: "0075"
-  shuffle_key: "0070"
+  order_key: "0076"
+  shuffle_key: "0071"
 - name: "San Miguel, Bulacan"
   domain: "bettersanmiguelbulacan.vercel.app"
   file: "bettersanmiguelbulacan.vercel.app.svg"
@@ -654,7 +663,7 @@
   px: "vector"
   bytes: 247
   order_key: "0055"
-  shuffle_key: "0037"
+  shuffle_key: "0038"
 - name: "San Pablo City, Laguna"
   domain: "bettersanpablo.org"
   file: "bettersanpablo.org.png"
@@ -663,7 +672,7 @@
   px: "1536"
   bytes: 1086299
   order_key: "0023"
-  shuffle_key: "0072"
+  shuffle_key: "0073"
 - name: "San Pedro City, Laguna"
   domain: "bettersanpedro.org"
   file: "bettersanpedro.org.png"
@@ -698,8 +707,8 @@
   source: "rel-icon-svg"
   px: "vector"
   bytes: 3971
-  order_key: "0077"
-  shuffle_key: "0034"
+  order_key: "0078"
+  shuffle_key: "0035"
 - name: "Surallah, South Cotabato"
   domain: "bettersurallah.org"
   file: "bettersurallah.org.png"
@@ -707,8 +716,8 @@
   source: "rel-icon"
   px: "512"
   bytes: 98391
-  order_key: "0085"
-  shuffle_key: "0031"
+  order_key: "0086"
+  shuffle_key: "0032"
 - name: "Taal, Batangas"
   domain: "bettertaalbatangas.org"
   file: "bettertaalbatangas.org.svg"
@@ -726,7 +735,7 @@
   px: "966"
   bytes: 370044
   order_key: "0059"
-  shuffle_key: "0061"
+  shuffle_key: "0062"
 - name: "Tanay, Rizal"
   domain: "bettertanay.org"
   file: "bettertanay.org.png"
@@ -735,7 +744,7 @@
   px: "3264"
   bytes: 658852
   order_key: "0036"
-  shuffle_key: "0085"
+  shuffle_key: "0086"
 - name: "Tanza, Cavite"
   domain: "better-tanza.vercel.app"
   file: "better-tanza.vercel.app.png"
@@ -753,7 +762,7 @@
   px: "180"
   bytes: 48702
   order_key: "0010"
-  shuffle_key: "0043"
+  shuffle_key: "0044"
 - name: "Villasis, Pangasinan"
   domain: "bettervillasis.vercel.app"
   file: "bettervillasis.vercel.app.svg"
@@ -762,7 +771,7 @@
   px: "vector"
   bytes: 1710
   order_key: "0020"
-  shuffle_key: "0051"
+  shuffle_key: "0052"
 - name: "Zamboanga City, Zamboanga del Sur"
   domain: "betterzamboangacity.org"
   file: "betterzamboangacity.org.svg"
