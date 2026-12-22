@@ -38,7 +38,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Baler, Aurora | [betterbaler.org](https://betterbaler.org/) | [GitHub](https://github.com/tekwicks/betterbaler) | - | 🟢 Active | [@tekwicks](https://github.com/tekwicks) |
 | Bamban, Tarlac | [bamban.bettertarlac.org](https://bamban.bettertarlac.org) | [GitHub](https://github.com/Xerman09/better-bamban-tarlac) | - | 🟡 Work in Progress | [@Xerman09](https://github.com/Xerman09) |
 | Basista, Pangasinan | - | [GitHub](https://github.com/jadolation/betterbasista) | - | 🟡 Work in Progress | [@jadolation](https://github.com/jadolation) |
-| Batangas City, Batangas | [betterbatangascity.org](https://betterbatangascity.org) | [GitHub](https://github.com/jrbenriquez/betterbatangascity/) | - | 🟡 Work in Progress | [@jrbenriquez](https://github.com/jrbenriquez) |
+| Batangas City, Batangas | [betterbatangascity.org](https://betterbatangascity.org) | [GitHub](https://github.com/jrbenriquez/betterbatangascity/) | [Facebook](https://www.facebook.com/betterbatangascity/) | 🟡 Work in Progress | [@jrbenriquez](https://github.com/jrbenriquez) |
 | Bauan, Batangas | [betterbauan.vercel.app](https://betterbauan.vercel.app) | [GitHub](https://github.com/Arxenic/betterbauan) | - | 🟡 Work in Progress | [@Arxenic](https://github.com/Arxenic) |
 | Bauang, La Union | - | [GitHub](https://github.com/loudaboi/betterbauang) | - | 🟡 Work in Progress | [@loudaboi](https://github.com/loudaboi) |
 | Bayambang, Pangasinan | [betterbayambang.vercel.app](https://betterbayambang.vercel.app) | [GitHub](https://github.com/zeusqolivar/betterbayambang) | - | 🟡 Work in Progress | [@zeusqolivar](https://github.com/zeusqolivar) |
@@ -214,7 +214,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Tuguegarao City, Cagayan | - | [GitHub](https://github.com/JDgayagoy/BetterTuguegarao) | - | 🟡 Work in Progress | [@JDgayagoy](https://github.com/JDgayagoy), [@sidj28](https://github.com/sidj28), [@geneconceja](https://github.com/geneconceja) |
 | Urdaneta City, Pangasinan | - | [GitHub](https://github.com/robotinkers/betterurdaneta) | - | 🟡 Work in Progress | [@robotinkers](https://github.com/robotinkers) |
 | Valenzuela City, Metro Manila | - | [GitHub](https://github.com/JeremyDFabian/bettervalenzuela) | [Facebook](https://www.facebook.com/betterval.org) | 🟡 Work in Progress | [@JeremyDFabian](https://github.com/JeremyDFabian) |
-| Villasis, Pangasinan | - | [GitHub](https://github.com/Xerman09/bettervillasis) | - | 🔵 Planned | [@Xerman09](https://github.com/Xerman09) |
+| Villasis, Pangasinan | [bettervillasis.vercel.app](https://bettervillasis.vercel.app) | [GitHub](https://github.com/Xerman09/bettervillasis) | - | 🟢 Active | [@Xerman09](https://github.com/Xerman09) |
 | Zamboanga City, Zamboanga del Sur | [betterzamboangacity.org](https://www.betterzamboangacity.org/) | [GitHub](https://github.com/BetterZamboangaCity-org/betterzamboangacity) | [Facebook](https://facebook.com/betterzamboangacity.org) | 🟢 Active | [@RALPH22222](https://github.com/RALPH22222) |
 
 <!-- SYNC_LGU_TABLE_END -->
