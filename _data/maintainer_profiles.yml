@@ -180,6 +180,26 @@
     - name: "Solano, Nueva Vizcaya"
       kind: "budget"
       domain: "[transparency-portal.bettersolano.org](https://transparency-portal.bettersolano.org/)"
+- handle: "rodneydelacruz"
+  url: "/maintainers/rodneydelacruz/"
+  github: "https://github.com/rodneydelacruz"
+  name: "Rodney Dela Cruz"
+  open_to:
+    - "collaborators"
+    - "mentoring"
+    - "code review"
+    - "feature requests"
+  languages:
+    - "Filipino"
+    - "English"
+    - "Cebuano"
+  channels:
+    website: "https://rodneydelacruz.space"
+  support: ""
+  portals:
+    - name: "Bayawan City, Negros Oriental"
+      kind: "entry"
+      domain: "[betterbayawan.org](https://betterbayawan.org/)"
 - handle: "sechipeanut"
   url: "/maintainers/sechipeanut/"
   github: "https://github.com/sechipeanut"

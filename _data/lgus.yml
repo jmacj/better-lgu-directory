@@ -693,8 +693,8 @@
   maintainer: "[@rodneydelacruz](https://github.com/rodneydelacruz)"
   maintainers:
     - handle: "rodneydelacruz"
-      url: "https://github.com/rodneydelacruz"
-      profile: false
+      url: "/maintainers/rodneydelacruz/"
+      profile: true
 - name: "Bayombong, Nueva Vizcaya"
   place: "Bayombong"
   kind: "municipality"
