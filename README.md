@@ -62,7 +62,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Calapan City, Oriental Mindoro | [bettercalapan.org](https://bettercalapan.org) | [GitHub](https://github.com/bettercalapan/portal) | [Facebook](https://www.facebook.com/bettercalapan) | 🟢 Active | [@arvingarciabtw](https://github.com/arvingarciabtw) |
 | Calatagan, Batangas | [bettercalatagan.vercel.app](https://bettercalatagan.vercel.app) | [GitHub](https://github.com/marcxxv/bettercalatagan) | - | 🟢 Active | [@marcxxv](https://github.com/marcxxv) |
 | Calauan, Laguna | [bettercalauan.org](https://bettercalauan.org) | [GitHub](https://github.com/bettercalauan/bettercalauan/tree/react-typescript) | [Facebook](https://www.facebook.com/BetterCalauan.org) | 🟢 Active | [@xpall](https://github.com/xpall) |
-| Calbayog City, Samar | - | - | [Facebook](https://www.facebook.com/profile.php?id=61597806966527) | 🔵 Planned | [@loki](https://github.com/emmanuelconarco-jpg) |           
+| Calbayog City, Samar | - | - | [Github](https://github.com/emmanuelconarco-jpg/bettercalbayog) | 🔵 Planned | [@emmanuelconarco-jpg](https://github.com/emmanuelconarco-jpg) |           
 | Caloocan City, Metro Manila | [bettercaloocan.org](https://www.bettercaloocan.org/) | [GitHub](https://github.com/angelicatanagras/bettercaloocan) | - | 🟢 Active | [@angelicatanagras](https://github.com/angelicatanagras) |
 | Camaligan, Camarines Sur | [bettercamaligan.vercel.app](https://bettercamaligan.vercel.app) | [GitHub](https://github.com/AFRkrak/bettercamaligan) | - | 🟡 Work in Progress | [@AFRkrak](https://github.com/AFRkrak) |
 | Candaba, Pampanga | - | [GitHub](https://github.com/bulsu-kpdeguzman/bettercandaba) | - | 🟡 Work in Progress | [@bulsu-kpdeguzman](https://github.com/bulsu-kpdeguzman) |
