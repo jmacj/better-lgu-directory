@@ -190,7 +190,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Santo Niño, Cagayan | [bettersantonino.org](https://bettersantonino.org) | [GitHub](https://github.com/JoScripty/bettersantonino) | - | 🟢 Active | [@JoScripty](https://github.com/JoScripty), [@YuureiN](https://github.com/YuureiN) |
 | Santo Tomas, Pangasinan | - | - | - | 🔵 Planned<br>⚠️ Stale | [@PatrickTomas2](https://github.com/PatrickTomas2)<br>🤝 Open for Adoption |
 | Sara, Iloilo | - | [GitHub](https://github.com/SaraGugmaKo/bettersara) | - | 🟡 Work in Progress | [@SaraGugmaKo](https://github.com/SaraGugmaKo) |
-| Siquijor Province | [bettersiquijor.vercel.app](https://bettersiquijor.vercel.app/) | [GitHub](https://github.com/BetterSiquijor/BetterSiquijor) | [Facebook](https://facebook.com/bettersiquijor) | 🟢 Active | [@frenzjay](https://github.com/frenzjay) |
+| Siquijor Province | [bettersiquijor.org](https://bettersiquijor.org/) | [GitHub](https://github.com/BetterSiquijor/BetterSiquijor) | [Facebook](https://facebook.com/bettersiquijor) | 🟢 Active | [@frenzjay](https://github.com/frenzjay) |
 | Solano, Nueva Vizcaya | [bettersolano.org](https://bettersolano.org) | [GitHub](https://github.com/BetterSolano/bettersolano) | [Facebook](https://www.facebook.com/bettersolano.org) | 🟢 Active | [@ramonloganjr](https://github.com/ramonloganjr) |
 | Surallah, South Cotabato | [bettersurallah.org](https://bettersurallah.org) | [GitHub](https://github.com/average04/bettersurallah) | - | 🟢 Active | [@average04](https://github.com/average04) |
 | Taal, Batangas | [bettertaalbatangas.org](https://bettertaalbatangas.org) | [GitHub](https://github.com/rambaldoz/bettertaalbatangas) | - | 🟢 Active | [@rambaldoz](https://github.com/rambaldoz) |
