@@ -40,7 +40,7 @@ Before anything else, search the [directory](https://lgu.bettergov.ph) for your 
 - **Found, and marked 🤝 Open for Adoption:** nobody is actively on it. You can adopt the entry with a single PR — see [Stale Entries](CONTRIBUTING.md#stale-entries) and [Unmaintained Entries](CONTRIBUTING.md#unmaintained-entries).
 - **Not listed:** it is yours to start. Continue below.
 
-Each LGU has [one entry](CONTRIBUTING.md#one-lgu-one-entry), so don't add a second row for an LGU that's already listed. If you've already built a portal for one, open your PR anyway: it becomes the coordination thread, and [Collisions](CONTRIBUTING.md#collisions) explains how the row is decided.
+Each LGU has [one entry](CONTRIBUTING.md#one-lgu-one-entry), so don't add a second row for an LGU that's already listed. If you've already built a portal for one, start a [Discussion](https://github.com/jmacj/better-lgu-directory/discussions) or open your PR, and the listed Maintainer/s will be tagged. [Collisions](CONTRIBUTING.md#collisions) explains what happens next.
 
 ### Register Your Intent
 

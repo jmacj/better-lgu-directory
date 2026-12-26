@@ -14,6 +14,7 @@ Read a profile before you reach out, and follow the [Code of Conduct](../CODE_OF
 - [@KishonShrill](KishonShrill.md) · Chriscent Pingol
 - [@rallion90](rallion90.md) · Ralph Rallion Laynes
 - [@ramonloganjr](ramonloganjr.md) · Ramon Logan Jr.
+- [@rodneydelacruz](rodneydelacruz.md) · Rodney Dela Cruz
 - [@sechipeanut](sechipeanut.md) · Franz Valles
 <!-- MAINTAINER_PROFILES_END -->
 

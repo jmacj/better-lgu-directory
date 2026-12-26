@@ -24,14 +24,18 @@
  * pull request's files as git blobs (`git show`), never from a checkout, so
  * nothing in the pull request is executed or followed as a symlink.
  *
- * Usage: node scripts/triage-pr.js <base-readme> <head-readme>
+ * Given BUDGET.md from both sides too, the Budget Portal rows the pull request
+ * adds or changes get the same LGU Name warnings as Entry rows (#449): notes
+ * only, no label.
+ *
+ * Usage: node scripts/triage-pr.js <base-readme> <head-readme> [<base-budget> <head-budget>]
  * Writes `labels` to $GITHUB_OUTPUT and a comment body to $COMMENT_FILE.
  */
 
 const fs = require('fs');
 const { execFileSync } = require('child_process');
 const { PROFILES_DIR, INDEX_PATH, reviewProfileChanges } = require('./maintainer-profiles');
-const { listedHandles } = require('./sync-budget-to-data');
+const { BUDGET_START, BUDGET_END, listedHandles } = require('./sync-budget-to-data');
 const { FUNDING_TAG, splitCellLines } = require('./sync-to-data');
 const { parseLguName, compareLguNames, placement } = require('./lgu-name');
 
@@ -44,15 +48,15 @@ const COMMENT_MARKER = '<!-- lgu-triage-bot -->';
 const MAX_LINKS_CHECKED = 20;
 const LINK_TIMEOUT_MS = 10000;
 
-function parseRows(content) {
-    const startIdx = content.indexOf(START_MARKER);
-    const endIdx = content.indexOf(END_MARKER);
+function parseRows(content, startMarker = START_MARKER, endMarker = END_MARKER) {
+    const startIdx = content.indexOf(startMarker);
+    const endIdx = content.indexOf(endMarker);
 
     if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
         return null;
     }
 
-    const table = content.substring(startIdx + START_MARKER.length, endIdx).trim();
+    const table = content.substring(startIdx + startMarker.length, endIdx).trim();
     const lines = table.split('\n').filter(line => line.trim().startsWith('|'));
 
     // Skip the header and its separator.
@@ -274,7 +278,9 @@ const NAMING_GUIDE = `${REPO_BLOB}/CONTRIBUTING.md#naming-your-lgu`;
 // grammar or with an unknown province, and a row out of sort order, with
 // where it belongs. Warnings only — no label, never blocking; the sync is
 // what refuses a bad name after merge.
-function nameNotes(headRows, touchedRows) {
+// `headingPrefix` starts each section heading, so the Budget Portal review
+// (#449) reads apart from the Entry one in the same comment.
+function nameNotes(headRows, touchedRows, headingPrefix = '') {
     const invalid = [];
     const misplaced = [];
     for (const row of touchedRows) {
@@ -308,11 +314,11 @@ function nameNotes(headRows, touchedRows) {
 
     const notes = [];
     if (invalid.length > 0) {
-        notes.push('### LGU name format\n', ...invalid);
+        notes.push(`### ${headingPrefix}LGU name format\n`, ...invalid);
         notes.push(`\nEvery LGU name follows one format, so the directory can be sorted and filtered. See [Naming your LGU](${NAMING_GUIDE}).\n`);
     }
     if (misplaced.length > 0) {
-        notes.push('### Row order\n', ...misplaced);
+        notes.push(`### ${headingPrefix}Row order\n`, ...misplaced);
         notes.push(`\nThe table is sorted A–Z by place name. See [Naming your LGU](${NAMING_GUIDE}) for where a row goes.\n`);
     }
     return notes;
@@ -471,6 +477,24 @@ async function triageDirectory(baseContent, headContent) {
     return { labels: [...labels], notes };
 }
 
+// The BUDGET.md Budget Portal table review (#449). The budget sync refuses a
+// malformed LGU name after merge, and it runs in the same job as the Entry
+// sync, so one bad row there stops every data sync. Warn here first, with the
+// same LGU Name checks the Entry rows get. Notes only — no label, never
+// blocking. Returns [] when the table didn't change or a side lost its markers.
+function triageBudget(baseContent, headContent) {
+    if (baseContent === headContent) {
+        return [];
+    }
+    const baseRows = parseRows(baseContent, BUDGET_START, BUDGET_END);
+    const headRows = parseRows(headContent, BUDGET_START, BUDGET_END);
+    if (!baseRows || !headRows) {
+        return [];
+    }
+    const { added, changed } = diffRows(baseRows, headRows);
+    return nameNotes(headRows, [...added, ...changed.map(entry => entry.row)], 'Budget Portal: ');
+}
+
 function git(args) {
     return execFileSync('git', args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 }
@@ -531,14 +555,18 @@ function profileNotes(problems) {
 }
 
 async function main() {
-    const [basePath, headPath] = process.argv.slice(2);
+    const [basePath, headPath, baseBudgetPath, headBudgetPath] = process.argv.slice(2);
     if (!basePath || !headPath) {
-        throw new Error('Usage: node scripts/triage-pr.js <base-readme> <head-readme>');
+        throw new Error('Usage: node scripts/triage-pr.js <base-readme> <head-readme> [<base-budget> <head-budget>]');
     }
 
     const directory = await triageDirectory(fs.readFileSync(basePath, 'utf8'), fs.readFileSync(headPath, 'utf8'));
     const labels = new Set(directory.labels);
     const notes = [...directory.notes];
+
+    if (baseBudgetPath && headBudgetPath) {
+        notes.push(...triageBudget(fs.readFileSync(baseBudgetPath, 'utf8'), fs.readFileSync(headBudgetPath, 'utf8')));
+    }
 
     const { PR_HEAD_REF, MERGE_BASE, PR_AUTHOR } = process.env;
     if (PR_HEAD_REF && MERGE_BASE && PR_AUTHOR) {
@@ -557,16 +585,20 @@ async function main() {
     };
 }
 
-main().then(({ labels, comment }) => {
-    if (process.env.GITHUB_OUTPUT) {
-        fs.appendFileSync(process.env.GITHUB_OUTPUT, `labels=${labels.join(',')}\n`);
-    }
-    if (comment && process.env.COMMENT_FILE) {
-        fs.writeFileSync(process.env.COMMENT_FILE, comment);
-    }
-    console.log(`labels: ${labels.join(', ') || '(none)'}`);
-    console.log(comment || '(no comment)');
-}).catch((error) => {
-    console.error(`triage failed: ${error.message}`);
-    process.exit(1);
-});
+if (require.main === module) {
+    main().then(({ labels, comment }) => {
+        if (process.env.GITHUB_OUTPUT) {
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `labels=${labels.join(',')}\n`);
+        }
+        if (comment && process.env.COMMENT_FILE) {
+            fs.writeFileSync(process.env.COMMENT_FILE, comment);
+        }
+        console.log(`labels: ${labels.join(', ') || '(none)'}`);
+        console.log(comment || '(no comment)');
+    }).catch((error) => {
+        console.error(`triage failed: ${error.message}`);
+        process.exit(1);
+    });
+}
+
+module.exports = { triageBudget };
