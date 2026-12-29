@@ -49,8 +49,8 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Biñan City, Laguna | [betterbinan.vercel.app](https://betterbinan.vercel.app/) | [GitHub](https://github.com/mimflar/betterbinan) | - | 🟢 Active | [@mimflar](https://github.com/mimflar), [@chiwasushuba](https://github.com/chiwasushuba), [@smmariquit](https://github.com/smmariquit) |
 | Binangonan, Rizal | [betterbinangonan.org](https://betterbinangonan.org) | [GitHub](https://github.com/betterbinangonan-devs/betterbinangonan) | [Facebook](https://www.facebook.com/BetterBinangonan.org) | 🟢 Active | [@emmanpbarrameda](https://github.com/emmanpbarrameda), [@chaaals](https://github.com/chaaals) |
 | Bocaue, Bulacan | - | [GitHub](https://github.com/ericksondelacruz/betterbocaue) | - | 🟡 Work in Progress | [@ericksondelacruz](https://github.com/ericksondelacruz) |
-| Bohol Province | [betterbohol.org](https://betterbohol.org) | [GitHub](https://github.com/betterbohol/better-bohol) | - | 🟢 Active | [@betterbohol](https://github.com/betterbohol) |
 | Bogo City, Cebu | [betterbogo.vercel.app](https://betterbogo.vercel.app) | [GitHub](https://github.com/seven-err/betterbogo) | - | 🟢 Active | [@seven-err](https://github.com/seven-err), [@Mark20042](https://github.com/Mark20042) |
+| Bohol Province | [betterbohol.org](https://betterbohol.org) | [GitHub](https://github.com/betterbohol/better-bohol) | - | 🟢 Active | [@betterbohol](https://github.com/betterbohol) |
 | Botolan, Zambales | - | [GitHub](https://github.com/SilentPing/better-botolan) | - | 🟡 Work in Progress | [@SilentPing](https://github.com/SilentPing) |
 | Bukidnon Province | [betterbukidnon.org](https://betterbukidnon.org) | [GitHub](https://github.com/Better-Bukidnon) | - | 🟢 Active | [@DMNCDLPRT](https://github.com/DMNCDLPRT) |
 | Bulacan Province | - | [GitHub](https://github.com/EJDonato/betterbulacan) | - | 🟡 Work in Progress | [@EJDonato](https://github.com/EJDonato) |
