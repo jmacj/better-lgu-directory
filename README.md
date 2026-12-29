@@ -30,6 +30,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Aurora, Zamboanga del Sur | [betteraurora.org](https://betteraurora.org) | [GitHub](https://github.com/Jayke770/betteraurora) | - | 🟢 Active | [@jayke770](https://github.com/jayke770) |
 | Baao, Camarines Sur | - | [GitHub](https://github.com/alvagenesis/betterbaao/) | - | 🔵 Planned | [@alvagenesis](https://github.com/alvagenesis) |
 | Bacolod City, Negros Occidental | [betterbacolod.org](https://betterbacolod.org) | [GitHub](https://github.com/betterbacolod/betterbacolod) | [Facebook](https://www.facebook.com/betterbacolod.org) | 🟢 Active | [@mattenarle10](https://github.com/mattenarle10) |
+| Bohol Province | [betterbohol.org](https://betterbohol.org) | [GitHub](https://github.com/betterbohol/better-bohol) | - | 🟢 Active | [@betterbohol](https://github.com/betterbohol) |
 | Bacoor City, Cavite | [betterbacoor.org](https://www.betterbacoor.org/) | [GitHub](https://github.com/0phl/betterbacoor) | [Facebook](https://www.facebook.com/people/BetterBacoororg/61594400221717/) | 🟢 Active | [@0phl](https://github.com/0phl) |
 | Bagabag, Nueva Vizcaya | [betterbagabag.org](https://betterbagabag.org) | [GitHub](https://github.com/marttidumangeng/betterbagabag) | - | 🟢 Active | [@marttidumangeng](https://github.com/marttidumangeng) |
 | Bagac, Bataan | [betterbagac.org](https://betterbagac.org) | [GitHub](https://github.com/betterbagac/betterbagac) | - | 🟢 Active | [@jmrec](https://github.com/jmrec) |
