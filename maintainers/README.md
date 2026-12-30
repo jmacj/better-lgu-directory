@@ -8,6 +8,7 @@ Read a profile before you reach out, and follow the [Code of Conduct](../CODE_OF
 <!-- MAINTAINER_PROFILES_START -->
 - [@Angelito1986](Angelito1986.md) · Angelito Virrey
 - [@ejsinfuego](ejsinfuego.md) · Ej Sinfuego
+- [@frenzjay](frenzjay.md) · Frenz Valios
 - [@jmacj](jmacj.md) · Jan Jimenez
 - [@jmrec](jmrec.md) · Juan Miguel Recondo
 - [@jpdevdotcom](jpdevdotcom.md) · Jan Phillip Dacallos
