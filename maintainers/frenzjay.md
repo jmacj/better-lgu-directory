@@ -2,8 +2,9 @@
 name: Frenz Valios
 open_to: collaborations, feature requests, bug reports, open-source contributions, data corrections and verification, helping communities build their own portals
 languages: English, Filipino, Bisaya
-email: contact@bettersiquijor.org
+email: biboy@frenzvalios.com
 discord: https://discord.gg/bYBgkgdCVB
+website: https://frenzvalios.com
 ---
 
 I’m an independent developer working with Python, PHP, JavaScript, Node.js, and Java. I built BetterSiquijor to make it easier for every Siquijodnon to find public information, from ferry schedules to the provincial budget.
@@ -16,7 +17,7 @@ Have an idea for a feature? I’d love to hear it. I welcome pull requests, and 
 
 ## Reaching out
 
-You can [email me](mailto:contact@bettersiquijor.org), join the [BetterSiquijor Discord](https://discord.gg/bYBgkgdCVB), or open a [GitHub issue](https://github.com/BetterSiquijor/BetterSiquijor/issues). Feel free to write in English, Filipino, or Bisaya. I usually reply within an hour.
+You can [email me](mailto:biboy@frenzvalios.com), join the [BetterSiquijor Discord](https://discord.gg/bYBgkgdCVB), or open a [GitHub issue](https://github.com/BetterSiquijor/BetterSiquijor/issues). Feel free to write in English, Filipino, or Bisaya. I usually reply within an hour.
 
 ## Not a fit for
 
