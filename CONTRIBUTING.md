@@ -327,7 +327,33 @@ The `stale` **PR label** is unrelated to the `⚠️ Stale` **entry tag**. The l
 
 ## Changelog
 
-Please do **not** update `CHANGELOG.md` in your Pull Request. Directory Maintainers update the changelog periodically to summarize recent additions and improvements.
+Please do **not** update `CHANGELOG.md` in your Pull Request. Directory Maintainers keep it, as monthly Releases; see [Releases](#releases).
+
+## Releases
+
+This section is for Directory Maintainers. `CHANGELOG.md`, shown on the website as Latest Updates, is a series of monthly **Releases** (see **Release** in `CONTEXT.md`), each named `YYYY.MM` for the calendar month it covers in Manila time.
+
+- **The open Release.** The current month is headed `## [YYYY.MM] - In progress`. When you merge a `main` pull request that changes what visitors, builders or Maintainers see, add a plain-language line for it under Added, Changed or Fixed in the open Release, with its issue or PR number, and a "For contributors" line if it changes the Entry format or rules. Leave out script names and data fields.
+- **Directory changes are never written by hand.** `scripts/directory-changes.js` generates them from the history of `README.md` and `BUDGET.md`. On the website, the open Release's Directory changes come from `_data/open_release.yml`, which the sync pipeline regenerates on every run; `CHANGELOG.md` keeps the block between `<!-- OPEN_RELEASE_DIRECTORY_CHANGES -->` and `<!-- /OPEN_RELEASE_DIRECTORY_CHANGES -->` until the month closes.
+
+### Closing a month
+
+In the first days of the next month, open one pull request to `main`:
+
+1. Write up the month's site pull requests (merged to `main-pages`) under Added, Changed or Fixed, in plain language with their PR numbers: `gh pr list --state merged --base main-pages --search "merged:2026-12-01..2026-12-31"`.
+2. Generate the month's Directory changes and replace the open Release's marked block with them: `node scripts/directory-changes.js --month 2026-12`. Changes merged on the 1st, before your pull request, count toward the new month.
+3. Date the heading with the month's last day (`## [2026.12] - 2026-12-31`). A month with only Entry changes gets a one-line summary instead of empty headings.
+4. Open the next month above it as `## [2027.01] - In progress`, with the marked block from the previous one.
+5. Update the footer links: the closed Release compares its tag with the previous one, and the open Release compares the new tag with `HEAD`.
+
+After it merges, tag the last `main-pages` commit of the month (before midnight Manila on its last day) and push the tag:
+
+```bash
+git fetch origin main-pages
+sha=$(git rev-list -1 --first-parent --before=2027-01-01T00:00:00+08:00 origin/main-pages)
+git tag -a v2026.12 "$sha" -m "Release 2026.12"
+git push origin v2026.12
+```
 
 ---
 
