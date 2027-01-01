@@ -78,6 +78,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Concepcion, Tarlac | - | [GitHub](https://github.com/aaronher1030-glitch/bettergovtarlacph) | - | 🔵 Planned | [@aaronher1030-glitch](https://github.com/aaronher1030-glitch) |
 | Corella, Bohol | [bettercorella.vercel.app](https://bettercorella.vercel.app) | [GitHub](https://github.com/ashdroidcmd/bettercorella) | - | 🟢 Active | [@ashdroidcmd](https://github.com/ashdroidcmd) |
 | Dagupan City, Pangasinan | - | [GitHub](https://github.com/jamesjmnz/better-dagupan) | - | 🟡 Work in Progress | [@jamesjmnz](https://github.com/jamesjmnz) |
+| Dapitan City, Zamboanga del Norte | - | - | - | 🔵 Planned | [@d0txyz](https://github.com/d0txyz) |
 | Dasmariñas City, Cavite | [betterdasmarinas.org](https://betterdasmarinas.org) | [GitHub](https://github.com/Shuashuaa/BetterDasmarinas) | [Facebook](https://www.facebook.com/profile.php?id=61570802813363) | 🟢 Active | [@Shuashuaa](https://github.com/Shuashuaa) |
 | Davao City, Davao del Sur | [betterdavaocity.org](https://betterdavaocity.org) | [GitHub](https://github.com/BetterDavaoCity-ORG/betterdavaocity) | [Facebook](https://www.facebook.com/betterdavaocity/) | 🟡 Work in Progress | [@johnloydlao](https://github.com/johnloydlao) |
 | Davao del Sur Province | - | [GitHub](https://github.com/ianmuico/better-davao-del-sur) | - | 🟡 Work in Progress | [@ianmuico](https://github.com/ianmuico) |
