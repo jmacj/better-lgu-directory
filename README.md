@@ -209,6 +209,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Tarlac Province | - | [GitHub](https://github.com/Xerman09/better-tarlac) | - | 🔵 Planned | [@Xerman09](https://github.com/Xerman09) |
 | Tayabas City, Quezon | [bettertayabas.org](https://bettertayabas.org) | [GitHub](https://github.com/herseyy/bettertayabas) | - | 🔵 Planned | [@arksmc](https://github.com/arksmc), [@herseyy](https://github.com/herseyy), [@ninnzz](https://github.com/ninnzz) |
 | Taytay, Rizal | - | [GitHub](https://github.com/zzelif/bettertaytay) | - | 🟡 Work in Progress | [@zzelif](https://github.com/zzelif) |
+| Tayug, Pangasinan | [better-tayug-pangasinan.vercel.app](https://better-tayug-pangasinan.vercel.app) | [GitHub](https://github.com/Xerman09/better-tayug-pangasinan) | - | 🟢 Active | [@Xerman09](https://github.com/Xerman09), [@Jeff270524](https://github.com/Jeff270524) |
 | Teresa, Rizal | - | [GitHub](https://github.com/MewSeiren/betterteresa.org) | - | 🟡 Work in Progress | [@MewSeiren](https://github.com/MewSeiren) |
 | Trece Martires City, Cavite | [bettertrecemartires.org](https://bettertrecemartires.org) | [GitHub](https://github.com/hiroqt/bettertrece) | - | 🟢 Active | [@hiroqt](https://github.com/hiroqt) |
 | Tuguegarao City, Cagayan | - | [GitHub](https://github.com/JDgayagoy/BetterTuguegarao) | - | 🟡 Work in Progress | [@JDgayagoy](https://github.com/JDgayagoy), [@sidj28](https://github.com/sidj28), [@geneconceja](https://github.com/geneconceja) |
