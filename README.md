@@ -85,7 +85,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Dipolog City, Zamboanga del Norte | - | [GitHub](https://github.com/z1on3/betterdipolog) | - | 🟡 Work in Progress | [@z1on3](https://github.com/z1on3) |
 | Dumaguete City, Negros Oriental | - | - | - | 🔵 Planned | [@daveteves](https://github.com/daveteves) |
 | Dumangas, Iloilo | [betterdumangas.vercel.app](https://betterdumangas.vercel.app/) | [GitHub](https://github.com/zerozepol/betterdumangas) | - | 🟢 Active | [@zerozepol](https://github.com/zerozepol) |
-| Famy, Laguna | - | - | - | 🟡 Work in Progress | [@vnldrbl ((https://github.com/vnldrbl)) |
+| Famy, Laguna | - | [GitHub](https://github.com/vnldrbl/betterfamy) | - | 🟡 Work in Progress | [@vnldrbl](https://github.com/vnldrbl) |
 | Gattaran, Cagayan | [bettergattaran.org](https://bettergattaran.org) | [GitHub](https://github.com/ginxFromYt/bettergattaran) | - | 🟡 Work in Progress | [@ginxFromYt](https://github.com/ginxFromYt) |
 | General Mariano Alvarez, Cavite | - | [GitHub](https://github.com/bettergma/bettergma-gov) | - | 🟡 Work in Progress | [@izxclyde](https://github.com/izxclyde) |
 | General Santos City, South Cotabato | [bettergensan.org](https://bettergensan.org) | [GitHub](https://github.com/psalmcatulpos/bettergensan) | - | 🟢 Active | [@psalmcatulpos](https://github.com/psalmcatulpos) |
